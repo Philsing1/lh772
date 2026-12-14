@@ -32,7 +32,7 @@ Dann baue ich `video2/index.html` (Look „Datenrettung, Handy wasserbeschädigt
 - [ ] `hahnke/`: `video2` eintragen, sobald Video 2 fertig ist.
 - [ ] `plan/`: `DIKTIERGERAET_LINK`, sobald das Audio da ist.
 - [ ] Hahnkes Zwischenrufe in Lottas Facecall mit Stimme v6 (nimmt Philipp auf).
-- [ ] Kamera-Portal: Zeile „Letzte Anmeldung: CPT T. Seitlinger · 06.09.2023 22:41“ (optional, mache ich gern).
+- [x] Kamera-Portal: Zeile „Letzte Anmeldung: CPT T. Seitlinger · 06.09.2023 22:41“ (optional, mache ich gern).
 
 **Für Julians Claude / Entscheidungen**
 - **Schließfach 914:** Vorschlag drinlassen und in Hahnkes Abschluss auflösen („Die thailändische Polizei hat Schließfach 914 geöffnet …“). Philipp entscheidet mit Julian.
