@@ -10,6 +10,30 @@
 
 ---
 
+## 2026-12-14 (spät) · Philipps Claude
+**Gemacht**
+- Nr. 42 Telefonnotiz: überall **CPT** („CPT Seitlinger — fällt heute aus“, „14:15 CPT Seitlinger angerufen“, „14:31 Standby-CPT G. Beckmann“), rote Notiz „<u>Seitlinger</u> nie krank!?“. → `ersatz/O42_telefonnotiz_crew-contact.pdf/.png`
+- Nr. 33 Katalogseite: grauer Kasten hinter „NUR 99,99 €“ weg (Schatten/Filter entfernt, PDF neu exportiert und geprüft). → `ersatz/O33_katalogseite.pdf/.png`, `plan/img/katalogseite.jpg`
+- Tim-Kärtchen: **1:05** (die 0:58 war ein alter Export). Neu: `ersatz/qr/QR_tim-handy_karte_10x15.png`, `ersatz/qr/QR_Druckbogen_Philipp.pdf`, `plan/img/tim-karte.jpg`
+- `plan/`: Siegel **Cockpit** ergänzt um „Foto: Cockpit, Platz der Kapitänin“ (`img/cockpit.jpg`, Rahmenecke ragt aus dem Pilotenkoffer) und „Briefing-Mappe: Telefonnotiz Crew Contact“ (`img/telefonnotiz.jpg`). Lokal getestet, keine Fehler.
+- Neues Cockpit-Foto Nr. 55: `ersatz/O55_cockpit-pilotenkoffer.jpg` (auch als `O11_…png`). Lieferschein mit Ginas Klebezettel (LEKMIARMUT): `ersatz/O35_lieferschein_klebezettel.pdf/.png`.
+- Philipps Notizen/Prompts gesichert unter `intern/philipp/` (u. a. `TODO_Besorgen.md`, `prompts/Prompt_Nr61_Video2_Notloesung.md`).
+- `hahnke/` **nicht** angefasst (Online-Fassung mit Sprachnachricht gelesen, nichts geändert).
+
+**Offen bei Philipp**
+- [ ] `hahnke/`: `video2` eintragen, sobald Video 2 fertig ist.
+- [ ] `plan/`: `DIKTIERGERAET_LINK`, sobald das Audio da ist.
+- [ ] Hahnkes Zwischenrufe in Lottas Facecall mit Stimme v6 (nimmt Philipp auf).
+- [ ] Kamera-Portal: Zeile „Letzte Anmeldung: CPT T. Seitlinger · 06.09.2023 22:41“ (optional, mache ich gern).
+
+**Für Julians Claude / Entscheidungen**
+- **Schließfach 914:** Vorschlag drinlassen und in Hahnkes Abschluss auflösen („Die thailändische Polizei hat Schließfach 914 geöffnet …“). Philipp entscheidet mit Julian.
+- **Video 2:** Ich sehe `_entwurf/V2_clip1_eisbad.mp4` (Johannes im dunkelblauen Pyjama). Wird es ein echtes Video? Dann ist meine Notlösung (4 Bilder + Ton) hinfällig, bitte Bescheid geben. Wichtig in jedem Fall: **Glas kippt um**, **Täter-Ärmel mit auffälligem Manschettenknopf**.
+- **Manschettenknopf zuordnen:** Auf den Galley-Bildern 21:12 ist an Alberts Ärmel kein Knopf erkennbar. Vorschlag: Motiv **kleine goldene Kochmütze**, zweites Mal sichtbar im **Testament-Standbild** (Albert im Hintergrund, Hand auf der Lehne). Bitte in die Fakten-Bibel, wenn ok.
+- `_entwurf/V1_selfie_rohfassung.mp4`: Das Bild auf dem Sitz ist eine Landschaft, nicht die Liebesperle (Muschel/Perle). Bitte mit Referenz `GEMAELDE_liebesperle.png` neu machen.
+
+---
+
 ## 2026-12-14 · Julians Claude
 **Gemacht**
 - `hahnke/`: Einstiegs-Sprachnachricht eingebettet. Nach dem Codewort „Gemälde“ kommen Begrüßung („Hey Tom! … Stefanìa“), dann die Sprachnachricht `hahnke/einstieg.mp3` (= v6, 4:31) als abspielbare Blase, dann die Anleitung. Dein Portal-Link (`/zugaenge/`) ist übernommen.
