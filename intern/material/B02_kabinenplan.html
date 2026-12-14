@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Kabinenplan LH 772 – A380-800 vorne</title>
+<style>
+  @page { size: A3 landscape; margin: 0; }
+  html, body { margin: 0; background: #ddd; }
+  .sheet { width: 420mm; height: 297mm; margin: 0 auto; background: #fff; position: relative; overflow: hidden;
+           font-family: "Helvetica Neue", Arial, sans-serif; color: #1b2a4a; }
+  @media print { html, body { background: none; } }
+  .head { position: absolute; left: 12mm; top: 8mm; right: 12mm; }
+  .head .t { font-size: 15pt; font-weight: 700; }
+  .head .s { font-size: 10.5pt; color: #4a5670; margin-top: 1.5mm; }
+  .head .r { position: absolute; right: 0; top: 0; text-align: right; font-size: 10pt; color: #4a5670; }
+  .deck { position: absolute; left: 6mm; width: 330mm; }
+  .deck .lbl { font-size: 9pt; font-weight: 700; letter-spacing: 2px; color: #6b7488; margin-left: 6mm; }
+  .wrap { position: relative; }
+  .wrap img { width: 100%; display: block; }
+  .wrap svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .legend { position: absolute; right: 8mm; top: 34mm; width: 72mm; }
+  .legend img { width: 62mm; display: block; }
+  .own { margin-top: 5mm; font-size: 9pt; color: #555; }
+  .own div { display: flex; align-items: center; gap: 3mm; margin: 2mm 0; }
+  .own svg { flex: none; }
+  .spec { position: absolute; right: 8mm; bottom: 8mm; width: 72mm; font-size: 7.5pt; color: #888; line-height: 1.5; }
+  /* Overlay */
+  .chip rect { fill: #fff; fill-opacity: .93; stroke: #1b2a4a; stroke-width: 3; }
+  .chip text { font-size: 30px; font-weight: 700; fill: #1b2a4a; text-anchor: middle; dominant-baseline: central; }
+  .gold rect { fill: #c99a2e; fill-opacity: 1; stroke: #7a5a12; }
+  .gold text { fill: #fff; font-size: 26px; }
+  .tag text { font-size: 24px; font-weight: 700; fill: #c8102e; text-anchor: middle; }
+  .seal { fill: none; stroke: #c8102e; stroke-width: 5; stroke-dasharray: 16 9; }
+  .qr rect { fill: #fff; stroke: #1b2a4a; stroke-width: 3; stroke-dasharray: 9 6; }
+  .qr text { font-size: 26px; font-weight: 700; fill: #1b2a4a; text-anchor: middle; dominant-baseline: central; }
+  .note { font-size: 26px; font-weight: 700; fill: #1b2a4a; text-anchor: middle; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="head">
+    <div class="t">Lufthansa Airbus A380-800 (8 First / 78 Business / 52 Premium Economy / 371 Economy) · vorderer Bereich</div>
+    <div class="s">LH 772 München (MUC) → Bangkok (BKK) · Fr 08.09.2023 · Abflug planmäßig 20:00 · Position am Gate</div>
+    <div class="r">Polizei Klein-Borstelheim<br>Akte „Liebesperle“ · Beweisstück</div>
+  </div>
+
+  <!-- OBERDECK -->
+  <div class="deck" style="top:27mm">
+    <div class="lbl">OBERDECK · UPPER DECK</div>
+    <div class="wrap">
+      <img src="lh_oberdeck.png" alt="">
+      <svg viewBox="0 0 2600 750" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <g id="cam"><rect x="-22" y="-14" width="32" height="28" rx="4" fill="#1b2a4a"/><path d="M 10 -7 L 30 -18 L 30 18 L 10 7 Z" fill="#1b2a4a"/></g>
+        </defs>
+        <!-- WC 2 Siegel -->
+        <rect class="seal" x="800" y="445" width="210" height="162"/>
+        <!-- First-Plätze -->
+        <g class="chip"><rect x="1102" y="205" width="160" height="46" rx="10"/><text x="1182" y="228" style="font-size:24px">Olivia + Baby</text></g>
+        <g class="chip"><rect x="1270" y="205" width="150" height="46" rx="10"/><text x="1345" y="228">Johannes</text></g>
+        <g class="chip"><rect x="1110" y="330" width="145" height="46" rx="10"/><text x="1182" y="353">Hahnke</text></g>
+        <rect class="seal" x="1095" y="312" width="172" height="82"/>
+        <g class="chip"><rect x="1272" y="330" width="145" height="46" rx="10"/><text x="1345" y="353">Albert</text></g>
+        <rect class="seal" x="1262" y="312" width="166" height="82"/>
+        <g class="chip gold"><rect x="1104" y="408" width="156" height="50" rx="6"/><text x="1182" y="433">Liebesperle</text></g>
+        <g class="chip"><rect x="1272" y="410" width="145" height="46" rx="10"/><text x="1345" y="433">Paul</text></g>
+        <rect class="seal" x="1262" y="396" width="166" height="80"/>
+        <g class="chip"><rect x="1110" y="545" width="145" height="46" rx="10"/><text x="1182" y="568">Linda</text></g>
+        <g class="chip"><rect x="1272" y="545" width="145" height="46" rx="10"/><text x="1345" y="568">Levi</text></g>
+        <!-- First-Galley + Arztkoffer -->
+        <rect class="seal" x="1420" y="300" width="132" height="180"/>
+        <g class="chip"><rect x="1425" y="482" width="122" height="40" rx="8"/><text x="1486" y="502" style="font-size:20px">Arztkoffer</text></g>
+        <use href="#cam" x="1520" y="290"/>
+        <!-- QR Testament -->
+        <g class="qr"><rect x="1406" y="22" width="160" height="160"/><image href="ersatz/qr/QR_testament.png" x="1416" y="32" width="140" height="140" style="image-rendering:pixelated"/></g>
+        <!-- Business Reihe 10 -->
+        <g class="chip"><rect x="2030" y="198" width="135" height="46" rx="10"/><text x="2097" y="221">Miriam</text></g>
+        <rect class="seal" x="2020" y="185" width="155" height="72"/>
+        <g class="chip"><rect x="2030" y="338" width="135" height="44" rx="10"/><text x="2097" y="360">Tim</text></g>
+        <g class="chip"><rect x="2030" y="392" width="135" height="44" rx="10"/><text x="2097" y="414">Lotta</text></g>
+        <rect class="seal" x="2020" y="326" width="155" height="122"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- HAUPTDECK -->
+  <div class="deck" style="top:150mm">
+    <div class="lbl">HAUPTDECK · MAIN DECK</div>
+    <div class="wrap">
+      <img src="lh_hauptdeck.png" alt="">
+      <svg viewBox="0 0 2600 800" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <g id="cam2"><rect x="-22" y="-14" width="32" height="28" rx="4" fill="#1b2a4a"/><path d="M 10 -7 L 30 -18 L 30 18 L 10 7 Z" fill="#1b2a4a"/></g>
+        </defs>
+        <!-- Cockpit in der Nase -->
+        <rect class="seal" x="330" y="235" width="150" height="330"/>
+        <g class="chip"><rect x="335" y="300" width="140" height="46" rx="10"/><text x="405" y="323">Cockpit</text></g>
+        <g class="qr"><rect x="330" y="350" width="150" height="150"/><image href="ersatz/qr/QR_kamera.png" x="337" y="357" width="136" height="136" style="image-rendering:pixelated"/></g>
+        <text class="note" x="405" y="530" style="font-size:19px">Gina</text>
+        <use href="#cam2" x="635" y="400"/>
+        <text class="note" x="640" y="460" style="font-size:22px">Kamera</text>
+        <text class="note" x="760" y="478" style="font-size:22px">Treppe ↑ First</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Legende -->
+  <div class="legend">
+    <img src="lh_legende.png" alt="Legende">
+    <div class="own">
+      <div><svg width="44" height="22"><rect x="2" y="2" width="40" height="18" fill="none" stroke="#c8102e" stroke-width="2.5" stroke-dasharray="6 4"/></svg>SIEGEL: erst öffnen, wenn Kommissar Hahnke dazu auffordert</div>
+      <div><svg width="44" height="22"><rect x="12" y="1" width="20" height="20" fill="#fff" stroke="#1b2a4a" stroke-width="1.5" stroke-dasharray="4 3"/></svg>QR-Code scannen</div>
+      <div><svg width="44" height="22"><rect x="8" y="5" width="16" height="12" rx="2" fill="#1b2a4a"/><path d="M 24 8 L 34 3 L 34 19 L 24 14 Z" fill="#1b2a4a"/></svg>Kamera (Testsystem mit Aufzeichnung)</div>
+    </div>
+  </div>
+  <div class="spec">
+    Länge 72,73 m · Spannweite 79,75 m · Höhe 24,10 m<br>
+    Max. Startgewicht 560 t · Reisegeschwindigkeit 910 km/h<br>
+    Max. Flughöhe 13.100 m · Triebwerke 4 × Rolls-Royce Trent 970<br>
+    Die abgebildete Sitzplananordnung entspricht der Mehrzahl der bei Lufthansa eingesetzten Maschinen dieses Typs.
+  </div>
+</div>
+</body>
+</html>
