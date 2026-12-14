@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kabinenplan LH 772</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Arial,sans-serif;color:#1b2a4a;background:#eef1f5}
+header{background:#1b2a4a;color:#fff;padding:12px 16px}
+header b{font-size:16px;display:block}header small{font-size:12px;opacity:.8}
+.hint{background:#fff7d6;border-bottom:1px solid #e8d88a;padding:8px 16px;font-size:13px}
+.scroller{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:10px 0}
+.plan{min-width:900px;padding:0 10px}
+.lbl{font-size:12px;font-weight:700;letter-spacing:2px;color:#6b7488;margin:10px 0 4px 10px}
+.wrap{position:relative;background:#fff;border-radius:8px;overflow:hidden}
+.wrap img{width:100%;display:block}
+.wrap svg{position:absolute;inset:0;width:100%;height:100%}
+.chip rect{fill:#fff;fill-opacity:.93;stroke:#1b2a4a;stroke-width:3}
+.chip text{font-size:30px;font-weight:700;fill:#1b2a4a;text-anchor:middle;dominant-baseline:central}
+.gold rect{fill:#c99a2e;stroke:#7a5a12}.gold text{fill:#fff;font-size:26px}
+.note{font-size:26px;font-weight:700;fill:#1b2a4a;text-anchor:middle}
+.seal{fill:rgba(200,16,46,.08);stroke:#c8102e;stroke-width:6;stroke-dasharray:16 9;cursor:pointer;animation:pulse 2s infinite}
+.seal:hover{fill:rgba(200,16,46,.2)}
+.seal.open{fill:rgba(56,161,105,.12);stroke:#2f855a;stroke-dasharray:none;animation:none}
+@keyframes pulse{50%{fill:rgba(200,16,46,.2)}}
+.qr{cursor:pointer}.qr rect{fill:#fff;stroke:#1b2a4a;stroke-width:3;stroke-dasharray:9 6}
+.qr text{font-size:24px;font-weight:700;fill:#1b2a4a;text-anchor:middle;dominant-baseline:central}
+.badge{font-size:34px;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;padding:10px 16px;font-size:12.5px;color:#4a5670}
+.legend span{display:flex;align-items:center;gap:6px}
+#prog{padding:0 16px 20px;font-size:13px;color:#4a5670}
+/* Dialog */
+#dlg{position:fixed;inset:0;background:rgba(10,20,40,.6);display:none;align-items:flex-end;justify-content:center;z-index:9}
+#dlg.on{display:flex}
+.sheet{background:#fff;width:100%;max-width:560px;max-height:88vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 18px 28px;animation:up .25s ease}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sheet h3{margin:0 0 4px;font-size:18px}.sheet .sub{font-size:13px;color:#6b7787;margin-bottom:12px}
+.sheet .item{border:1px solid #d5dbe3;border-radius:10px;padding:12px;margin:10px 0}
+.sheet .item b{display:block;margin-bottom:4px}
+.sheet .item p{margin:4px 0;font-size:14px;line-height:1.45}
+.sheet img{width:100%;border-radius:6px;margin-top:6px;display:block}
+.sheet table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+.sheet td{padding:5px 4px;border-bottom:1px solid #eef1f5}
+.paper{background:#fffef6;border:1px solid #e3dcc0;border-radius:4px;padding:12px;font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-size:17px;transform:rotate(-1deg)}
+.box{font-size:12px;color:#8a6d00;background:#fff7d6;border-radius:4px;padding:4px 8px;display:inline-block;margin-top:6px}
+.btns{display:flex;gap:10px;margin-top:16px}
+.btns button{flex:1;padding:13px;border-radius:10px;border:none;font-size:15px;font-weight:700;cursor:pointer}
+.b1{background:#c8102e;color:#fff}.b2{background:#e2e8f0;color:#1b2a4a}
+.warn{font-size:40px;text-align:center}
+a.lnk{display:block;text-align:center;background:#1b2a4a;color:#fff;text-decoration:none;padding:12px;border-radius:10px;margin-top:8px;font-weight:700}
+</style></head>
+<body>
+<header><b>Kabinenplan · Airbus A380-800 · vorderer Bereich</b><small>LH 772 München → Bangkok · Fr 08.09.2023 · am Gate · Akte „Liebesperle“</small></header>
+<div class="hint">Rote Siegel antippen, aber <b>erst öffnen, wenn Kommissar Hahnke es freigibt</b>. QR-Felder antippen öffnet den Link. Plan seitlich wischen. Viel Erfolg, Familie Seitlinger!</div>
+
+<div class="scroller"><div class="plan">
+ <div class="lbl">OBERDECK · UPPER DECK</div>
+ <div class="wrap"><img src="img/lh_oberdeck.jpg" alt="">
+  <svg viewBox="0 0 2600 750" xmlns="http://www.w3.org/2000/svg">
+   <defs><g id="cam"><rect x="-22" y="-14" width="32" height="28" rx="4" fill="#1b2a4a"/><path d="M 10 -7 L 30 -18 L 30 18 L 10 7 Z" fill="#1b2a4a"/></g></defs>
+   <g class="chip"><rect x="1102" y="205" width="160" height="46" rx="10"/><text x="1182" y="228" style="font-size:24px">Olivia + Baby</text></g>
+   <g class="chip"><rect x="1270" y="205" width="150" height="46" rx="10"/><text x="1345" y="228">Johannes</text></g>
+   <g class="chip"><rect x="1110" y="330" width="145" height="46" rx="10"/><text x="1182" y="353">Hahnke</text></g>
+   <g class="chip"><rect x="1272" y="330" width="145" height="46" rx="10"/><text x="1345" y="353">Albert</text></g>
+   <g class="chip gold"><rect x="1104" y="408" width="156" height="50" rx="6"/><text x="1182" y="433">Liebesperle</text></g>
+   <g class="chip"><rect x="1272" y="410" width="145" height="46" rx="10"/><text x="1345" y="433">Paul</text></g>
+   <g class="chip"><rect x="1110" y="545" width="145" height="46" rx="10"/><text x="1182" y="568">Linda</text></g>
+   <g class="chip"><rect x="1272" y="545" width="145" height="46" rx="10"/><text x="1345" y="568">Levi</text></g>
+   <g class="chip"><rect x="1425" y="482" width="122" height="40" rx="8"/><text x="1486" y="502" style="font-size:20px">Arztkoffer</text></g>
+   <use href="#cam" x="1520" y="290"/>
+   <g class="chip"><rect x="2030" y="198" width="135" height="46" rx="10"/><text x="2097" y="221">Miriam</text></g>
+   <g class="chip"><rect x="2030" y="338" width="135" height="44" rx="10"/><text x="2097" y="360">Tim</text></g>
+   <g class="chip"><rect x="2030" y="392" width="135" height="44" rx="10"/><text x="2097" y="414">Lotta</text></g>
+   <!-- QR Testament -->
+   <g class="qr" data-url="https://philsing1.github.io/lh772/testament/"><rect x="1406" y="40" width="160" height="120"/><text x="1486" y="85">▶ QR</text><text x="1486" y="122" style="font-size:20px">Testament</text></g>
+   <!-- Siegel -->
+   <rect class="seal" data-id="wc2" x="800" y="445" width="210" height="162"/>
+   <rect class="seal" data-id="1g" x="1095" y="312" width="172" height="82"/>
+   <rect class="seal" data-id="2g" x="1262" y="312" width="166" height="82"/>
+   <rect class="seal" data-id="2d" x="1262" y="396" width="166" height="80"/>
+   <rect class="seal" data-id="galley" x="1420" y="300" width="132" height="180"/>
+   <rect class="seal" data-id="10k" x="2020" y="185" width="155" height="72"/>
+   <rect class="seal" data-id="tim" x="2020" y="326" width="155" height="122"/>
+   <g id="badges1"></g>
+  </svg></div>
+
+ <div class="lbl">HAUPTDECK · MAIN DECK</div>
+ <div class="wrap"><img src="img/lh_hauptdeck.jpg" alt="">
+  <svg viewBox="0 0 2600 800" xmlns="http://www.w3.org/2000/svg">
+   <defs><g id="cam2"><rect x="-22" y="-14" width="32" height="28" rx="4" fill="#1b2a4a"/><path d="M 10 -7 L 30 -18 L 30 18 L 10 7 Z" fill="#1b2a4a"/></g></defs>
+   <rect class="seal" data-id="cockpit" x="330" y="235" width="150" height="330"/>
+   <g class="chip" style="pointer-events:none"><rect x="335" y="250" width="140" height="46" rx="10"/><text x="405" y="273">Cockpit</text></g>
+   <g class="qr" data-url="https://philsing1.github.io/lh772/kamera/"><rect x="340" y="380" width="130" height="110"/><text x="405" y="420">▶ QR</text><text x="405" y="455" style="font-size:19px">Kamera</text></g>
+   <text class="note" x="405" y="530" style="font-size:19px;pointer-events:none">Gina</text>
+   <use href="#cam2" x="635" y="400"/>
+   <text class="note" x="640" y="460" style="font-size:22px">Kamera</text>
+   <text class="note" x="760" y="478" style="font-size:22px">Treppe ↑ First</text>
+   <g id="badges2"></g>
+  </svg></div>
+</div></div>
+
+<div class="legend">
+ <span><svg width="34" height="18"><rect x="2" y="2" width="30" height="14" fill="none" stroke="#c8102e" stroke-width="2.5" stroke-dasharray="6 4"/></svg>Siegel (zu)</span>
+ <span><svg width="34" height="18"><rect x="2" y="2" width="30" height="14" fill="none" stroke="#2f855a" stroke-width="2.5"/></svg>Siegel geöffnet</span>
+ <span><svg width="22" height="18"><rect x="2" y="1" width="16" height="16" fill="#fff" stroke="#1b2a4a" stroke-width="1.5" stroke-dasharray="4 3"/></svg>QR / Link</span>
+ <span><svg width="30" height="18"><rect x="4" y="4" width="14" height="10" rx="2" fill="#1b2a4a"/><path d="M 18 7 L 27 3 L 27 15 L 18 11 Z" fill="#1b2a4a"/></svg>Kamera (Testsystem)</span>
+</div>
+<div id="prog"></div>
+
+<div id="dlg"><div class="sheet" id="sh"></div></div>
+
+<script>
+const TIM='https://philsing1.github.io/lh772/tim/';
+const SEALS={
+ '1g':{t:'Sitz 1G · Kommissar Hahnke',items:[
+  {b:'Hahnkes privates Handy: Anrufliste',html:`<table>
+   <tr><td>↗ Dienststelle</td><td>09.09.</td><td>08:04</td></tr>
+   <tr><td>↙ Tom (CPT Seitlinger)</td><td>08.09.</td><td>22:41</td></tr>
+   <tr><td>↙ <b>Paul B.</b></td><td>08.09.</td><td><b>21:03</b></td></tr>
+   <tr><td>↙ Mama</td><td>08.09.</td><td>16:34</td></tr>
+   <tr><td>↙ Lotta Polizei</td><td>07.09.</td><td>17:12</td></tr>
+   <tr><td>↗ Mama</td><td>07.09.</td><td>10:11</td></tr>
+   <tr><td>↗ Dienststelle</td><td>06.09.</td><td>12:30</td></tr></table>`},
+  {b:'Zettel aus Hahnkes Rätselheft',html:`<div class="paper">Lösungswort?<br>&nbsp;M O R D M O R<br>&nbsp;D A U F N Q R<br>= P O L I Z E I &nbsp;✓ !!</div>`}]},
+ '2d':{t:'Sitz 2D · Dr. Paul Bakkens',items:[
+  {b:'Kleine Tüte mit weißem Pulver („Beweismittel A“)',html:`<p>Riecht in Wasser aufgelöst leicht nach Zitrone.</p><span class="box">liegt als Gegenstand in der Box</span>`},
+  {b:'Abgerissener Zettel',html:`<div class="paper">Er ist beim Brand gestorben!<br>Mach wie besprochen oder du fliegst auf!</div>`}]},
+ '2g':{t:'Sitz 2G · Albert Moore (Butler)',items:[
+  {b:'Fahndungsplakat in Alberts Tasche',html:`<p><b>BETRÜGER GESUCHT.</b> Tritt unter mehreren Identitäten auf (u. a. Kai Schmidt, John H. Smith). Notorischer Lügner, Aussehen möglicherweise verändert.</p><span class="box">Plakat liegt in der Box</span>`}]},
+ 'tim':{t:'Business 10D/10G · Lotta & Tim',items:[
+  {b:'Tims Handy, nicht gesperrt',html:`<img src="img/tim-karte.jpg" alt=""><a class="lnk" href="${TIM}" target="_blank">▶ Sprachnachricht anhören</a>`}]},
+ '10k':{t:'Business 10K · Miriam Heinrich',items:[
+  {b:'Angebrochene Packung Teelichter',html:`<p>Packung mit 10 Teelichtern, <b>3 fehlen</b>.</p><span class="box">liegt als Gegenstand in der Box</span>`},
+  {b:'Herausgerissene Katalogseite',html:`<img src="img/katalogseite.jpg" alt="">`}]},
+ 'wc2':{t:'WC 2 · Mülleimer',items:[
+  {b:'Schwangerschaftstest',html:`<p>Ein Test, <b>positiv</b>.</p><span class="box">liegt als Gegenstand in der Box</span>`}]},
+ 'galley':{t:'First-Galley · Arztkoffer',items:[
+  {b:'Diktiergerät von Dr. Bakkens',html:`<p>Aufnahme der Leichenschau von heute früh, 09.09.2023, 9:10 Uhr.</p><a class="lnk" href="DIKTIERGERAET_LINK" target="_blank">▶ Aufnahme anhören</a>`}]},
+ 'cockpit':{t:'Cockpit · Kamera-Testsystem',items:[
+  {b:'Funktionskarte am Bildschirm',html:`<div class="item" style="font-family:Menlo,monospace;font-size:14px;background:#0e1116;color:#d6dde6;border:none">CabinCam · WARTUNGSMENÜ<br><br>[ 1 ] Neustart<br>[ 2 ] Herunterfahren<br>[ 3 ] Wiederherstellen<br><br>Option wählen und Kommissar Hahnke mitteilen.</div>`}]},
+};
+const KEY='kabinenplan-v1';
+let LS;try{localStorage.setItem('_t','1');LS=localStorage}catch(e){LS={getItem:()=>null,setItem:()=>{}}}
+let opened=JSON.parse(LS.getItem(KEY)||'[]');
+const dlg=document.getElementById('dlg'),sh=document.getElementById('sh');
+function paint(){
+ document.querySelectorAll('.seal').forEach(s=>s.classList.toggle('open',opened.includes(s.dataset.id)));
+ ['badges1','badges2'].forEach(id=>document.getElementById(id).innerHTML='');
+ document.querySelectorAll('.seal').forEach(s=>{const o=opened.includes(s.dataset.id);const x=+s.getAttribute('x')+ +s.getAttribute('width')-4,y=+s.getAttribute('y')+4;
+  const g=s.ownerSVGElement.querySelector('[id^=badges]');g.insertAdjacentHTML('beforeend',`<circle cx="${x}" cy="${y}" r="20" fill="${o?'#2f855a':'#c8102e'}"/><text class="badge" x="${x}" y="${y+1}" fill="#fff" style="font-size:24px">${o?'✓':'🔒'}</text>`)});
+ document.getElementById('prog').textContent=`Geöffnete Siegel: ${opened.length} von 8`;
+}
+function show(id){const S=SEALS[id];
+ sh.innerHTML=`<h3>${S.t}</h3><div class="sub">Siegel geöffnet</div>`+S.items.map(i=>`<div class="item"><b>${i.b}</b>${i.html}</div>`).join('')+`<div class="btns"><button class="b2" id="cl">Schließen</button></div>`;
+ dlg.classList.add('on');sh.scrollTop=0;document.getElementById('cl').onclick=close}
+function ask(id){const S=SEALS[id];
+ sh.innerHTML=`<div class="warn">🔒</div><h3 style="text-align:center">${S.t}</h3><p style="text-align:center;font-size:15px">Hat Kommissar Hahnke dieses Siegel im Chat freigegeben? Nicht schummeln, Tom sieht alles. 👨‍✈️</p><div class="btns"><button class="b2" id="no">Noch nicht</button><button class="b1" id="yes">Ja, öffnen</button></div>`;
+ dlg.classList.add('on');document.getElementById('no').onclick=close;
+ document.getElementById('yes').onclick=()=>{if(!opened.includes(id))opened.push(id);LS.setItem(KEY,JSON.stringify(opened));paint();show(id)}}
+function close(){dlg.classList.remove('on')}
+dlg.onclick=e=>{if(e.target===dlg)close()};
+document.querySelectorAll('.seal').forEach(s=>s.onclick=()=>opened.includes(s.dataset.id)?show(s.dataset.id):ask(s.dataset.id));
+document.querySelectorAll('.qr').forEach(q=>q.onclick=()=>window.open(q.dataset.url,'_blank'));
+paint();
+</script>
+</body></html>

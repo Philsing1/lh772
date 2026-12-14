@@ -81,7 +81,7 @@ const AREAS = [
    'Hier steht auch der Arztkoffer von Dr. Bakkens, in Crew-Verwahrung. Daneben sein Diktiergerät: Er hat heute früh hier an Bord die Leichenschau gemacht. Ist ja sogar Pathologe, der Mann.',
    'Öffnet das Siegel „First-Galley“.' ]},
  { id:'cockpit', match:t=>has(t,'cockpit','gina','kapitaen','beckmann','flight deck'), seal:'Cockpit', msgs:[
-   'Das Cockpit. Die Kapitänin hat mich reingelassen. Ihre Uniform ist übrigens tadellos, fast schon nagelneu. Meinem geschulten Auge entgeht nichts.',
+   'Das Cockpit. Eigentlich ja Ihr Arbeitsplatz, Tom! Heute sitzt da Ihre Vertretung, die Reserve-Kapitänin. Die hat mich reingelassen. Ihre Uniform ist übrigens tadellos, fast schon nagelneu. Meinem geschulten Auge entgeht nichts.',
    'Hinter dem Kapitänssitz steht ein Pilotenkoffer, abgeschlossen. Das ist Privatgepäck, da brauche ich einen richterlichen Beschluss. Lassen wir den erst mal.',
    'Aber: Hier läuft das Kamera-Testsystem. Da liegt eine Funktionskarte mit dem Menü. Öffnet das Siegel „Cockpit“ und sagt mir, was ich drücken soll.' ]},
 ];
@@ -133,12 +133,12 @@ async function handle(raw){const t=norm(raw); if(!t)return;
  if(t=='reset spiel'){LS.removeItem(KEY);location.reload();return}
  if(!S.started){
   if(has(t,'gemaelde','gemalde','gemaelte')){S.started=true;save();return say([
-   'Ah, da seid ihr ja! Gottlieb Hahnke hier, Polizei Klein-Borstelheim. Danke, dass ihr mir helft. Ich steh ganz schön unter Druck.',
+   'Hey Tom! 👋 Und hallo Sigrid, Julian, Philipp und Stefania! Gottlieb Hahnke hier, Polizei Klein-Borstelheim.','Danke, dass ihr mir helft. Ich steh ganz schön unter Druck. Tom, wie geht\'s dem Magen?',
    'Kurz zur Lage: Der Flieger ist versiegelt, alles ist noch an Bord. Nur ich darf rein. Ich bin eure Augen und Hände.',
    'Schaut auf den Kabinenplan und nennt mir einen Sitzplatz oder Bereich, z. B. „1A“ oder „Galley“. Dann geh ich hin und erzähle euch, was ich finde.',
    'Wichtig: Versiegelte Bereiche öffnet ihr erst, wenn ich es sage. Die Personalakten aller Beteiligten liegen euch ausgedruckt vor.',
    'Und wenn ihr beim Entschlüsseln nicht weiterkommt, schreibt einfach „Code“. Los geht\'s! 🕵️'])}
-  return say(['Hallo? Wer ist da? Nennt mir bitte zuerst das Codewort aus dem Ermittlungsauftrag.'])}
+  return say(['Hallo? Familie Seitlinger, seid ihr das? Nennt mir bitte zuerst das Codewort aus dem Ermittlungsauftrag.'])}
 
  // Fallfragen-Modus
  if(S.q>=0 && !S.done){const Q=QUESTIONS[S.q];
@@ -147,9 +147,9 @@ async function handle(raw){const t=norm(raw); if(!t)return;
    S.q++;save();
    if(S.q>=QUESTIONS.length){S.done=true;save();return say([Q.yes,
     'Ihr habt es geschafft. Alle zehn Fragen gelöst! 🎉',
-    'Herr Kapitän, Ihnen gebührt die Ehre: Bitte öffnen Sie jetzt den Pilotenkoffer. Den Beschluss hab ich gerade bekommen. 😉',
+    'Tom, Herr Kapitän, Ihnen gebührt die Ehre: Bitte öffnen Sie jetzt den Pilotenkoffer. Den Beschluss hab ich gerade bekommen. 😉',
     ...(CFG.finaleAudio?['Und hier noch meine Zusammenfassung zum Anhören: '+CFG.finaleAudio]:[]),
-    'Danke, ihr wart großartig. Ich schlage euch alle als Polizist des Monats vor. Nach mir natürlich.'])}
+    'Danke, Familie Seitlinger, ihr wart großartig. Tom hatte recht: die beste Ermittlertruppe der Welt. Ich schlage euch alle als Polizist des Monats vor. Nach mir natürlich.','Und Tom: Nächstes Mal fliegen Sie selbst. Dann passiert so was auch nicht. Frohe Weihnachten! 🎄'])}
    return say([Q.yes, QUESTIONS[S.q].q])}
   return say([Q.hint && Math.random()<.5 ? Q.hint : 'Hm, das glaube ich nicht. Schaut nochmal in die Unterlagen.', 'Nochmal: '+Q.q.replace(/^.*?: /,'')])}
  if(S.done) return say(['Der Fall ist gelöst! Habt ihr den Pilotenkoffer schon aufgemacht? 😄']);
@@ -158,10 +158,10 @@ async function handle(raw){const t=norm(raw); if(!t)return;
  if(has(t,'code','entschluessel','dekodier','scheibe','verschluessel')) return say([
   'Also, das mit der Scheibe geht so: Ihr braucht ein Codewort. Das schreibt ihr immer wieder über den Geheimtext, Buchstabe für Buchstabe.',
   'Dann stellt ihr auf der Scheibe für jeden Buchstaben den Codewort-Buchstaben ein und lest den echten Buchstaben ab.',
-  'Ich hab das gestern in meinem Rätselheft geübt: MORD über DAUFNQR ergibt POLIZEI. Passt doch!',
+  'Ich hab das gestern in meinem Rätselheft geübt: MORD über DAUFNQR ergibt POLIZEI. Passt doch! Julian und Philipp, ihr seid doch die Jungen, ihr kriegt das hin.',
   'Jeder Verbrecher wählt sein eigenes Codewort. Oft etwas Persönliches, eine Stadt oder so.']);
  if(has(t,'hilfe','tipp','hinweis','was nun','weiter')){const r=remaining();
-  if(r.length) return say(['Es sind noch '+r.length+' versiegelte Bereiche, in denen ich noch nicht war. Schaut auf den Kabinenplan, wo noch Siegel kleben.']);
+  if(r.length) return say(['Es sind noch '+r.length+' versiegelte Bereiche, in denen ich noch nicht war. Sigrid, Sie haben doch bestimmt den Überblick? Schaut auf den Kabinenplan, wo noch Siegel kleben.']);
   if(!S.restored) return say(['Wir müssen noch das Kamera-System im Cockpit wiederherstellen. Was steht auf der Funktionskarte?']);}
  if(S.visited.includes('cockpit')){
   if(has(t,'wiederherstell','restore')){ if(S.restored) return say(['Hab ich schon gemacht. Die gelöschten Aufnahmen sind im Kamera-Portal sichtbar.']);
@@ -177,7 +177,7 @@ async function handle(raw){const t=norm(raw); if(!t)return;
   await say(first?a.msgs:['Da war ich schon. '+a.msgs[a.msgs.length-1]]);
   if(first) return checkFinale(); return}
  const f=FLAVOR.find(f=>f.match(t)); if(f) return say(f.msgs);
- return say(['Hm, damit kann ich nichts anfangen. Nennt mir einen Sitzplatz oder Bereich aus dem Kabinenplan, z. B. „2D“ oder „Cockpit“.']);
+ return say([Math.random()<.3?'Tom, ich bin Polizist, kein Pilot. Bitte in einfachen Worten: Nennt mir einen Sitzplatz oder Bereich, z. B. „2D“ oder „Cockpit“.':'Hm, damit kann ich nichts anfangen. Nennt mir einen Sitzplatz oder Bereich aus dem Kabinenplan, z. B. „2D“ oder „Cockpit“.']);
 }
 
 async function checkFinale(){
