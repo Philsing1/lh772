@@ -1,0 +1,116 @@
+# Notizen Fall (Hidden Games, Yacht/Schiff)
+01 Telecomi Mailbox-Karte: Kurzwahl 5500, DE +49 40 2999 609 09, AT +43 720 080 512, CH +41 44 505 11 44, www.telecomi.de; braucht letzte 4 Ziffern Rufnr + 4-stellige PIN
+02 Postkarte Kolumbien 17.08.2023 an Gina Bachmann, Elbsandstr 32, 22767 Hamburg: "Liebe Schwester... Stadt in der wir aufgewachsen sind" Code: YTEA TDBR MXDLBTZSRHZ (Codewort = Stadt der Kindheit)
+03 Chiffrierscheibe (Vigenere-artig): Ring1 verschlüsselt, Ring2 entschlüsselt, Buchstabe vom Codewort
+04 Chat Gottlieb Hahnke -> Lotta: Do 07.09.23 Abfahrt morgen 16 Uhr. Schichtplan Bewachung Gemälde: 16-20 Lotta, 20-24 Hahnke(Ich), 0-4 Tim, 4-8 Miriam. Fr 08.09: 20:50 Lotta an Bar Champagner, Hahnke "nur kleines Glas, muss durchhalten" 20:52; 20:55 kommt gleich; 21:25 Lotta: Heiratsantrag vorbereitet, "Du warst nicht beim Gemälde - bist du auf Klo?" hole Schatz, mache Antrag.
+05 Deckplan Yacht: Brücke (QR), Salon (QR), Suite, Esszimmer, WC; Kabinen: 1 Hahnke, 6 Miriam, 7 Albert, 8 Levi (+ weitere, versiegelt "erst nach Aufforderung öffnen")
+06 Promotionsurkunde Paul Bakkens geb 10.05.1972 Kiel, Dr. med., Diss "Mikrobielle Tarnung", Robert-Koch-Uni Groß-Borstelheim 26.02.2002
+07 Telecomi SIM-Karte: +49 157 3599 0033, PIN 7954 (rubbel), PUK 868759?, handschr. "Mein Geb-Jahr" (=neue PIN?)
+08 Zettel: "Geld ist überwiesen. Verwendungszweck: Mona Lisa. Heute Abend muss der Bulle die Weide verlassen. 21:00 Uhr!"
+09 Einladung Entwurf Hochzeit 16.03.2024, 11 Uhr (statt 12:30) Standesamt Kirchplatz 15 Klein-Borstelheim; Feier 15 Uhr Hotel Kristall Festplatz 3; QR telecomi.de/facecall/lottak "bei Lotta anrufen"; Kunde: Frau Klingethöfer(?)
+10 Postkarten-Vorderseite Mandala-Muster
+11 Zerknüllter Brief durchgestrichen: "Es tut mir leid was vorhin passiert ist. Wir wollten nicht dass du es so erfährst. Ich bin dein richtiger Vater. Wir konnten es dir bisher"
+12 Kaffee-Klatsch Aug 2023 S.12: Linda Silberstein (Ex-Bachelor-Kandidatin), verheiratet seit 1,5J mit Johannes Silberstein, Sohn des Künstlers Georg Silberstein; DayLive sexy_linda_xo, day-live.com; Artikel Drogen Scopolamin (riecht nach Zitrone, macht gefügig/müde) Text J. Sollich; Babyphone-App mamis-auszeit.de
+13 Karte "Liebe Olivia, wenn du irgendwann die Wahrheit wissen möchtest, schau hinter den Mond, wenn er sich vor die leuchtende Sonne schiebt. Deine Mama" (Hinweis: Sonnenfinsternis -> Mandala-Postkarte? / Rätsel)
+14 Liniertes Zettelchen: 3 Mondsicheln (2 umrandet, 1 ausgemalt), Kaffeefleck
+15 Chat Hahnke<->Lotta: Mo 03.07.23 Hahnke: Familie Silberstein, Hannelore gute Freundin, Mann berühmter Maler kürzlich gestorben, letztes Gemälde Anfang Sept nach London zur Auktion überführen, bewachen - Lotta, Tim, Miriam. Lotta: Mittagessen Italiener. Di 05.09.23 Lotta: will Schatz heiraten, Bild als Rahmen für Antrag, "nicht ganz korrekt", Bild bleibt ganz. Hahnke 10:20 "da können wir was machen".
+16 Deckplan unten: Kabine 1 Hahnke, 2 Olivia, 3 Lotta & Tim, 4 Linda & Johannes, 5 Paul, 6 Miriam, (7 Albert, 8 Levi), Serverraum, Krankenzimmer, Heck mit Beiboot "Wavecrest Sport 22"; alle Kabinen versiegelt "erst nach Aufforderung öffnen"
+17 Handy (Requisit, Rückseite)
+18 Medikamentenschrank (Krankenzimmer?): Schwangerschaftstests "Auf Nr. sicher!", Ibolufen Schmerztabletten, "good night" Schlaftabletten, Pflaster, HELP ME Notfallbox
+19 Polizeiblatt "Weitere Personen nicht an Bord": Hannelore Silberstein +58 (verst. Sommer 2023, "meine ehemalige Liebschaft :( lange her" - Notiz des Ermittlers?), Georg Silberstein +72 verst 15.06.2023 berühmter Künstler, verheiratet. April 1995 erste Frau Selbstmord, Sohn Johannes 10 J. Herbst 1995 Hannelore+Georg kennengelernt. Harvey Schwarz 32 J. Kumpel von Johannes (Quad-Foto am Meer). "Rückseite beachten!"
+20 Foto Handy: App Mamis Auszeit, angemeldet als Oliv22_, Status schläft, 3 neue Aufzeichnungen Schlafverhalten (online abrufbar mamis-auszeit.de). Handy hat Mondsichel-Anhänger (-> Olivias Handy? Mond!)
+21 Zeitstrahl-Blatt 08.09.2023 20:00-21:30 Feueralarm 21:30. Personen: PK Hahnke (Schichtbeginn 20:00), Lotta, Miriam, Tim, Johannes, Olivia, Linda, Paul, Levi, Gina, Albert. Testamentsverlesung 20:00: Miriam, Johannes, Olivia, Linda, Levi, Albert.
+22 Tatortfoto: Pistole, Club Fitness Karte Personalnummer 5397, Polizeiausweis(?), Toast, Flaschen, Alufolie, roter Stoff
+23 Nordsee-Karte: durchgestrichen Bohrinsel Brent 3, Windpark N9, Leuchtturm Norderney; Radarstationen Helgoland, St Peter-Ording, Esens. Boote: Oceanus Power 700 20km/10min, Wavecrest Sport 23 12km/10min, Aquonic Jet Tender 840 16km/10min. (Yacht-Beiboot = Wavecrest Sport 22? check)
+24 Radar Helgoland 08.09.2023 21:45: Schiffe Echolon, Posi, Isamu, Bahar, Albatross, Regina, Neptun(<8km SW), Elit, Destiny. Ringe 8/16/24/32 km
+25 Leeres Notizblatt Hidden Games
+26 Chat Miriam->Lotta: Do 06.07.23 Kreuzfahrt bei Familie Silberstein, Bild bewachen; Foto Yacht "Destiny" (=Yacht-Name! auf Radar Destiny ~28km SW von Helgoland 21:45). Fr 25.08.23 DayLive-Link day-live.com/art_hunter_ (Online-Inhalt!)
+27 Anrufliste (Handy unter Kabine 1 Hahnke-Lasche?): Dienststelle 09.09 08:04 (ausgehend); Paul B. 08.09 21:03 (eingehend); Mama 08.09 16:34; Lotta Polizei 07.09 17:12 (ausgehend); Mama 07.09 10:11; Dienststelle 06.09 12:30. -> wessen Handy? (Paul B. ruft an; "Lotta Polizei" -> nicht Polizist; vermutlich Olivia oder Gina). Klappe an Kabine 1/2.
+   Badezimmer Suite: Leichenumriss in Badewanne-Bereich (Tatort Suite-Bad)
+28 Kreditkarte Credit United Kai Schmidt 9865 1563 9101 1121 09/28 (Alias des Betrügers)
+29 Save the Date 16.03.2024 Lotta und Tim "Wir sagen JA"
+30 Fahndung Betrüger: mehrere Identitäten Kai Schmidt, John H. Smith; notorischer Lügner; Aussehen verändert (Glatze, Brille, Schnurrbart). Deckplan vorn: Kabine 9 Gina, 8 Levi, 7 Albert, Bar, WC, Brücke(QR), Salon. Lasche unter Bar/WC: positiver Schwangerschaftstest. Polaroid "...mber, 36 J." "...milie" (Rückseite Personenblatt)
+SPIEL: Hidden Games "Tödliche Überfahrt" (Yacht Destiny, Fr 08.09.2023). OPFER: Johannes Silberstein †38 (Leiche im Suite-Bad)
+31 Flyer Kunstauktion London - Das letzte Gemälde von Georg Silberstein
+32 Chat Johannes->Harvey Fr 08.09.23: 14:20 "losgefahren, auf Weg nach London. Heute Abend wird es richtig knallen in der Familie. Melde mich danach." Harvey 14:28 Zeig es ihr! J 14:30 "danach schnappe ich mir eine der Polizeimiezen, glaube die steht auf mich, nach außen glückliche Ehe". 21:05 Video + QR telecomi.de/backup/harveys ; 21:17 "Video konnte nicht gesendet werden" (Video verschwommen). -> Handy-Chat ist Harveys Handy (Johannes sendet)
+33 PERSONENÜBERSICHT (Alter 09.09.2023): Team Polizei: Lotta Klingelhöfer 29, Miriam Heinrich 19, Tim Kitzmann 33. Gina Beckmann Kapitänin (Alter nicht verraten). Paul Bakkens 51 Leibarzt d. Familie. Albert Moore 54 Butler & Koch. Levi Schomber 36 Anwalt d. Familie. Linda Silberstein 26 verheiratet mit Johannes Silberstein †38. Johannes & Olivia Silberstein 27 Geschwister; Olivia mit Baby an Bord. (Hahnke = Polizeikommissar, Leiter)
+34 Spielbox-Cover
+35 Gesamter Deckplan: Bug Kabine Kapitän? ("Kabine 9 Gina" + vorne Steuer?), Bar, Brücke, Suite, Salon, Esszimmer, Kabinen 1-6, Serverraum, Krankenzimmer, Heck Beiboot
+36 Gutschein Hotel Royal Nr. 563895, Übernachtung Doppelzimmer etc. für 2 Pers, gültig bis Dez 1995 (-> Affäre 1995?)
+37 Rückseite Anleitung: Materialliste: Anleitung, Grundriss Yacht, Handy (Ermittlungsauftrag), 8 DIN-A4-Seiten, 10 Fotos, 4 Chatnachrichten, 2 kleine Notizzettel, Entwurf Hochzeitskarte, Flyer Kunstauktion, kleine Tüte, Postkarte, Kreditkarte, Visitenkarte Telecomi, Hotelgutschein, Dekodierscheibe, transparente Radarkarte. Online: hidden.games/tatort/fallakte, call.telecomi.de (Ausland)
+38 Flyer-Rückseite: Gemälde "Der Mond" (nicht zu verkaufen) - roter Kreis auf hell/dunkel abstrakt. (Bezug: "hinter den Mond schauen wenn er sich vor die Sonne schiebt" -> Versteck hinter dem Gemälde?)
+39 Handy Ermittlungsauftrag Kommissar Hahnke Sa 09.09.23: QR hahnke.polizei-klein-borstelheim.de, Codewort "Gemälde". "Bestimmen Sie eine Person, die mit mir kommuniziert..." Sprachnachricht. (Online-Chatbot!)
+40 Laschen an Deckplan: Anrufliste neben Kabine 1/2; Foto Tim im Video-/Anruf "0:06 Wischen zum Abbrechen" + QR; Diktiergerät/Recorder 00:02:38 mit QR (Krankenzimmer?). Unten Zettel "Brand- und Wundgel ... Hilfe... für Erste-Hilfe-Kollege?" (Krankenzimmer-Liste)
+41 Gutschein-Rückseite: Deine Auszeit zu zweit 250 DM, gekauft Dez 1994, eingelöst Sep 1995. "Gottlieb, du darfst mich bald wieder verhaften... Hannelore" -> Affäre Hahnke+Hannelore Sep 1995 => Olivia (27, geb. ~1996) ist Hahnkes Tochter! (Hannelore/Georg kennengelernt erst Herbst 1995)
+42 Tüte weißes Pulver mit Fingerabdruck "Bitte prüfen Sie den Inhalt!" (-> Scopolamin? Fingerabdruck abgleichen)
+43 Foto Lieferschein an Gina Beckmann, Elbsandstr 32 Hamburg, +49 157 3599 0033 (=SIM-Karte 07 gehört Gina!), zugestellt 17.08.2023, Sonderaktion 99,99€ BEZAHLT, Digital Maritime "weltweiter Zugriff auf Ihren Schiffscomputer" Passwort Bordcomputer: DE64QYJU. Kapitänsmütze, Seekarte.
+44 Chat Lotta<->Miriam: Di 05.09: Lotta will Heiratsantrag SELBST machen auf Schiff (Gemälde handelt von Liebe), 4 Jahre Paar, Karten entworfen. Miriam: "warte damit, wer weiß was die Zukunft bringt". Lotta: Ring gekauft, mit Gottlieb abgesprochen. Fr 08.09 15:03 Lotta: "Halte dich von Johannes fern, ekliger Typ, hat mich angemacht und belästigt. Mit seiner Schwester hat er sich gestritten und ihr sogar gedroht!" Miriam 15:06 Danke. 21:22 Lotta: gehe in Suite, Herz aus Kerzen, hole Schatz, order Champagner. Miriam 21:30 "Nein, warte noch! Wo bist du??"
+45 Auktionsflyer innen: Georg verstarb 15.06.2023 nach Krankheit; "Die Liebesperle" Auktion 12.09.2023 London, Auktionsnr 4589. Perle in Muschel, Palmen.
+46 Foto Hannelore neben Gemälde "Der Mond" (roter Kreis) auf Staffelei
+47 Foto verbranntes Gemälde auf Staffelei, Feuerlöscher, weiße Tabletten auf Boden (Tatort Suite nach Brand)
+48 Laschen: "Funktion Serverraum: Neustart / Herunterfahren / Wiederherstellen - wählen Sie und teilen es Hahnke mit" (Online-Entscheidung). Zettel blau: "Er ist beim Brand gestorben! Mach wie besprochen oder du fliegst auf!" + Telecomi-Fernbedienung mit QR (bei Kabine 4/5). Beiboot = WAVECREST SPORT 23 (12 km/10 min).
+49 Foto Hannelore + Albert Moore (Butler) Händchen haltend, eng
+50 Ermittlungsanleitung: Spielcode LYLJLVHW; Fallfragen hidden.games/tatort/8q; Hinweise hidden.games/tatort/8h
+51 Deckplan Bug: Küche & Crewraum, Bar, Kabine 9 Gina (Bademantel), 8 Levi, 7 Albert (versiegelt), WC (versiegelt)
+52 Tatortfoto: Johannes tot im Bademantel auf Badezimmerboden (Suite-Bad), Zettel/Tütchen am Waschbecken
+53 Karte Juni 2023 "Glückwunsch zum Dienstjubiläum. Schön dich nah zu haben! Danke für langjährige Unterstützung. Deine Hannelore" (an Albert? oder Hahnke?)
+54 Karte "Darfst du mir später ausziehen!" (Anhänger an Geschenk? z.B. Ring/Kleid)
+55 Inventarliste Medizinschrank Yacht Destiny: Ibolufen 2, Help me 1, Schwangerschaftstest 4, Schlafmittel good night 2, Pflasterrolle 3, Verbandspäckchen 2, Handdesinfektion 3; geprüft 08.09.23 14:00 G. Beckmann. Verbandsbuch: Schwangerschaftstest 1 Gina B. 20:25 08.09.23; Brand-und Wundgel aus Help me für Erste Hilfe bei Kollegin, Lotta K. 21:36 08.09.23. (Foto 18: Schrank zeigt nur 3 Tests? 1 Schlafmittel? -> Abgleich: fehlende Schlafmittel!)
+56 Kreditkarte Rückseite: Unterschrift K. Schmidt, CVC 864, Fingerabdruck (-> Abgleich mit Tüten-Fingerabdruck)
+57 Foto Bauch mit Tattoo (Rosen/Blätter), Frau im Crop-Top -> Tattoo identifiziert Person (Video verschwommen?)
+58 Deckplan gesamt
+ONLINE 1 Hahnke-Bot: Login Spielcode; Hahnke Personalnummer 2846 (Fitnesskarte am Tatort 5397!). Sprachnachricht: Hannelore alte Freundin, "gemeinsame Stunden" vor Ehe mit Georg. Familie lebte auf Insel Borstelum. Georg starb Sommer an Krankheit, Leibarzt Paul Bakkens bis zum Schluss. Hannelore kurz danach schwerer Unfall, starb im Krankenhaus. Gemälde >1 Mio €, Yacht Borstelum->London. Kollegin zündete Kerzen neben Gemälde (Antrag, nur Rosenblätter genehmigt) -> Brand. Johannes starb an Rauchvergiftung im Nebenraum nachdem er Gemälde gelöscht hatte; Tüte weißes Pulver neben ihm ("Koks"). Hahnke: schaute TV, ließ sich Champagner bringen, "sehr fruchtig" -> sehr müde (=Scopolamin!), Anruf erhalten, verließ Wachposten. Polizeiserver-Login kommt (IT Borstelum, max 1h).
+ONLINE 2 QR Salon = Video Testamentsverlesung (gefilmt von Miriam Heinrich auf Johannes' Wunsch). Anwesend: Linda, Johannes, Olivia (mit Baby), Albert; Anwalt Levi verliest. Vermögen: Anwesen + 3,2 Mio €, Gemälde geschätzt 1,5 Mio. Erbe an Blutsverwandte. Johannes: Vaterschaftstest -> Olivias Vaterschaft (Georg) zu 99,9% ausgeschlossen; "hast dich in Familie geschlichen wie deine Mutter. Alles wird mir gehören." Levi beendet Aufnahme.
+ONLINE 3 QR Johannes-Chat (telecomi backup harveys, Video 21:05 an Harvey): Johannes in der Suite, zeigt Gemälde ("1,5 Mio gehören jetzt mir, Schwester richtig gezeigt"), Schiff gehört auch ihm. Lässt Bad ein, Bademantel, zeigt Koksbeutel. Klopfen an Tür -> unsichtbare Person reicht ihm CHAMPAGNERGLAS. "Leute hier nervig, bereite alles vor, ein paar Lines, melde mich gleich." (2. Video 21:17 nicht gesendet, verschwommen)
+ONLINE 4 QR Hochzeitseinladung = Facecall Lotta: Kerzen angezündet, nur 10 Min weg, ging so schnell, "total merkwürdig"; wusste nicht dass Johannes im Bad nebenan; "zugekokst"; schiebt Schuld auf Gottlieb (Posten verlassen). Antrag für ihren Schatz, Hochzeit. Aus dem Off ruft jemand (männl.? "mit denen bin ich auch im Kontakt") Lotta weg.
+ONLINE 5 (Screenshot) Facecall Tim: sitzt in Kabine, Polizei-Shirt/Cap, Sektflasche/Champagnerflasche im Schoß, Schiffsuhren/Barometer an Wand -> Transkript fehlt noch
+ONLINE 5 Tim Facecall (an Kumpel): kurz vor 21:00 an Bar. Dort: Lotta + Olivia ("Schnöseltochter", aufgelöst, heult) mit Champagner; Arzt Paul an Bar, schon betrunken. Butler Albert mixt Tim Gin Tonic. Tim in Ecke am Handy. Paul geht irgendwann raus, nimmt noch ein GLAS mit. Lotta holt Taschentücher für Olivia + "muss noch was erledigen". Butler geht kurz raus, Tim wartet paar Minuten. Lotta kommt zurück, nervös, will ihm was zeigen (Antrag) - Tim keine Lust. Feueralarm, Lotta Panik, Tim bleibt sitzen. "Bild über Liebe, nicht schade drum."
+ONLINE 6 Fernbedienung = Telecomi TV Mediathek:
+ - Aufzeichnung 15.08.23 15:05 Teleshopping: originalgetreue KOPIE von "Die Liebesperle" mit Rahmen, 39,99 (August teurer), Artikelnr 522683 (= Lieferschein Gina Beckmann 99,99€ zugestellt 17.08.2023!) -> Gina besitzt Kopie
+ - Live 08.09.23 20:35 Talk "Dominik" Thema Frauen und ihre Männer: Anruferin: lange Affäre mit älterem Mann, der mit anderer zusammen ist und sie jetzt heiratet, sie ist schwanger von ihm, Freundin weiß nichts. Dann Sexy Linda XO: sucht Männer nach Kontostand, "wenn sie früh ins Gras beißen erbt man".
+ - Live 08.09.23 20:30 Wortsuche DAUFNQR: Anrufer Hahnke (auf Yacht) -> "POLIZEI" mit Codewort MORD + Dekodierscheibe (erklärt Methode: Klartext = Geheim + Schlüssel). -> Hahnke um 20:30 vor TV = Alibi/TV-Zeitpunkt
+POSTKARTE GELÖST: Codewort FLENSBURG -> "DEIN LEVI SCOPOLAMINE" -> Absender Levi = Bruder von Gina! Levi brachte Scopolamin aus Kolumbien (17.08.2023) für Gina. Gina+Levi Geschwister aus Flensburg.
+ONLINE 7 Bordcomputer digital-maritime (Destiny / DE64QYJU): Feueralarm 21:32 Suite. Beiboot zu Wasser 21:25, zurück 22:05. Türscanner Außenbereich mit Karte Levi Schomber 21:23 und 22:07. Zugangscode Serverraum 696418. Videoüberwachung-Link. Schiffsgeschwindigkeit-Diagramm (fehlt noch).
+ -> Levi fährt 21:25-22:05 (40 min) Beiboot Wavecrest 23 = 12km/10min -> max 20 min hin = 24 km -> trifft Schiff (Radar 21:45 Helgoland) - bringt Original weg?
+ONLINE 8 Schiffsgeschwindigkeit: ab 16 Uhr ~21 kn, 18-19:30 ~16 kn, ab 20:00 bis ~22:50 STILLSTAND (0 kn), danach 6 kn, ab ~0 Uhr 21 kn. -> Destiny lag 20-22:50 still (Radar-Position 21:45 = Liegeplatz)
+ONLINE 9 Videoüberwachung:
+ V1 [WIEDERHERGESTELLT] Gang zur Außentür: Gina (Kapitänin, Zöpfe, Uniform) übergibt eingewickeltes Gemälde an Levi (weißes Hemd).
+ V2 Krankenzimmer 20:25: Gina nimmt Schwangerschaftstest, trägt ins Verbandsbuch ein (legitim).
+ V3 Krankenzimmer 20:50: Frau, lange dunkle Haare, heller langer Cardigan/Morgenmantel, nimmt etwas aus Schrank (NICHT im Verbandsbuch) und verschwindet.
+ V4 gleiche Frau mit Champagnerglas geht Treppe hoch (Richtung Suite?).
+ V5 Bar 21:12: Olivia (hält Kopf, aufgelöst, Champagner) + Paul (Glatze, Brille, weißes Hemd) reden, Paul geht. Tim hinten mit Cap am Handy.
+MEDIZINSCHRANK Foto 18: Schwangerschaftstests 3 (Liste 4 - 1 Gina = ok), good night Schlafmittel nur 1 (Liste 2) -> 1 Packung Schlafmittel FEHLT ohne Eintrag -> Frau aus V3 20:50!
+ONLINE 10 Mamis Auszeit Login: Oliv22_ / moon22 (ältere Auflage moon15596). Passwort ist durchgedrückte Schrift auf Zettel mit 3 Monden (schraffieren). Validierungscode Hinweise = Spielcode.
+ONLINE 11 Babyphone (Olivias Baby wird von LINDA in Kabine 4 Linda&Johannes betreut):
+ 20:24 weint: Linda legt Baby hin, will Online-Shopping, Baby schreit, Linda hilflos.
+ 20:43 weint/sehr laut: Johannes kommt in "unsere Kabine", Streit: Shopping, hat Artikel gelesen (Kaffee-Klatsch, nur aufs Geld aus), LÄSST SICH SCHEIDEN, Ehevertrag!, ändert Testament nach Rückkehr, geht in die Suite chillen.
+ 20:54 unruhig: Linda Selbstgespräch "keiner lässt sich von mir scheiden... das wird er noch sehen", knistern.
+ => LINDA Motiv (Scheidung+Ehevertrag = nichts; als Witwe erbt sie). Video 20:50 Frau dunkle Haare nimmt Schlafmittel = Linda. Bringt Champagner 21:05.
+ONLINE 12 DayLive art_hunter_ ("Ant", Kunstkanal): schleicht aufs Anwesen Silberstein, filmt durch Atelierfenster: HANNELORE (Hut, Locken, gestreifter Pulli) malt "Die Liebesperle"! -> Das "letzte Gemälde von Georg" wurde von Hannelore gemalt (Georg war schwer krank) -> Bild ist eigentlich kein echter Georg Silberstein / Fälschung. (Foto 46: Hannelore neben "Der Mond" -> evtl. malte sie auch das)
+ONLINE 13 DayLive sexy_linda_xo (6 Videos): (1) Erster Mann "Dieter" plötzlich verstorben, "ganz friedlich eingeschlafen", lebt gut vom Erbe, bereit für neue Männer (=Muster Schlafmittel!). (2) Heiratsantrag/Ehevertrag von Johannes. (3) Shopping, Date mit Johannes im Café. (4) Krankenhaus: Schwiegermutter Hannelore nach Unfall verstorben. (5) London, Auktionshaus angeschaut. (6) Koffer packen für Yacht: eigentlicher Kapitän krank geworden, LEVI hat Ersatz gefunden (Gina) und Johannes überzeugt -> Gina springt ein (=Levi schleust Schwester ein).
+ONLINE 14 Mailbox Gina (0033/1991; Festnetz +49 5381 4**7): 
+ 20:20 Miriam: sucht Gina, braucht Schwangerschaftstest, bitte organisieren -> Test 20:25 war FÜR MIRIAM (Gina trägt ein).
+ 21:55 Mann (Käufer): Übergabe am Treffpunkt geklappt, Paket entgegengenommen, Summe in London Waterloo Station Schließfach 914, Deal abgeschlossen.
+ => Miriam schwanger = Talkshow-Anruferin 20:35: Affäre mit älterem Mann (Tim 33), der Lotta heiratet. Miriam = verbrannte "Kollegin" 21:36? -> Miriam evtl. Brandstifterin (Eifersucht/Antrag sabotiert)
+ONLINE 15 Diktiergerät = Leichenschau 09.09.2023 9:10 durch Paul Bakkens ("Internist und Pathologe") im Auftrag Hahnke: Johannes 38, keine Verletzungen, blass/zyanotisch, Schleimhautschwellung, Rußpartikel -> Rauchvergiftung. "Weitere Obduktion nicht notwendig", Leiche zur Bestattung freigegeben. => KEIN Tox-Screening -> Schlafmittel bleibt unentdeckt = "Mach wie besprochen oder du fliegst auf" (Linda erpresst Paul/Kai Schmidt, falscher Arzt)
+ONLINE 16 Polizeiserver polizei-borstelum.de (praktikant007/Polizeiauto02), PDF Hinterlegte Daten: Hahnke 2846 Polizist des Monats; Lotta 4862; Tim 5397 leicht alkoholisiert bei Dienstbeginn (-> Fitnesskarte Tatortfoto 22 = Tims Kram, Waffe+Bier = Tims Kabine/Dienstsachen -> Fährte Tim); Miriam 8243. Johannes Drogenbesitz eingestellt; Linda/Olivia/Albert/Levi keine; Paul Bakkens NICHT in Datenbank (falsche Identität!); Gina 2007 Ladendiebstahl mit 16 (=geb. 1991), Heimatstadt FLENSBURG (bestätigt Postkarte).
+HAHNKE Kabine 5 (Paul): Beweismittel A = Pulvertüte (Scopolamin! riecht nach Zitrone in Wasser) mit Fingerabdruck = Kreditkarte Kai Schmidt -> Paul = Kai Schmidt hatte das Scopolamin. + abgerissener Zettel (vermutl. "Er ist beim Brand gestorben! Mach wie besprochen oder du fliegst auf!")
+ => Paul betäubte Hahnke (Glas von der Bar mitgenommen, Scopolamin), rief 21:03 an -> Hahnke verlässt Posten. Paul Teil des Kunstraubs mit Gina/Levi.
+SIEGEL: Kabine 5 (Paul) -> blauer Zettel "Er ist beim Brand gestorben! Mach wie besprochen oder du fliegst auf!" (Erpressung an Paul). Serverraum -> Funktionskarte. Kabine 1 -> Anrufliste = HAHNKES Handy (Paul B. 21:03 eingehend). Kabine 3 -> Tim-Facecall-QR; Krankenzimmer -> Diktiergerät-QR (Leichenschau). Kabine 7/WC -> Fahndung + Schwangerschaftstest (zuordnen).
+
+## OFFIZIELLE FALLFRAGEN (8q) 1-4 von 14
+1. Wie starb Johannes? -> In der Badewanne ertränkt (2. Video an Harvey).
+2. Wer ertränkte ihn? -> ALBERT MOORE (weißes Hemd + Manschettenknöpfe kurz im 2. Video; Überwachungsvideo: legt Jackett in der Bar ab, geht wütend weg).
+3. Vater von Olivia? -> ALBERT MOORE (Foto "Der Mond" gegen Licht halten -> Nachricht hinter dem Mond). Motiv: hört an der Bar vom Leid seiner Tochter (Enterbung wegen Vaterschaftstest) -> Rache.
+4. Warum verließ Hahnke den Posten? -> Scopolamin im Champagner (fruchtig, Zitrone).
+=> KORREKTUR: Mörder ist Albert, nicht Linda. Lindas Rolle noch offen (Schlafmittel? Erpressung Paul?).
+5. Wer brachte Hahnke das Drogenglas und lockte ihn weg? -> PAUL BAKKENS (Überwachungskamera: schüttet Pulver ins Glas; Tüte mit seinem Fingerabdruck).
+6. Was passierte mit dem echten Bild? -> Gestohlen, durch Kopie ersetzt; beim Brand nur die Kopie zerstört.
+7. Wo ist das echte Bild jetzt? -> LEUCHTTURM NORDERNEY (einziger Übergabepunkt, den das Beiboot in der Zeit erreicht).
+8. Wer stahl es und brachte es von Bord? -> LEVI SCHOMBER (Drahtzieher, bezahlte Paul fürs Weglocken von Hahnke, tauschte gegen Kopie, Beiboot). Helferin -> nächste Frage.
+9. Wer kaufte die Kopie? -> GINA BECKMANN (Bestellbestätigung auf Kartentisch, gleiche Art.-Nr. wie Teleshopping).
+10. Warum brannte die Kopie? -> MIRIAM HEINRICH stellte 3 der brennenden Herzkerzen hoch; verbrannte sich, Verbandsbuch (Lotta behandelt).
+11. Motiv Miriam -> Heiratsantrag verhindern (schwanger von Tim).
+12. Fahrer bei Hannelores Unfall vor Kunstakademie -> HARVEY SCHWARZ (grüne Basecap Phantombild + DayLive-Video Linda; Johannes: "mit Karacho draufhalten"). Auftrag Johannes.
+13. Wer vollendete Liebesperle -> HANNELORE (art_hunter_, nach Georgs Tod).
+ABSCHLUSS Hahnke: Linda löste ganze Packung Schlaftabletten in Champagner, Johannes kippte Glas um, trank nicht. Albert erfuhr an der Bar von Olivias Leid, ertränkte J. Nach Brand (mit dem er nichts zu tun hatte) erpresste Albert Paul (wusste via Fahndungsplakat von falscher Identität) -> blauer Zettel, Rissspuren passen zu Alberts Brief an Olivia. Levi & Gina = HALBgeschwister; Levi als Familienanwalt wusste von Überführung Barcelona->Auktion London. Gina: Kopie kaufen + Videos löschen. Levi+Gina bezahlten Paul. Paul rief Hahnke an -> aufs Zimmer. Geld in Waterloo sichergestellt, Käufer+Bild auf Norderney gefasst.
