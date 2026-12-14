@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Telecomi Mailbox</title>
+<meta name="claude:search" content="Eine Mailbox-Abfrage eines fiktiven Telefonanbieters. Man gibt die letzten vier Ziffern einer Rufnummer und eine vierstellige PIN ein und sieht dann die gespeicherten Sprachnachrichten. Teil eines Krimi-Rätselspiels, schlichter Telefonanbieter-Look in Petrol und Weiß.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--p:#0b6e74}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;font:16px/1.5 Inter,system-ui,sans-serif;color:#10282a;background:#eef4f4;overflow-x:clip}
+header{background:var(--p);color:#fff;padding:18px 20px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:700;font-size:22px;letter-spacing:-.5px}.logo span{opacity:.7;font-weight:400}
+main{max-width:460px;margin:0 auto;padding:26px 18px}
+h1{font-size:28px;line-height:1.1;margin:0 0 6px}
+p{margin:0 0 18px;color:#3d5557}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 6px}
+.row{display:flex;align-items:center;gap:6px;font-size:18px}
+input{font:inherit;font-size:22px;letter-spacing:6px;width:100%;padding:10px 12px;border:2px solid #c6d6d7;border-radius:10px;text-align:center}
+input:focus{outline:none;border-color:var(--p)}
+button{margin-top:18px;width:100%;min-height:48px;border:0;border-radius:10px;background:var(--p);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button:focus-visible{outline:3px solid #10282a;outline-offset:2px}
+.err{color:#c0392b;font-size:14px;min-height:20px;margin-top:10px}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-top:1px solid #e2eaea}
+.list a{display:flex;align-items:center;gap:14px;padding:14px 4px;text-decoration:none;color:inherit}
+.pl{width:44px;height:44px;border-radius:50%;background:var(--p);display:grid;place-items:center;flex:none}
+.t{font-weight:600}.s{font-size:13px;color:#5b7173}
+.new{background:#e7f6f0;color:#127a4a;font-size:12px;font-weight:600;padding:2px 8px;border-radius:20px;margin-left:auto}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div class="logo">telecomi <span>Mailbox</span></div></header>
+<main>
+<section id="login"><h1>Mailbox abhören</h1><p>Geben Sie die letzten 4 Ziffern Ihrer Rufnummer und Ihre 4-stellige PIN ein.</p>
+<form class="card" id="f">
+<label for="n">Rufnummer</label><div class="row"><span style="white-space:nowrap">+49 … </span><input id="n" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="____"></div>
+<label for="pin">PIN</label><input id="pin" type="password" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••">
+<button type="submit">Anmelden</button><div class="err" id="e" role="alert"></div></form></section>
+<section id="box" hidden><h1>Ihre Nachrichten</h1><p>Mailbox +49 … 0033 · 1 neue Nachricht</p>
+<div class="card"><ul class="list">
+<li><a href="https://drive.google.com/file/d/18zNwMpOg8ya0sfwFWaZyK93mwOpPQhFz/view"><span class="pl"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M4 2l12 7-12 7z" fill="#fff"/></svg></span><span><span class="t">Unbekannter Anrufer</span><br><span class="s">Fr, 08.09.23 · 20:20 Uhr · 0:12</span></span><span class="new">neu</span></a></li>
+</ul></div></section>
+</main>
+<script>{const f=document.getElementById('f'),e=document.getElementById('e');let tries=0;
+f.addEventListener('submit',ev=>{ev.preventDefault();const n=document.getElementById('n').value.trim(),p=document.getElementById('pin').value.trim();
+if(btoa(n+'|'+p)==='MDAzM3wxOTkx'){document.getElementById('login').hidden=true;document.getElementById('box').hidden=false}
+else{tries++;e.textContent='Rufnummer oder PIN falsch. Bitte erneut versuchen.'+(tries>=3?' Tipp: Die PIN ist oft ein wichtiges Jahr.':'')}})}</script>
+</body></html>

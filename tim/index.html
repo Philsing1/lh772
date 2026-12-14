@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tims Handy</title>
+<meta name="claude:search" content="Ein ausgelesener Messenger-Chat auf einem sichergestellten Handy, mit einer gesendeten Sprachnachricht. Man tippt auf die Sprachnachricht, um sie anzuhören. Teil eines Krimi-Rätselspiels, im Look einer bekannten Chat-App mit grünen Nachrichtenblasen.">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;font:15px/1.45 'Open Sans',system-ui,sans-serif;color:#111;background:#e5ddd5;display:flex;flex-direction:column;overflow-x:clip}
+.tag{background:#fff7d6;border-bottom:1px solid #e3d79c;font-size:13px;padding:8px 14px;color:#5a4b12}
+header{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid #ddd}
+.av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#9fb6c8,#5c7a92);color:#fff;font-weight:600;display:grid;place-items:center}
+.nm{font-weight:600;font-size:16px}.sub{font-size:12px;color:#777}
+main{flex:1;padding:14px 10px;max-width:640px;width:100%;margin:0 auto}
+.date{text-align:center;margin:8px 0 14px}.date span{background:#dbe8f4;color:#4a5560;font-size:12px;padding:3px 10px;border-radius:7px}
+.msg{margin:6px 0;display:flex}.msg.r{justify-content:flex-end}
+.bub{max-width:80%;padding:7px 10px;border-radius:10px;box-shadow:0 1px .5px rgba(0,0,0,.13);background:#fff}
+.r .bub{background:#d7fdd3}
+.meta{font-size:11px;color:#888;text-align:right}
+.tk{color:#53b5ea}
+.voice{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;min-width:250px;padding:2px 0}
+.play{width:44px;height:44px;border-radius:50%;background:#5c8f6b;display:grid;place-items:center;flex:none}
+.wave{display:flex;align-items:center;gap:2px;height:30px;flex:1}
+.wave i{display:block;width:3px;background:#7a8a7a;border-radius:2px}
+.voice:focus-visible{outline:3px solid #2a7;outline-offset:4px;border-radius:8px}
+.hint{text-align:center;font-size:13px;color:#6b6b6b;margin-top:18px}
+</style></head><body>
+<div class="tag">Sichergestellt · Mobiltelefon Tim Kitzmann (Sitz 10G) · ausgelesen</div>
+<header><span style="font-size:22px">‹</span><div class="av">K</div><div><div class="nm">Kalle</div><div class="sub">online</div></div></header>
+<main>
+<div class="date"><span>Fr, 08.09.23</span></div>
+<div class="msg r"><div class="bub">
+<a class="voice" href="https://drive.google.com/file/d/1zNPoCYJtAIKaoN-L3896FL0qDR22aJah/view" aria-label="Sprachnachricht abspielen">
+<span class="play"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M4 2l12 7-12 7z" fill="#fff"/></svg></span><span class="wave" id="w"></span></a>
+<div class="meta">23:50 <span class="tk">✓✓</span></div></div></div>
+<p class="hint">Tippe auf die Sprachnachricht, um sie anzuhören.</p>
+</main>
+<script>{const w=document.getElementById('w');let s=7;for(let i=0;i<34;i++){s=(s*9301+49297)%233280;const e=document.createElement('i');e.style.height=(5+Math.round(s/233280*20*Math.abs(Math.sin(i/4))))+'px';w.appendChild(e)}}</script>
+</body></html>

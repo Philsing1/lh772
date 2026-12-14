@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bei Lotta anrufen</title>
+<meta name="claude:search" content="Ein ausgehender Videoanruf auf einem Handy-Bildschirm, im Stil einer Facecall-App. Man startet den Anruf bei einem Kontakt, es klingelt, die Person nimmt ab und man hört eine Sprachaufnahme. Teil eines Krimi-Rätselspiels mit dunklem Anrufbildschirm.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;font:16px/1.5 Inter,system-ui,sans-serif;color:#fff;background:radial-gradient(circle at 50% 30%,#3b5f63 0,#1d3236 45%,#0c1517 100%);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:56px 20px 64px;overflow-x:clip;text-align:center}
+.app{font-size:14px;opacity:.75}
+.av{width:132px;height:132px;border-radius:50%;margin:34px auto 18px;background:linear-gradient(135deg,#9cd3c9,#4f8f8a);display:grid;place-items:center;font-size:46px;font-weight:600;position:relative}
+.ring .av::before,.ring .av::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid rgba(156,211,201,.5);animation:p 2s infinite}
+.ring .av::after{animation-delay:1s}
+@keyframes p{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+h1{font-size:34px;line-height:1.1;margin:0;font-weight:600}
+.st{margin-top:8px;opacity:.85;min-height:24px}
+.b{display:inline-flex;flex-direction:column;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:15px;background:none;border:0;font-family:inherit;cursor:pointer}
+.c{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:#2fb460}
+.end .c{background:#e5484d}
+.b:focus-visible .c{outline:3px solid #fff;outline-offset:4px}
+.big{background:#2fb460;color:#fff;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:40px;display:inline-flex;gap:10px;align-items:center;min-height:52px}
+.big:focus-visible{outline:3px solid #fff;outline-offset:3px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.ring .av::before,.ring .av::after{animation:none}}
+</style></head><body>
+<div id="top"><div class="app">Telecomi Facecall</div>
+<div class="av" aria-hidden="true">LK</div>
+<h1>Lotta Klingelhöfer</h1><div class="st" id="s">Kontakt</div></div>
+<div id="a"><button class="b" id="call"><span class="c"><svg width="32" height="32" viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="2.5" fill="#fff"/><path d="M16 10l6-3.5v11L16 14z" fill="#fff"/></svg></span>Facecall starten</button></div>
+<div id="b" hidden><button class="b end" id="hang"><span class="c"><svg width="32" height="32" viewBox="0 0 24 24"><path d="M12 9c-3.2 0-6.2.9-8.5 2.6-.4.3-.5.9-.2 1.3l1.6 2.1c.3.4.9.5 1.3.2l2-1.4c.3-.2.4-.5.4-.8V11c1.1-.3 2.2-.4 3.4-.4s2.3.1 3.4.4v2c0 .3.1.6.4.8l2 1.4c.4.3 1 .2 1.3-.2l1.6-2.1c.3-.4.2-1-.2-1.3C18.2 9.9 15.2 9 12 9z" fill="#fff"/></svg></span>Auflegen</button></div>
+<div id="c" hidden><a class="big" href="https://drive.google.com/file/d/1-yLf-k6-50yVk9gYL-OPhMHOVgzD_uxV/view"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M4 2l12 7-12 7z" fill="#fff"/></svg>Gespräch anhören</a></div>
+<script>{const $=id=>document.getElementById(id),s=$('s'),top=$('top');let t=[];
+const reset=()=>{t.forEach(clearTimeout);t=[];top.classList.remove('ring');s.textContent='Kontakt';$('a').hidden=false;$('b').hidden=true;$('c').hidden=true};
+$('call').addEventListener('click',()=>{$('a').hidden=true;$('b').hidden=false;top.classList.add('ring');s.textContent='Verbinde …';
+t.push(setTimeout(()=>s.textContent='Klingelt …',1200));
+t.push(setTimeout(()=>{top.classList.remove('ring');s.textContent='Lotta hat abgenommen';$('b').hidden=true;$('c').hidden=false},4200))});
+$('hang').addEventListener('click',reset)}</script>
+</body></html>
