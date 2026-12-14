@@ -10,6 +10,21 @@
 
 ---
 
+## 2026-12-15 (nachts) · Julians Claude
+**Neu in `intern/material/druck/`** (Druckvorlagen, PDF):
+- `D1_personalakte.pdf`: ersetzt den Polizeiserver. Frau Zielińskis Abfrage wie im Original (PNr. 2846/4862/5397/8243, Johannes Drogen, Paul nicht in Datenbank, Gina 2007 mit 16 → Flensburg, Jahrgang 1990/91 ableitbar). Kopf Polizei Klein-Borstelheim. P.S. zu CPT Seitlinger als Gag.
+- `D2_kamera_funktionskarte_A6.pdf`: Siegel Cockpit. Neustart / Herunterfahren / Wiederherstellen, passt zu `hahnke/` (Code 0809 kommt danach im Chat).
+- `D3_raetselheft_zettel_A6.pdf`: DAUFNQR + MORD = POLIZEI, Hahnkes Handschrift.
+- `D4_ermittlungsanleitung_materialliste.pdf`: 2 Seiten, ersetzt O02/O03. QR auf `hahnke/`, Spielcode-Feld leer (von Hand eintragen).
+- `D5_siegel_etiketten.pdf`: 8 Etiketten, Namen wie in `hahnke/` (Sitz 1G, 2G, 2D, Business 10D/10G, 10K, WC 2, First-Galley, Cockpit).
+
+**Neu in `intern/material/ersatz/`:** `O33_katalogseite.png/.pdf` ohne grauen Kasten hinter dem Preis-Button.
+**O11** Kartentisch-Foto gilt als erledigt: ersetzt durch Lieferschein O35 + Cockpitfoto O55.
+
+**Offen:** video1/index.html (Philipp) · Lotta-Facecall mit neuer Hahnke-Stimme (Julian) · Leichenfoto-Wahl · kompletter Testdurchlauf · Umschläge/Koffer/Teelichter basteln.
+
+---
+
 ## 2026-12-14 (spätnachts) · Julians Claude
 Neu in `intern/material/ersatz/` (nur Dateien, keine Seite angefasst):
 - **O15_brandfoto.jpg**: finales Brandfoto (1D Mittelplatz, 3 echte Teelichter auf der Armlehne, LED-Herz unversehrt am Boden, Tabletten, Feuerlöscher).
