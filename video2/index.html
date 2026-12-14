@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Datenrettung · Asservat 07</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1014;color:#d7dde4;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.w{max-width:560px;margin:0 auto;padding:18px 14px 40px}
+.top{font:600 11px/1.4 Menlo,Consolas,monospace;letter-spacing:.08em;color:#7d8794;text-transform:uppercase}
+h1{font-size:20px;margin:6px 0 2px}.sub{color:#8f99a5;font-size:13.5px}
+.card{background:#161b21;border:1px solid #232b34;border-radius:12px;padding:14px;margin-top:14px}
+.row{display:flex;justify-content:space-between;font:12.5px/1.7 Menlo,Consolas,monospace;color:#aab3bd;border-bottom:1px dashed #252d36}
+.row:last-child{border:0}.row b{color:#e6ebf0;font-weight:600}.warn{color:#f0b429}.bad{color:#ef5b5b}.ok{color:#3ecf8e}
+.bar{height:8px;background:#232b34;border-radius:4px;overflow:hidden;margin:10px 0 4px}.bar i{display:block;height:100%;width:0;background:#3ecf8e;transition:width 2.2s ease}
+.log{font:11.5px/1.6 Menlo,Consolas,monospace;color:#7d8794;min-height:72px;white-space:pre-wrap}
+.hide{display:none}
+.au{display:flex;align-items:center;gap:12px}.pb{width:48px;height:48px;border-radius:50%;border:0;background:#3ecf8e;color:#0d1014;font-size:20px;flex:none;cursor:pointer}
+.wave{flex:1;height:34px;display:flex;align-items:center;gap:2px}.wave span{flex:1;background:#3a4450;border-radius:2px}.wave span.on{background:#3ecf8e}
+.t{font:12px Menlo,Consolas,monospace;color:#8f99a5;margin-top:6px;display:flex;justify-content:space-between}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.fr{position:relative;border-radius:8px;overflow:hidden;background:#000;cursor:zoom-in}.fr img{width:100%;display:block}
+.fr span{position:absolute;left:6px;top:6px;font:11px Menlo,monospace;background:rgba(0,0,0,.6);padding:2px 6px;border-radius:4px;color:#e6ebf0}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:9;overflow:auto}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;touch-action:pinch-zoom}#lb b{position:fixed;top:10px;right:16px;font-size:30px;color:#fff;cursor:pointer}
+.hint{font-size:12px;color:#7d8794;margin-top:8px}
+</style></head><body><div class="w">
+<div class="top">Kriminaltechnik · Datenrettung · Polizei Klein-Borstelheim</div>
+<h1>Asservat 07: Mobiltelefon</h1>
+<div class="sub">Gefunden im Mülleimer WC 1 (Oberdeck), LH 772 · Wasserschaden</div>
+<div class="card">
+ <div class="row"><span>Besitzer</span><b>Johannes Silberstein</b></div>
+ <div class="row"><span>Datei</span><b>VID_20230908_2117.mp4</b></div>
+ <div class="row"><span>Status Versand</span><b class="bad">nicht gesendet</b></div>
+ <div class="row"><span>Videospur</span><b class="bad">beschädigt</b></div>
+ <div class="row"><span>Tonspur</span><b class="warn">teilweise lesbar</b></div>
+ <button class="pb" id="go" style="width:100%;border-radius:10px;height:44px;font-size:15px;margin-top:12px">Wiederherstellung starten</button>
+ <div class="bar hide" id="bar"><i></i></div><div class="log hide" id="log"></div>
+</div>
+<div id="res" class="hide">
+ <div class="card">
+  <div class="top">Tonspur · wiederhergestellt</div>
+  <div class="au" style="margin-top:10px"><button class="pb" id="pb">▶</button><div class="wave" id="wave"></div></div>
+  <div class="t"><span id="cur">0:00</span><span>0:44</span></div>
+  <audio id="au" src="audio.mp3" preload="metadata"></audio>
+ </div>
+ <div class="card">
+  <div class="top">Einzelbilder · 4 von 1.284 gerettet</div>
+  <div class="grid" id="grid"></div>
+  <div class="hint">Bild antippen zum Vergrößern.</div>
+ </div>
+</div>
+</div>
+<div id="lb"><b>×</b><img id="lbi" alt=""></div>
+<script>
+const $=id=>document.getElementById(id);
+const F=[['1_211702.jpg','21:17:02'],['2_211731.jpg','21:17:31'],['3_211758.jpg','21:17:58'],['4_211803.jpg','21:18:03']];
+const KEY='video2-v1';
+function show(){$('res').classList.remove('hide');$('go').classList.add('hide');
+ $('grid').innerHTML=F.map(f=>`<div class="fr" data-s="${f[0]}"><img src="${f[0]}" alt=""><span>${f[1]}</span></div>`).join('');
+ document.querySelectorAll('.fr').forEach(d=>d.onclick=()=>{$('lbi').src=d.dataset.s;$('lb').classList.add('on')})}
+$('lb').onclick=e=>{if(e.target.id!='lbi')$('lb').classList.remove('on')};
+const W=$('wave');for(let i=0;i<48;i++){const s=document.createElement('span');s.style.height=(25+Math.abs(Math.sin(i*1.7)*55)+(i*37%20))+'%';W.appendChild(s)}
+const au=$('au'),bars=[...W.children];
+au.ontimeupdate=()=>{const p=au.currentTime/(au.duration||44);bars.forEach((b,i)=>b.classList.toggle('on',i/bars.length<p));const s=Math.floor(au.currentTime);$('cur').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+au.onended=()=>{$('pb').textContent='▶'};
+$('pb').onclick=()=>{if(au.paused){au.play();$('pb').textContent='❚❚'}else{au.pause();$('pb').textContent='▶'}};
+$('go').onclick=async()=>{au.play().then(()=>au.pause()).catch(()=>{});$('go').disabled=true;$('bar').classList.remove('hide');$('log').classList.remove('hide');
+ requestAnimationFrame(()=>$('bar').firstElementChild.style.width='100%');
+ const L=['> Speicher wird ausgelesen …','> Korrupte Sektoren: 92 %','> Tonspur: 0:44 rekonstruiert','> Einzelbilder: 4 lesbar','> Fertig.'];
+ for(const l of L){await new Promise(r=>setTimeout(r,450));$('log').textContent+=l+'\n'}
+ localStorage.setItem(KEY,'1');await new Promise(r=>setTimeout(r,300));show()};
+if(localStorage.getItem(KEY))show();
+</script></body></html>
