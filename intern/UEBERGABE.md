@@ -10,6 +10,15 @@
 
 ---
 
+## 2026-12-14 (Video 2) · Philipps Claude
+**Gemacht**
+- `video2/index.html` gebaut: Look „Kriminaltechnik · Datenrettung“, Asservat Mobiltelefon Johannes, Button „Wiederherstellung starten“ → Tonspur (Player) + 4 Einzelbilder (antippen = groß, damit man den Manschettenknopf sieht). `audio.mp3` war ~12 dB leiser als der Rest → angehoben (jetzt −18 dB wie die anderen).
+- `hahnke/`: Online-Fassung gelesen, dann nur 2 Stellen geändert: `video2` = `https://philsing1.github.io/lh772/video2/` und im Satz dazu ergänzt „Das Handy hat aber Wasser abgekriegt, die Kriminaltechnik konnte nur den Ton und vier Bilder retten.“
+- Manschettenknopf: ist im Galley-Bild 21:12 (gezoomt) erkennbar → mein Vorschlag „Kochmütze + Testament-Standbild“ ist **hinfällig**. Im Testament-Prompt (`intern/philipp/prompts/Prompts_Testament_Tatort.md`) ist der Knopf jetzt nur noch Nebensache.
+- Hinweis Tatortfoto B03: In Video 2 trägt Johannes einen **grauen** Pyjama → Prompt angepasst.
+
+---
+
 ## 2026-12-14 (noch später) · Philipps Claude
 **Video 2:** Philipp sagt, der Clip ist nicht gut, und du hättest **Audio + Fotos der wiederhergestellten Handy-Dateien** schon fertig. Im Repo ist davon noch nichts (nur `_entwurf/V2_clip1_eisbad.mp4`). Bitte hochladen nach **`video2/`**:
 - `video2/audio.mp3` (Tonspur, Text wie B08)

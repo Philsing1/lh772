@@ -42,7 +42,7 @@ footer{display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bott
 /* ============ EINSTELLUNGEN (vor dem Spiel ausfüllen) ============ */
 const CFG = {
   einstieg: 'einstieg.mp3',           // Hahnkes Einstiegs-Sprachnachricht (Datei im selben Ordner)
-  video2: 'VIDEO2_LINK_HIER',        // Link zu Johannes' Video 2 (Waschraum)
+  video2: 'https://philsing1.github.io/lh772/video2/',        // Link zu Johannes' Video 2 (Waschraum)
   portal: 'https://philsing1.github.io/lh772/zugaenge/',        // Link zur Login-Seite (Mailbox, Babyphone, Kamera-Portal)
   finaleAudio: ''                    // optional: Link zum Finale-Audio
 };
@@ -191,7 +191,7 @@ async function checkFinale(){
  S.q=0;save();
  return say(['So, alle versiegelten Bereiche sind durchsucht. Gute Arbeit!',
   'Und gerade ruft die Spurensicherung an: Im Mülleimer von WC 1 lag ein Handy. Das von Johannes!',
-  'Die haben es entsperrt. Da ist ein Video an Harvey drauf, das nicht mehr rausging. Schaut es euch an, ich krieg Gänsehaut: '+CFG.video2,
+  'Die haben es entsperrt. Da ist ein Video an Harvey drauf, das nicht mehr rausging. Das Handy hat aber Wasser abgekriegt, die Kriminaltechnik konnte nur den Ton und vier Bilder retten. Schaut es euch an, ich krieg Gänsehaut: '+CFG.video2,
   'Wenn ihr alles zusammenhabt, frag ich euch ab. Antwortet einfach hier im Chat.',
   QUESTIONS[0].q]);
 }
