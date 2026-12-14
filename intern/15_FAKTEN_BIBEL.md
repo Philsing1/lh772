@@ -34,7 +34,7 @@
 | Küche & Crewraum | **Crew Rest** | Crew | – |
 | Treppenhaus | **Vordere Treppe** Haupt-/Oberdeck | – | Kamera-Szene 20:58 |
 | Kabine 1 Hahnke | First, Platz direkt vor dem Garderobenschrank | Hahnke | Anrufliste |
-| Kabine 2 Olivia | **Oberdeck Business, Bassinet-Platz** | Olivia | – |
+| Kabine 2 Olivia | **First 1K, Bassinet-Platz** (mit Baby) | Olivia | – |
 | Kabine 3 Lotta & Tim | Oberdeck Business, 1. Reihe | Lotta, Tim | Tim-Facecall |
 | Kabine 4 Linda & Johannes | First (mit Baby bei Linda) | Linda, Johannes | Fernbedienung (Mediathek) |
 | Kabine 5 Paul | First | Paul | Tüte + abgerissener Zettel |
@@ -119,7 +119,7 @@ First Class = 8 Plätze: Hahnke, Johannes, Linda (+ Baby), Paul, Albert, Levi = 
 | Leichenschau am nächsten Morgen | Flug annulliert, Bundespolizei (Hahnke) zuständig, lässt den anwesenden Arzt Paul die Leichenschau machen (Augenzwinkern) | 🟡 |
 | Handy vom Fischer gefunden | Reinigungskraft findet Johannes' Handy im Abfluss-/Müllfach des Waschraums | 🟡 |
 | Medizinschrank + Verbandsbuch | **Pauls Arztkoffer**, in der First-Galley abgestellt, mit Inhaltsliste + Entnahmeliste | ✅ |
-| Babyphone | Olivia sitzt oben in der Business. Wie im Original passt Linda auf das Baby auf, unten an ihrem First-Platz; das Babyphone (App „Mamis Auszeit“) überträgt nach oben zu Olivia | ✅ |
+| Babyphone | Olivia sitzt mit Baby auf 1K. Nach der Testamentsverlesung ist sie nicht am Platz (heult sich bei Lotta aus, 21:12 Galley bei Albert). Wie im Original passt Linda (1A) auf das Baby im Bassinet auf; das Babyphone (App „Mamis Auszeit“) überträgt auf Olivias Handy, egal wo sie ist | ✅ |
 | Butler | Johannes lässt Albert in der First mitfliegen, damit er ihn bedient | ✅ |
 | Zeitfenster | **Uhrzeiten wie im Original** (Stillstand 20:00–22:50) | ✅ |
 
@@ -147,7 +147,7 @@ First Class = 8 Plätze: Hahnke, Johannes, Linda (+ Baby), Paul, Albert, Levi = 
 | Z7 | Flughafenfeuerwehr rückt an, Flug wird annulliert, alle bleiben über Nacht | Brand + Toter → Annullierung; Bundespolizei hält alle Beteiligten im Flughafenhotel fest | Hahnke-Einstieg | ❓ |
 | Z8 | Bundespolizei lässt den mitreisenden Arzt die Leichenschau machen | Hahnke will „keine Zeit verlieren“, Rechtsmedizin überlastet wegen Dreamliner-Chaos-Wochenende | Hahnke-Sprachnachricht (Ausrede, typisch Hahnke) | ❓ |
 | Z9 | Pauls Arztkoffer mit Schwangerschaftstests und Schlafmitteln in der Galley | Paul reist als Leibarzt mit großem „Reisepraxis“-Koffer, Purser hat ihn in der Galley verstaut | Kopf der Inventarliste | ❓ |
-| Z10 | Babyphone zwischen Unter- und Oberdeck | Olivia sitzt oben (Business, Bassinet), Linda passt unten aufs Baby auf | Babyphone-App „Mamis Auszeit“: Gerät „Deck unten“ | ❓ |
+| Z10 | Babyphone, obwohl Olivia in derselben Kabine sitzt | Olivia ist nach dem Testament nicht am Platz, Linda (1A) passt aufs Baby auf 1K auf | Babyphone-App „Mamis Auszeit“: Gerät „Bassinet 1K“ | ✅ |
 | Z11 | Butler fliegt First | Johannes lässt ihn „zum Bedienen“ mitfliegen | Testament-Video / Lindas DayLive | ❓ |
 | Z12 | Reserve-Kapitänin für den kranken Thomas | Kurzfristige Krankmeldung, Gina stand auf Reserve (Levi hat nachgeholfen) | Lindas DayLive-Clip 6 + Hahnke-Einstieg | ❓ |
 | Z13 | Käufer sitzt im Flughafen fest | Auch sein Flug hängt im Dreamliner-Chaos | Käufer-Mailbox + Finale | ❓ |
