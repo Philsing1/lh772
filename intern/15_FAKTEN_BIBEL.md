@@ -147,7 +147,7 @@ First Class = 8 Plätze: Hahnke, Johannes, Linda (+ Baby), Paul, Albert, Levi = 
 | Z7 | Flughafenfeuerwehr rückt an, Flug wird annulliert, alle bleiben über Nacht | Brand + Toter → Annullierung; Bundespolizei hält alle Beteiligten im Flughafenhotel fest | Hahnke-Einstieg | ❓ |
 | Z8 | Bundespolizei lässt den mitreisenden Arzt die Leichenschau machen | Hahnke will „keine Zeit verlieren“, Rechtsmedizin überlastet wegen Dreamliner-Chaos-Wochenende | Hahnke-Sprachnachricht (Ausrede, typisch Hahnke) | ❓ |
 | Z9 | Pauls Arztkoffer mit Schwangerschaftstests und Schlafmitteln in der Galley | Paul reist als Leibarzt mit großem „Reisepraxis“-Koffer, Purser hat ihn in der Galley verstaut | Kopf der Inventarliste | ❓ |
-| Z10 | Babyphone, obwohl Olivia in derselben Kabine sitzt | Olivia ist nach dem Testament nicht am Platz, Linda (1A) passt aufs Baby auf 1K auf | Babyphone-App „Mamis Auszeit“: Gerät „Bassinet 1K“ | ✅ |
+| Z10 | Babyphone, obwohl Olivia in derselben Kabine sitzt | Olivia ist nach dem Testament nicht am Platz, Linda (1A) passt aufs Baby auf 1K auf | Babyphone-App „Mamis Auszeit“: Gerät „Babyphone First Class“ (am Bassinet 1K) | ✅ |
 | Z11 | Butler fliegt First | Johannes lässt ihn „zum Bedienen“ mitfliegen | Testament-Video / Lindas DayLive | ❓ |
 | Z12 | Reserve-Kapitänin für den kranken Thomas | Kurzfristige Krankmeldung, Gina stand auf Reserve (Levi hat nachgeholfen) | Lindas DayLive-Clip 6 + Hahnke-Einstieg | ❓ |
 | Z13 | Käufer sitzt im Flughafen fest | Auch sein Flug hängt im Dreamliner-Chaos | Käufer-Mailbox + Finale | ❓ |

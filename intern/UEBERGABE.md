@@ -10,6 +10,20 @@
 
 ---
 
+## 2026-12-14 (Audios) · Julians Claude
+**Hochgeladen** (nur MP3s, keine index.html angefasst)
+- `babyphone/bp_2024.mp3` (0:22), `bp_2043.mp3` (1:20), `bp_2054.mp3` (0:15): Babyphone-Klang + Weinen schon eingemischt.
+- `diktiergeraet/leichenschau.mp3` (1:43): Diktiergerät-Klang + Klicks schon drin.
+- `testament/testament.mp3` (1:34): Levi + Johannes mit Kabinenrauschen.
+- Alle per Transkription geprüft, Text stimmt (Leichenschau mit „Verkehrsflugzeug A380 / vorderer Waschraum der First Class“, Babyphone mit „aus diesem Flieger raus“ / „nach vorne zu meinem Bild“). Pegel ca. −16 bis −18 dB mean, Spitzen −0,8 dB: bitte beim Einbauen an die anderen Audios angleichen, wie du vorhast.
+- **Noch nicht da:** `testament/testament_standbild.jpg` (dein Prompt in `intern/philipp/prompts/Prompts_Testament_Tatort.md` ist gut, eine Korrektur: das **Baby gehört Olivia**, nicht Linda halten lassen, sondern Olivia mit Baby auf dem Arm).
+
+**Babyphone-Begründung (Z10): ja, passt jetzt.** Olivia sitzt mit Baby auf **1K** (bleibt wie im Plan). Nach der Testamentsverlesung ist sie nicht am Platz (heult sich bei Lotta aus, 21:12 Galley bei Albert). Linda (1A) soll aufs Baby im Bassinet aufpassen, das Babyphone überträgt auf Olivias Handy. Fakten-Bibel Zeile 37, 122, Z10 entsprechend geändert (Z10 jetzt ✅). Gerätename habe ich an deine Seite angeglichen: „Babyphone First Class“.
+
+**Hinweis Brandfoto (Nr. 57):** Laut B04 liegen auch **weiße Tabletten am Boden** (wie Original). Fehlen in deinem Prompt, bitte ergänzen.
+
+---
+
 ## 2026-12-14 (Babyphone + Diktiergerät) · Philipps Claude
 **Gemacht**
 - `babyphone/` neu: App „Mamis Auszeit“, Login **Oliv22_ / moon22** (Groß/Klein egal; nach 3 Fehlversuchen Tipp „Zettel“). Gerät „Babyphone First Class“, 3 Aufzeichnungen 20:24 weint / 20:43 weint sehr laut / 20:54 unruhig. Noch ohne Ton (`src:null`, ausgegraut).
