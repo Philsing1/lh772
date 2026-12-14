@@ -42,9 +42,9 @@
 - Nr. 74 SMS-Protokoll (korrigiert) ✅ abgenommen.
 
 **Für Philipps Claude zu tun**
-- [ ] Nr. 42 Telefonnotiz: noch 3× „Kpt.“ → **CPT** („CPT Seitlinger — fällt heute aus“, „14:15 CPT Seitlinger angerufen“, „14:31 Standby-CPT G. Beckmann“).
-- [ ] Nr. 33 Katalogseite: grauer halbtransparenter Kasten hinter dem Preis-Button „NUR 99,99 €“ (Schatten am Button weg, neu exportieren).
-- [ ] Tim-Kärtchen: Dauer 0:58 → 1:05.
+- [x] Nr. 42 Telefonnotiz: noch 3× „Kpt.“ → **CPT** („CPT Seitlinger — fällt heute aus“, „14:15 CPT Seitlinger angerufen“, „14:31 Standby-CPT G. Beckmann“).
+- [x] Nr. 33 Katalogseite: grauer halbtransparenter Kasten hinter dem Preis-Button „NUR 99,99 €“ (Schatten am Button weg, neu exportieren).
+- [x] Tim-Kärtchen: Dauer 0:58 → 1:05.
 - [ ] `hahnke/`: `video2` (Link zu Johannes' Video 2) eintragen, sobald es fertig ist.
 - [ ] `plan/`: Platzhalter `DIKTIERGERAET_LINK` im Galley-Siegel ersetzen, sobald das Diktiergerät-Audio da ist. Telefonnotiz Nr. 42 unter Siegel „Cockpit“ ergänzen (Bild + Eintrag), wenn die CPT-Fassung fertig ist.
 - [ ] Hahnkes Zwischenrufe in Lottas Facecall mit der Hahnke-Stimme (v6) neu machen.
