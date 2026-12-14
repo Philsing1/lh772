@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fileserver · Asservat</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,sans-serif;background:#eef1f5;color:#1b2a4a}
+.bar{background:#1b2a4a;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.bar svg{width:28px;height:28px;flex:none}
+.bar b{font-size:15px;display:block}.bar small{font-size:11.5px;opacity:.75}
+.wrap{max-width:640px;margin:0 auto;padding:16px 12px 40px}
+.meta{background:#fff;border:1px solid #d5dbe3;border-radius:8px;padding:12px 14px;font-size:13.5px;line-height:1.55;margin-bottom:14px}
+.meta .k{color:#6b7787;display:inline-block;min-width:92px}
+.badge{display:inline-block;background:#c8102e;color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:3px;letter-spacing:.5px;margin-bottom:6px}
+.player{position:relative;background:#000;border-radius:8px;overflow:hidden;aspect-ratio:16/9;cursor:pointer}
+.player img{width:100%;height:100%;object-fit:cover;display:block}
+.player .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#556;font-size:13px;background:#111}
+.player .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid #fff;display:flex;align-items:center;justify-content:center}
+.player .play::after{content:"";border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.player.on .play{display:none}
+.rec{position:absolute;right:10px;bottom:10px;font:12px Menlo,monospace;color:#fff;text-shadow:0 0 3px #000}
+.rec i{color:#e53e3e;font-style:normal}
+.end{position:absolute;inset:0;background:rgba(0,0,0,.8);color:#fff;display:none;align-items:center;justify-content:center;font:14px Menlo,monospace;text-align:center;padding:20px}
+.player.done .end{display:flex}
+.ctl{display:flex;align-items:center;gap:10px;background:#1b2a4a;color:#fff;padding:9px 12px;border-radius:0 0 8px 8px;margin-top:-6px;font:12px Menlo,monospace}
+.ctl button{background:none;border:none;color:#fff;font-size:18px;cursor:pointer;width:26px}
+.prog{flex:1;height:5px;background:#3a4a6a;border-radius:3px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:#e53e3e}
+.foot{font-size:11px;color:#8a95a5;margin-top:18px;text-align:center}
+</style></head>
+<body>
+<div class="bar"><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2l2.6 5.6 6 .7-4.5 4.1 1.3 6L12 15.3 6.6 18.4l1.3-6L3.4 8.3l6-.7z"/></svg>
+<div><b>Polizei Klein-Borstelheim · Fileserver</b><small>Akte „Liebesperle“ · Asservate digital</small></div></div>
+<div class="wrap">
+ <div class="meta">
+  <span class="badge">ASSERVAT</span><br>
+  <span class="k">Inhalt</span> Videoaufnahme Testamentseröffnung Georg Silberstein<br>
+  <span class="k">Aufgenommen</span> Fr 08.09.2023, 20:00 Uhr<br>
+  <span class="k">Ort</span> LH 772, First Class (Oberdeck), am Gate<br>
+  <span class="k">Kamera</span> M. Heinrich (auf Wunsch von J. Silberstein)
+ </div>
+ <div class="player" id="pl">
+  <img id="still" src="testament_standbild.jpg" alt="" onerror="this.style.display='none'">
+  <div class="ph" id="ph" style="align-items:flex-end;padding-bottom:14px">Standbild folgt</div>
+  <div class="play"></div>
+  <div class="rec"><i>●</i> REC 08.09.2023 <span id="clock">20:00:14</span></div>
+  <div class="end">Aufnahme wurde abgebrochen.</div>
+ </div>
+ <div class="ctl"><button id="pp">▶</button><span id="tm">0:00</span><div class="prog"><i id="pg"></i></div><span id="du">–:––</span></div>
+ <div class="foot">Datei 437682585 · nur für dienstlichen Gebrauch</div>
+</div>
+<audio id="au" src="testament.mp3" preload="metadata"></audio>
+<script>
+const au=document.getElementById('au'),pl=document.getElementById('pl'),pp=document.getElementById('pp');
+const still=document.getElementById('still');still.onload=()=>document.getElementById('ph').style.display='none';
+if(still.complete&&still.naturalWidth)document.getElementById('ph').style.display='none';
+const f=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function toggle(){if(au.paused){pl.classList.remove('done');au.play();pl.classList.add('on');pp.textContent='❚❚'}else{au.pause();pp.textContent='▶'}}
+pl.onclick=toggle;pp.onclick=toggle;
+au.onloadedmetadata=()=>document.getElementById('du').textContent=f(au.duration);
+au.ontimeupdate=()=>{document.getElementById('tm').textContent=f(au.currentTime);document.getElementById('pg').style.width=(au.currentTime/au.duration*100||0)+'%';
+ const s=14+Math.floor(au.currentTime);document.getElementById('clock').textContent='20:'+String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+au.onended=()=>{pl.classList.remove('on');pl.classList.add('done');pp.textContent='▶'};
+au.onerror=()=>{document.getElementById('du').textContent='Audio fehlt'};
+</script>
+</body></html>
