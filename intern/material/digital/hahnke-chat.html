@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Gottlieb Hahnke</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,sans-serif;background:#d9dde0}
+#app{max-width:520px;height:100%;margin:0 auto;display:flex;flex-direction:column;background:#e6ebee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23cfd6db' fill-opacity='.5'%3E%3Ccircle cx='10' cy='20' r='1.2'/%3E%3Ccircle cx='70' cy='50' r='1'/%3E%3Ccircle cx='100' cy='100' r='1.4'/%3E%3Ccircle cx='40' cy='90' r='.8'/%3E%3C/g%3E%3C/svg%3E")}
+header{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#fff;border-bottom:1px solid #d6dadd;position:relative;z-index:2}
+.av{width:42px;height:42px;border-radius:50%;background:#1d3557;display:flex;align-items:center;justify-content:center;flex:none}
+.av svg{width:26px;height:26px}
+header b{display:block;font-size:17px}
+header small{color:#6b7378;font-size:12.5px}
+#log{flex:1;overflow-y:auto;padding:14px 10px 6px}
+.day{text-align:center;margin:6px 0 12px}
+.day span{background:#dbe8f3;color:#3d5566;font-size:12.5px;padding:4px 10px;border-radius:8px}
+.m{max-width:82%;padding:7px 10px 18px;border-radius:10px;margin:4px 0;position:relative;font-size:15.5px;line-height:1.38;white-space:pre-wrap;word-wrap:break-word;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.h{background:#fff;border-top-left-radius:3px}
+.u{background:#dcf8c6;margin-left:auto;border-top-right-radius:3px}
+.m time{position:absolute;right:8px;bottom:3px;font-size:11px;color:#8a9396}
+.u time::after{content:" ✓✓";color:#53bdeb}
+.m.seal{background:#fff7d6;border:1px dashed #c9a400}
+.m a{color:#0b6bcb;word-break:break-all}
+.voice{min-width:260px}.voice audio{width:100%;height:36px;margin-top:4px}.vl{font-size:12.5px;color:#6b7378}
+.typing{background:#fff;display:inline-flex;gap:4px;padding:11px 13px;border-radius:10px;margin:4px 0}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9aa3a7;animation:b 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+footer{display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#f0f2f5}
+#in{flex:1;border:none;border-radius:22px;padding:11px 16px;font-size:16px;outline:none;background:#fff}
+#send{width:46px;height:46px;border-radius:50%;border:none;background:#1d3557;color:#fff;font-size:20px;cursor:pointer}
+#send:disabled{opacity:.5}
+</style></head>
+<body><div id="app">
+<header><div class="av"><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 2l2.6 5.6 6 .7-4.5 4.1 1.3 6L12 15.3 6.6 18.4l1.3-6L3.4 8.3l6-.7z"/></svg></div>
+<div><b>Gottlieb Hahnke</b><small id="st">zuletzt online heute</small></div></header>
+<div id="log"></div>
+<footer><input id="in" placeholder="Nachricht" autocomplete="off" enterkeyhint="send"><button id="send" aria-label="Senden">➤</button></footer>
+</div>
+<script>
+/* ============ EINSTELLUNGEN (vor dem Spiel ausfüllen) ============ */
+const CFG = {
+  einstieg: 'einstieg.mp3',           // Hahnkes Einstiegs-Sprachnachricht (Datei im selben Ordner)
+  video2: 'VIDEO2_LINK_HIER',        // Link zu Johannes' Video 2 (Waschraum)
+  portal: 'https://philsing1.github.io/lh772/zugaenge/',        // Link zur Login-Seite (Mailbox, Babyphone, Kamera-Portal)
+  finaleAudio: ''                    // optional: Link zum Finale-Audio
+};
+/* ================================================================= */
+
+const norm = s => s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const has = (t, ...words) => words.some(w => new RegExp('(^| )' + w).test(t));
+const seat = (t, s) => new RegExp('(^| )(sitz |platz |seat )?' + s.replace(/(\d+)([a-z])/,'$1 ?$2') + '( |$)').test(t);
+
+// --- Bereiche: keys = Erkennung, seal = Name des Siegels auf dem Kabinenplan ---
+const AREAS = [
+ { id:'1g', match:t=>seat(t,'1g')||has(t,'hahnke','mein platz','dein platz','ihr platz','ihren platz'), seal:'Sitz 1G (Hahnke)', msgs:[
+   'Mein eigener Platz, 1G. Direkt neben dem Bild. Da hätte ich eigentlich die ganze Zeit sitzen sollen … 🙈',
+   'Mein privates Handy liegt noch da, und mein Rätselheft. Schaut euch ruhig die Anrufliste an, ich habe nichts zu verbergen. Fast nichts.',
+   'Ihr dürft das Siegel „Sitz 1G“ öffnen.' ]},
+ { id:'2d', match:t=>seat(t,'2d')||has(t,'paul','bakkens','doktor')||/(^| )arzt( |$)/.test(t), seal:'Sitz 2D (Paul)', msgs:[
+   'Platz 2D, Dr. Bakkens. Der war gerade bei der Crew, da hab ich mich kurz … umgesehen.',
+   'In der Sitztasche: eine kleine Tüte mit weißem Pulver. Die nehme ich als Beweismittel mit. Und ein abgerissener Zettel, sehr seltsam.',
+   'Öffnet das Siegel „Sitz 2D“.' ]},
+ { id:'2g', match:t=>seat(t,'2g')||has(t,'albert','butler','moore','mohr'), seal:'Sitz 2G (Albert)', msgs:[
+   'Platz 2G, Albert, der Butler. Sehr höflich, hat mir gestern zweimal ein Kissen gebracht.',
+   'Ich hab in seiner Tasche nachgeschaut. Ohne Beschluss … glaube ich. Da lag ein Fahndungsplakat drin. Warum hat ein Butler so was dabei?',
+   'Öffnet das Siegel „Sitz 2G“.' ]},
+ { id:'tim', match:t=>seat(t,'10d')||seat(t,'10g')||has(t,'lotta','tim','klingelhoefer','kitzmann'), seal:'Business 10D/10G (Lotta & Tim)', msgs:[
+   'Business, 10D und 10G, Lotta und Tim. Die zwei sind gerade bei der Spurensicherung.',
+   'Tims Handy liegt auf dem Sitz. Nicht mal gesperrt, typisch Tim. Da ist eine Sprachnachricht drauf, die er gestern Nacht verschickt hat.',
+   'Ihr dürft das Siegel „Business 10D/10G“ öffnen.' ]},
+ { id:'10k', match:t=>seat(t,'10k')||has(t,'miriam','heinrich','miri'), seal:'Business 10K (Miriam)', msgs:[
+   'Platz 10K, Miriam. Noch ganz neu bei uns, sehr fleißig. Hat sich gestern irgendwie die Hand verletzt.',
+   'In ihrem Rucksack: eine angebrochene Packung Teelichter und eine herausgerissene Katalogseite. Komisch, oder?',
+   'Öffnet das Siegel „Business 10K“.' ]},
+ { id:'wc2', match:t=>has(t,'wc 2','wc2','toilette 2','klo 2','zweite toilette','zweites wc','andere toilette','anderes wc'), seal:'WC 2', msgs:[
+   'WC 2. Hoffentlich ist nicht besetzt … 🚪',
+   'Im Mülleimer liegt etwas. Ich hab Handschuhe an, keine Sorge.',
+   'Öffnet das Siegel „WC 2“.' ]},
+ { id:'galley', match:t=>has(t,'galley','kueche','bordkueche','arztkoffer','arzttasche','bar','champagner'), seal:'First-Galley', msgs:[
+   'Die First-Galley. Leere Champagnerflaschen, überall Gläser. Hier war gestern richtig was los.',
+   'Hier steht auch der Arztkoffer von Dr. Bakkens, in Crew-Verwahrung. Daneben sein Diktiergerät: Er hat heute früh hier an Bord die Leichenschau gemacht. Ist ja sogar Pathologe, der Mann.',
+   'Öffnet das Siegel „First-Galley“.' ]},
+ { id:'cockpit', match:t=>has(t,'cockpit','gina','kapitaen','beckmann','flight deck'), seal:'Cockpit', msgs:[
+   'Das Cockpit. Eigentlich ja Ihr Arbeitsplatz, Tom! Heute sitzt da Ihre Vertretung, die Reserve-Kapitänin. Die hat mich reingelassen. Ihre Uniform ist übrigens tadellos, fast schon nagelneu. Meinem geschulten Auge entgeht nichts.',
+   'Hinter dem Kapitänssitz steht ein Pilotenkoffer, abgeschlossen. Das ist Privatgepäck, da brauche ich einen richterlichen Beschluss. Lassen wir den erst mal.',
+   'Aber: Hier läuft das Kamera-Testsystem. Da liegt eine Funktionskarte mit dem Menü. Öffnet das Siegel „Cockpit“ und sagt mir, was ich drücken soll.' ]},
+];
+const FLAVOR = [
+ { match:t=>seat(t,'1d')||has(t,'gemaelde','bild','liebesperle','brand','feuer'), msgs:['Platz 1D, da war das Bild angeschnallt. Alles verkohlt, das Foto vom Brand habt ihr bei den Unterlagen.','Die Crew hat gelöscht, dann wurde sofort versiegelt.'] },
+ { match:t=>seat(t,'1a')||has(t,'linda'), msgs:['Platz 1A, Linda. Lauter Einkaufstüten aus dem Duty-free. Und auf dem Handy hat sie gestern noch online geshoppt.','Sonst nichts Besonderes.'] },
+ { match:t=>seat(t,'1k')||has(t,'olivia','baby','bassinet'), msgs:['Platz 1K, Olivia mit dem Baby. Die Arme steht völlig unter Schock.','Ihre Mutter, Hannelore … wir waren damals … ach, egal. Nichts Besonderes hier.'] },
+ { match:t=>seat(t,'2a')||has(t,'levi','anwalt','schomber'), msgs:['Platz 2A, Levi, der Anwalt. Da war ich schon kurz. Aktenmappe, Laptop, alles sehr ordentlich.','Unauffällig.'] },
+ { match:t=>seat(t,'2k')||has(t,'johannes'), msgs:['Platz 2K, Johannes. Die Pyjama-Hülle ist leer, den hatte er ja an.','Sonst nur sein Krempel. Sein Handy haben wir noch nicht gefunden.'] },
+ { match:t=>has(t,'wc 1','wc1','tatort','waschraum','toilette','klo','wc'), msgs:['WC 1, der Tatort. Da hat die Crew ihn gefunden. Die Fotos davon habt ihr.','Die Spurensicherung ist da noch dran, da darf ich gerade nicht rein.'] },
+ { match:t=>has(t,'business','reihe 10'), msgs:['Die Business ist groß. Sagt mir einen Platz, dann schau ich nach.'] },
+ { match:t=>has(t,'treppe','tuer 1','tuer','hauptdeck','economy','eco'), msgs:['Da ist nichts, was uns weiterbringt. Lieber ein versiegelter Bereich?'] },
+];
+
+const QUESTIONS = [
+ { q:'Frage 1: Wie ist Johannes gestorben?', ok:t=>has(t,'ertr','wasser','waschbecken','eis','erstickt im','unter wasser'), no:t=>has(t,'rauch'), yes:'Ertränkt. Im Waschbecken. Dann war die Leichenschau gelogen …', hint:'Rauchvergiftung? Das steht in der Leichenschau. Glaubt ihr der?' },
+ { q:'Frage 2: Wer hat ihn ertränkt?', ok:t=>has(t,'albert','butler'), yes:'Albert. Der Manschettenknopf im Video. Unglaublich.' },
+ { q:'Frage 3: Wer ist Olivias Vater?', ok:t=>has(t,'albert','butler'), yes:'Albert ist ihr Vater. Puh. Und ich dachte schon … egal.', hint:'Schaut euch das Foto von Hannelore genauer an. Gegen das Licht.' },
+ { q:'Frage 4: Warum habe ich meinen Posten verlassen?', ok:t=>has(t,'scop','skop','droge','ko ','k o','tropfen','betaeub','zitrone','gift','pulver'), yes:'Scopolamin im Champagner. Deshalb war der so fruchtig. Ich wusste doch, dass ich nicht freiwillig gegangen bin!' },
+ { q:'Frage 5: Wer hat mir das Glas gebracht?', ok:t=>has(t,'paul','arzt','bakkens','kai','schmidt','doktor'), yes:'Paul. Und der hat mich um 21:03 auch noch angerufen. Dieser Hochstapler!' },
+ { q:'Frage 6: Was ist mit dem Bild passiert?', ok:t=>has(t,'kopie','getauscht','ausgetauscht','tausch','faelsch','gestohlen','vertauscht'), yes:'Verbrannt ist nur eine Kopie. Das Original wurde vorher getauscht!' },
+ { q:'Frage 7: Wer hat das Bild getauscht?', ok:t=>has(t,'levi','anwalt','schomber'), yes:'Levi. Der Anwalt. Ausgerechnet.' },
+ { q:'Frage 8: Wer hat die Kopie gekauft?', ok:t=>has(t,'gina','kapitaen','beckmann'), yes:'Die Kapitänin. Levis Schwester. Daher die nagelneue Uniform …' },
+ { q:'Frage 9: Wer hat das Feuer gelegt, und warum?', ok:t=>has(t,'miriam','miri'), need:t=>has(t,'antrag','heirat','tim','schwanger','eifers','verhinder','hochzeit','liebe','affaere'), yes:'Miriam. Sie ist von Tim schwanger und wollte Lottas Antrag verhindern. Ach, Miri …', half:'Miriam, ja. Aber warum? Schreibt mir den Namen und den Grund.' },
+ { q:'Letzte Frage: Wo ist das Original jetzt?', ok:t=>has(t,'cockpit','pilotenkoffer','koffer','gina'), yes:'Im Cockpit. Im Pilotenkoffer der Kapitänin!' },
+];
+
+// ---------- Zustand ----------
+const KEY='hahnke-chat-v1';
+let LS={}; try{localStorage.setItem('_t','1');LS=localStorage}catch(e){LS={getItem:()=>null,setItem:()=>{},removeItem:()=>{}}}
+let S = JSON.parse(LS.getItem(KEY)||'null') || {started:false, visited:[], restored:false, q:-1, done:false, log:[]};
+const save=()=>LS.setItem(KEY, JSON.stringify(S));
+const log=document.getElementById('log'), inp=document.getElementById('in'), btn=document.getElementById('send'), st=document.getElementById('st');
+let busy=false;
+const now=()=>new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const linkify=s=>esc(s).replace(/(https?:\/\/[^\s]+)/g,'<a href="$1" target="_blank">$1</a>');
+function draw(m){const d=document.createElement('div');d.className='m '+(m.from=='u'?'u':'h')+(m.seal?' seal':'')+(m.audio?' voice':'');d.innerHTML=(m.audio?'<div class="vl">🎤 Sprachnachricht</div><audio controls preload="metadata" src="'+m.audio+'"></audio>':linkify(m.text))+'<time>'+m.t+'</time>';log.appendChild(d);log.scrollTop=log.scrollHeight}
+function push(from,text,seal,audio){const m={from,text,t:now(),seal:!!seal};if(audio)m.audio=audio;S.log.push(m);save();draw(m)}
+async function say(list){busy=true;btn.disabled=true;st.textContent='schreibt …';
+ for(const x of list){const text=typeof x=='string'?x:(x.text||'Sprachnachricht');const ty=document.createElement('div');ty.className='typing';ty.innerHTML='<i></i><i></i><i></i>';log.appendChild(ty);log.scrollTop=log.scrollHeight;
+  await new Promise(r=>setTimeout(r,Math.min(700+text.length*22,3200)));ty.remove();if(x.audio)push('h','',false,x.audio);else push('h',text,/Siegel/.test(text)&&/ffne/.test(text));}
+ st.textContent='online';busy=false;btn.disabled=false;inp.focus()}
+
+const SEALS=AREAS.map(a=>a.id);
+const remaining=()=>SEALS.filter(id=>!S.visited.includes(id));
+
+async function handle(raw){const t=norm(raw); if(!t)return;
+ if(t=='reset spiel'){LS.removeItem(KEY);location.reload();return}
+ if(!S.started){
+  if(has(t,'gemaelde','gemalde','gemaelte')){S.started=true;save();return say([
+   'Hey Tom! 👋 Und hallo Sigrid, Julian, Philipp und Stefanìa! Gottlieb Hahnke hier, Polizei Klein-Borstelheim.','Danke, dass ihr mir helft. Ich steh ganz schön unter Druck. Tom, wie geht\'s dem Magen?',
+   'Ich hab euch alles in eine Sprachnachricht gepackt. Bitte hört sie euch zuerst ganz an, zusammen, laut!',
+   {audio:CFG.einstieg},
+   'Alles klar? Der Flieger ist versiegelt, nur ich darf rein. Ich bin eure Augen und Hände.',
+   'Schaut auf den Kabinenplan und nennt mir einen Sitzplatz oder Bereich, z. B. „1A“ oder „Galley“. Dann geh ich hin und erzähle euch, was ich finde.',
+   'Wichtig: Versiegelte Bereiche öffnet ihr erst, wenn ich es sage. Die Personalakten aller Beteiligten liegen euch ausgedruckt vor.',
+   'Und wenn ihr beim Entschlüsseln nicht weiterkommt, schreibt einfach „Code“. Los geht\'s! 🕵️'])}
+  return say(['Hallo? Familie Seitlinger, seid ihr das? Nennt mir bitte zuerst das Codewort aus dem Ermittlungsauftrag.'])}
+
+ // Fallfragen-Modus
+ if(S.q>=0 && !S.done){const Q=QUESTIONS[S.q];
+  if(Q.no&&Q.no(t)&&!Q.ok(t)) return say([Q.hint||'Hm, nein. Denkt nochmal nach.']);
+  if(Q.ok(t)&&!(Q.no&&Q.no(t)&&!/nicht|kein/.test(t))){ if(Q.need&&!Q.need(t)) return say([Q.half]);
+   S.q++;save();
+   if(S.q>=QUESTIONS.length){S.done=true;save();return say([Q.yes,
+    'Ihr habt es geschafft. Alle zehn Fragen gelöst! 🎉',
+    'Tom, Herr Kapitän, Ihnen gebührt die Ehre: Bitte öffnen Sie jetzt den Pilotenkoffer. Den Beschluss hab ich gerade bekommen. 😉',
+    ...(CFG.finaleAudio?['Und hier noch meine Zusammenfassung zum Anhören: '+CFG.finaleAudio]:[]),
+    'Danke, Familie Seitlinger, ihr wart großartig. Tom hatte recht: die beste Ermittlertruppe der Welt. Ich schlage euch alle als Polizist des Monats vor. Nach mir natürlich.','Und Tom: Nächstes Mal fliegen Sie selbst. Dann passiert so was auch nicht. Frohe Weihnachten! 🎄'])}
+   return say([Q.yes, QUESTIONS[S.q].q])}
+  return say([Q.hint && Math.random()<.5 ? Q.hint : 'Hm, das glaube ich nicht. Schaut nochmal in die Unterlagen.', 'Nochmal: '+Q.q.replace(/^.*?: /,'')])}
+ if(S.done) return say(['Der Fall ist gelöst! Habt ihr den Pilotenkoffer schon aufgemacht? 😄']);
+
+ // Befehle
+ if(has(t,'code','entschluessel','dekodier','scheibe','verschluessel')) return say([
+  'Also, das mit der Scheibe geht so: Ihr braucht ein Codewort. Das schreibt ihr immer wieder über den Geheimtext, Buchstabe für Buchstabe.',
+  'Dann stellt ihr auf der Scheibe für jeden Buchstaben den Codewort-Buchstaben ein und lest den echten Buchstaben ab.',
+  'Ich hab das gestern in meinem Rätselheft geübt: MORD über DAUFNQR ergibt POLIZEI. Passt doch! Julian und Philipp, ihr seid doch die Jungen, ihr kriegt das hin.',
+  'Jeder Verbrecher wählt sein eigenes Codewort. Oft etwas Persönliches, eine Stadt oder so.']);
+ if(has(t,'hilfe','tipp','hinweis','was nun','weiter')){const r=remaining();
+  if(r.length) return say(['Es sind noch '+r.length+' versiegelte Bereiche, in denen ich noch nicht war. Sigrid, Sie haben doch bestimmt den Überblick? Schaut auf den Kabinenplan, wo noch Siegel kleben.']);
+  if(!S.restored) return say(['Wir müssen noch das Kamera-System im Cockpit wiederherstellen. Was steht auf der Funktionskarte?']);}
+ if(S.visited.includes('cockpit')){
+  if(has(t,'wiederherstell','restore')){ if(S.restored) return say(['Hab ich schon gemacht. Die gelöschten Aufnahmen sind im Kamera-Portal sichtbar.']);
+   S.restored=true;save(); await say(['Wiederherstellen … ich drück jetzt. Da läuft ein Balken … 37 % … 80 % …','Fertig! Ein paar Aufnahmen waren gelöscht worden. Die sind jetzt im Kamera-Portal wieder sichtbar, mit „WIEDERHERGESTELLT“ markiert. Wer löscht denn so was?','Im Kamera-Portal fragt er euch nach einem Wiederherstellungscode. Der steht hier auf dem Display: 0809']);return checkFinale()}
+  if(has(t,'neustart','neu starten','reboot')) return say(['Neustart … läuft … und alles ist wie vorher. Das Ding hat bestimmt noch Windows 95.']);
+  if(has(t,'herunterfahr','ausschalt','abschalt')) return say(['Herunterfahren? Wollt ihr die Ermittlungen sabotieren? Das lass ich mal schön bleiben.']);
+ }
+ if(has(t,'personalakte','polizeiserver','server','login','passwort')) return say(['Die Personalakten habt ihr ausgedruckt. Die Logins zu Mailbox, Babyphone und Kamera-Portal findet ihr hier: '+CFG.portal]);
+ if(has(t,'pilotenkoffer','koffer')) return say(['Den Pilotenkoffer darf ich ohne Beschluss nicht öffnen. Erst brauchen wir Beweise.']);
+
+ const a=AREAS.find(a=>a.match(t));
+ if(a){const first=!S.visited.includes(a.id); if(first){S.visited.push(a.id);save()}
+  await say(first?a.msgs:['Da war ich schon. '+a.msgs[a.msgs.length-1]]);
+  if(first) return checkFinale(); return}
+ const f=FLAVOR.find(f=>f.match(t)); if(f) return say(f.msgs);
+ return say([Math.random()<.3?'Tom, ich bin Polizist, kein Pilot. Bitte in einfachen Worten: Nennt mir einen Sitzplatz oder Bereich, z. B. „2D“ oder „Cockpit“.':'Hm, damit kann ich nichts anfangen. Nennt mir einen Sitzplatz oder Bereich aus dem Kabinenplan, z. B. „2D“ oder „Cockpit“.']);
+}
+
+async function checkFinale(){
+ if(remaining().length) return;
+ if(!S.restored) return say(['Damit war ich in allen versiegelten Bereichen. Jetzt fehlt nur noch das Kamera-System im Cockpit. Was soll ich laut Funktionskarte drücken?']);
+ if(S.q>=0) return;
+ S.q=0;save();
+ return say(['So, alle versiegelten Bereiche sind durchsucht. Gute Arbeit!',
+  'Und gerade ruft die Spurensicherung an: Im Mülleimer von WC 1 lag ein Handy. Das von Johannes!',
+  'Die haben es entsperrt. Da ist ein Video an Harvey drauf, das nicht mehr rausging. Schaut es euch an, ich krieg Gänsehaut: '+CFG.video2,
+  'Wenn ihr alles zusammenhabt, frag ich euch ab. Antwortet einfach hier im Chat.',
+  QUESTIONS[0].q]);
+}
+
+function send(){if(busy)return;const v=inp.value.trim();if(!v)return;inp.value='';push('u',v);handle(v)}
+btn.onclick=send; inp.addEventListener('keydown',e=>{if(e.key=='Enter')send()});
+// Start
+const day=document.createElement('div');day.className='day';day.innerHTML='<span>Heute</span>';log.appendChild(day);
+S.log.forEach(draw);
+if(!S.log.length) say(['Hallo! Hier ist Kommissar Hahnke. Bitte schickt mir zuerst das Codewort aus dem Ermittlungsauftrag.']);
+else st.textContent='online';
+</script>
+</body></html>
