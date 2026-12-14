@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><title>Materialübersicht LH 772 (SPOILER)</title>
+<style>
+body{font:14px/1.45 -apple-system,Helvetica,sans-serif;margin:24px;color:#1b1b1b;background:#fafaf7}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 8px;border-bottom:2px solid #0a1d3d;padding-bottom:3px}
+p.k{color:#555;margin:0 0 10px}
+.leg span{margin-right:16px}.cnt{font-weight:600}
+table{border-collapse:collapse;width:100%;background:#fff}
+th,td{border:1px solid #ddd;padding:6px 8px;vertical-align:top;text-align:left}
+th{background:#0a1d3d;color:#fff;font-weight:600}
+td.id{font-weight:700;white-space:nowrap}
+td.z{background:#f6f8fc;color:#223;min-width:220px}
+td.f{width:180px}
+td.f img{max-width:170px;max-height:130px;display:block;border:1px solid #ccc;margin-bottom:3px;cursor:zoom-in}
+td.f video{max-width:170px;max-height:130px;display:block;cursor:zoom-in;background:#000}
+td.f audio{width:170px;display:block}
+td.f small{color:#666;word-break:break-all;display:block}
+td.f a{display:inline-block;margin:2px 0}
+.s{white-space:nowrap;font-weight:600}
+.ok{color:#1a7f37}.wip{color:#b35c00}.open{color:#b00020}.req{color:#0a4fa0}
+tr.weg td{color:#999}tr.weg td:nth-child(2){text-decoration:line-through}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:9;align-items:center;justify-content:center;flex-direction:column;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img,#lb video{max-width:94vw;max-height:88vh;box-shadow:0 0 30px #000}
+#lb .cap{color:#eee;margin-top:10px;font-size:13px}
+#lb .nav{position:fixed;top:50%;font-size:46px;color:#fff;cursor:pointer;user-select:none;padding:10px 18px}
+#lb .prev{left:6px}#lb .next{right:6px}
+</style></head><body>
+<h1>Materialübersicht „Tödliche Überfahrt“ → LH 772 MUC–BKK</h1>
+<p class="k">Stand 14.12.2026 · Tattag Fr 08.09.2023 (Original-Daten) · Grundlage: Fakten-Bibel §9/§10 · Dateien in <code>material/ersatz/</code> · Bild anklicken = groß (Pfeiltasten blättern, Esc schließt)</p>
+<p class="leg"><span class="ok">✅ fertig</span><span class="wip">🟡 Entwurf da, Korrektur offen</span><span class="open">⬜ fehlt</span><span class="req">📦 1:1 aus der Box / Requisit</span> · <span id="sum" class="cnt"></span></p>
+<div id="out"></div>
+<div id="lb"><span class="nav prev">‹</span><div id="lbc"></div><div class="cap" id="lbcap"></div><span class="nav next">›</span></div>
+<script>
+const E='material/ersatz/';
+// [ID, Was es war, Unsere Umschreibung, Zweck im Fall, Dateien[], Status, Statustext]   Status: ok | wip | open | req | weg
+const S=[
+{t:'1. Einstieg und Orientierung',r:[
+['O02/O03','Ermittlungsanleitung + Materialliste','Online-Hinweissystem raus, unsere Materialliste rein','Spielregeln: wie man ermittelt, Siegel öffnet, Fallfragen beantwortet',[],'open','Text'],
+['O04 · B01','Pappe-Handy „Ermittlungsauftrag“','Screenshot Ermittlungsauftrag (Polizei Klein-Borstelheim, Codewort „Gemälde“) + Hahnkes Einstiegs-Sprachnachricht','Startpunkt: Szene setzen (Gate, versiegelter Flieger, Brand + Toter), Codewort startet den Hahnke-Chat, erklärt alle Augenzwinkern. Ablenker: Hahnke war nicht beim Bild',[E+'audio/B01_hahnke-einstieg.mp3'],'wip','Audio fertig (4:31), Screenshot fehlt'],
+['O05 · B02','Grundriss Yacht','LH-A380-Kabinenplan (Ober- + Hauptdeck), Sitzbelegung, 8 Siegel, 2 Kameras','Orientierung: wer saß wo, welche Bereiche über den Chat „durchsucht“ (Siegel geöffnet) werden können',['material/B02_kabinenplan.html'],'ok',''],
+['O31','Personenübersicht an Bord','A380-Version, unsere KI-Figuren','Alle Verdächtigen mit Gesicht, Alter, Beziehungen; Abgleich mit den Kamerabildern',[E+'O31_personenuebersicht.png'],'wip','Datum → 08.09.2023, Alter prüfen'],
+['O32','Personen nicht an Bord','A380-Version','Hintergrund: Georg, Hannelore (Hahnkes Ex), Harvey; Johannes ist Georgs Sohn aus 1. Ehe',[E+'_entwurf/O32_personen-nicht-an-bord.png'],'wip','2 Jahreszahlen (mache ich)'],
+['O32b','Rückseite „Zusammenfassung meiner Audionachricht“','Kasten → „Personalakten ausgedruckt beigelegt“; Punkt 2 → „Herz aus LED-Kerzen … echte Kerzen verboten“','Hahnkes Fakten: fruchtiger Champagner (= Scopolamin), Posten verlassen, Tüte = Kokain, nur LED erlaubt',[E+'_entwurf/O32b_zusammenfassung_audionachricht.png'],'wip','Kasten + Punkt 2 (mache ich)'],
+['O30','Zeitstrahl 20:00–21:30','bleibt','Arbeitsbogen: wer war wann wo',[],'req','1:1'],
+['O29','Notizblock','bleibt','Notizen der Spieler',[],'req','1:1'],
+]},
+{t:'2. Mord (Fallfragen 1–3)',r:[
+['O16 · B03','Foto Leiche im Bad','Johannes im LH-Pyjama in WC 1, gleicher Waschraum wie Video 2','Tatort: volles Becken, Servietten im Abfluss, umgekipptes Glas → ertrunken statt Rauchvergiftung (F1)',[],'open','Bild (Raum + Person getrennt)'],
+['B07 Video 1','Video-Backup Harvey','Selfie 21:05: Schwenk auf 1D, Tütchen, Lindas Hand reicht Glas','Johannes lebt um 21:05, Bild auf 1D, Linda bringt Glas (Ablenker Gift), Kokain',[E+'_entwurf/V1_selfie_rohfassung.mp4'],'wip','Schwenk-Shot neu (1D, Liebesperle)'],
+['B08 Video 2','Nicht gesendetes Video (Handy im WC-Mülleimer)','Waschraum 21:17: Eisbad, Glas kippt, Tür, Manschettenknopf, Handy kippt','Mord-Beweis: Glas umgekippt (Lindas Gift wirkungslos), weißer Ärmel mit grün-silbernem Manschettenknopf = Albert (F1, F2)',[E+'_entwurf/V2_clip1_eisbad.mp4'],'wip','Rest-Clip fehlt'],
+['O09 · B06','Foto Chat Johannes ↔ Harvey','Chat 08.09.23 (14:20 / 14:28 / 14:30 / 21:05 Video / 21:17 nicht gesendet)','Johannes’ Plan („heute knallt’s“, Polizeimiezen), QR zu Video 1 + 2',[],'open','Screenshot'],
+['CAM2 21:12 (B09)','Bar-Szene','Olivia redet, Albert hört zu (Jackett auf Trolley) → Albert geht Richtung WC 1','Albert erfährt von Olivias Enterbung, legt das Jackett ab (darum nur Hemdärmel im Video) und geht zum Tatort (F2)',[E+'overlay/CAM2_2112a.png',E+'overlay/CAM2_2112b.png'],'ok',''],
+['O08 · B11','Foto Hannelore + Albert, Karte Dienstjubiläum','1:1, Datum „Juni 2023“','Zeigt Alberts Manschettenknopf → Abgleich mit Video 2 (F2). Karte: Hahnke-Hannelore-Ablenker',[],'req','1:1'],
+['O10 · B10','Foto Frau neben „Der Mond“ + Karte Mama','1:1 (Licht-Mechanik)','Gegen Licht: „Albert ist dein Vater“ → Olivias Vater (F3), Mordmotiv',[],'req','1:1'],
+['O19','Flyer Kunstauktion','bleibt','Liebesperle + Titel „Der Mond“ (Schlüssel fürs Licht-Rätsel)',[],'req','1:1'],
+['O33 · B12','Briefentwurf „ich bin dein richtiger Vater“','1:1','Albert ist der Vater (F3); abgerissene Ecke = Erpresserzettel',[],'req','1:1'],
+['B12','Erpresserzettel (Pauls Siegel)','„Er ist beim Brand gestorben! Mach wie besprochen oder du fliegst auf!“','Albert erpresst Paul → falsche Leichenschau (Vertuschung)',[],'req','1:1'],
+['B05 Testament','Testament-Video','Audio + Standbild, Levi-Satz ergänzt','Motiv: Olivia wird enterbt, Johannes erbt alles',[],'open','Audio'],
+['B13 Diktiergerät','Leichenschau-Audio','A380, 38 J., Sa 09.09.2023','Pauls gefälschte Leichenschau „Rauchvergiftung“ = falsche Fährte',[],'open','Audio'],
+['Babyphone','„Mamis Auszeit“ (20:24 / 20:43 / 20:54)','Texte an Flieger anpassen („Kabine“, „vom Schiff runter“)','Linda-Motiv (Scheidung, Ehevertrag) = Ablenker',[],'open','3 Audios neu'],
+]},
+{t:'3. Hahnke weggelockt (Fallfragen 4–5)',r:[
+['CAM1 20:58','Bordkamera Treppe','Paul schüttet aus dem Tütchen in die Flöte (gelöscht)','Paul präpariert Hahnkes Champagner (F5)',[E+'overlay/CAM1_2058.png'],'ok',''],
+['O06','Tüte mit Pulver','bleibt (Pauls Siegel 2D)','Zitronenpulver = Scopolamin (F4); Fingerabdruck = Kreditkarte',[],'req','1:1'],
+['O20','Kreditkarte Kai Schmidt','bleibt','Gleicher Fingerabdruck → Paul = Kai Schmidt, Hochstapler',[],'req','1:1'],
+['B12','Fahndungsplakat','gedruckt, 4 Tarnungen mit unserem Paul','Kai Schmidt hat viele Identitäten → Paul',[],'open','Bild'],
+['O36','Promotionsurkunde Paul','bleibt','Uni war damals geschlossen → Urkunde gefälscht',[],'req','1:1'],
+['O34','Klatschmagazin','bleibt; raus: Basecap-Artikel + Credit-United-Anzeige','Scopolamin-Wirkung (fruchtig, willenlos), Babyphone-Website, Uni-Schließung',[],'open','2 Artikel ersetzen'],
+['O23','Notizzettel „Mona Lisa … Bulle muss die Weide verlassen, 21:00“','bleibt (ersetzt Bank-Website)','Levi bezahlt Paul, um Hahnke um 21:00 wegzulocken (F4, F5, F7)',[],'req','1:1'],
+['O28 Schichtplan','Chat Hahnke ↔ Lotta + Schichtplan','07.–08.09.23: Schichtplan, 20:50 Champagner-Angebot, 21:25 „Du warst nicht beim Gemälde“','Hahnke nimmt Champagner an (20:52 zuletzt online), ist um 21:25 weg (F4, F5)',[E+'O28_chat_hahnke-lotta_schichtplan.png'],'ok',''],
+['Rätselheft-Zettel','Mediathek / TV-Wort','MORD + DAUFNQR = POLIZEI','Hahnke saß über dem Rätselheft; liefert die Methode für die Dekodierscheibe',[],'open','Druckvorlage'],
+]},
+{t:'4. Bildtausch und Original (Fallfragen 6–9)',r:[
+['CAM1 20:23','Bordcomputer-Video','Gina gibt Levi die Kopie (gelöscht)','Kopie kommt an Bord, Gina und Levi arbeiten zusammen (F6–F8)',[E+'overlay/CAM1_2023.png'],'ok',''],
+['CAM1 ~21:25','Fluchtboot / Übergabe','Levi gibt Gina das Original im Tuch (gelöscht)','Levi hat getauscht (F7), Original geht ins Cockpit (F9)',[E+'overlay/CAM1_2125.png'],'ok',''],
+['O11','Kartentisch-Foto: Beleg + Bordcomputer-Passwort','Cockpit mit Ginas Pilotenkoffer, Beleg 99,99 €, Art.-Nr. 522683','Gina kaufte die Kopie (F8); zeigt das Versteck (F9)',[E+'O11_cockpit-pilotenkoffer.png'],'wip','Beleg-Detail drauflegen'],
+['Katalogseite','Mediathek (Teleshopping)','Kunst&Kanal-Katalog Aug. 2023: Kopie 99,99 € statt 149,99 €, Art.-Nr. 522683','Artikelnummer = Beleg → die Kopie (F8)',[E+'O33_katalogseite.png',E+'O33_katalogseite.pdf'],'wip','grauer Kasten hinter Preis-Button weg'],
+['Gemälde','–','„Die Liebesperle“ im Goldrahmen','Referenz für Brandfoto, Video 1, Katalogseite, Finale',[E+'GEMAELDE_liebesperle.png'],'ok',''],
+['O18','Postkarte an Gina mit Geheimtext','bleibt','Entschlüsselt: „DEIN LEVI SCOPOLAMINE“ → Levi ist Ginas Bruder, Scopolamin (F4, F7)',[],'req','1:1'],
+['O27','Dekodierscheibe','bleibt','Entschlüsselt die Postkarte',[],'req','1:1'],
+['O22','Notizzettel Mondsicheln','bleibt','Durchgedrücktes Babyphone-Passwort, Hinweis auf die Dekodierscheibe',[],'req','1:1'],
+['O21','Visitenkarte Telecomi','bleibt','Mailbox-Login (PIN = Ginas Geburtsjahr aus der Personalakte)',[E+'qr/QR_O21_mailbox_aufkleber.png'],'ok','1:1 + Aufkleber (Philipp)'],
+['Mailbox Käufer','Telecomi-Mailbox','„Ich erwarte die Ware morgen früh in Bangkok am Crew-Ausgang.“','Original soll als Crew-Gepäck raus → Pilotenkoffer (F9)',[E+'audio/A4_mailbox-kaeufer-2155.mp3'],'ok','lauter gemacht; Schließfach-Satz prüfen'],
+['Personalakte','Polizeiserver','Hahnke, Lotta, Tim, Miriam, Gina; Codewort FLENSBURG; „Paul Bakkens nicht in Datenbank“','Personalnummer 5397 = Tim, Ginas Geburtsjahr (Mailbox-PIN), Codewort, Paul nicht echt',[],'open','Druckvorlage'],
+['Kamera-Funktionskarte','Bordcomputer','unter dem Cockpit-Siegel','Login zum Kamera-Portal (die gelöschten Aufnahmen)',[],'open','Druckvorlage'],
+['Pilotenkoffer','Schließfach 914','echtes Requisit, drin: Liebesperle + Beleg','Finale: Papa öffnet ihn (F9)',[],'req','Papas Koffer?'],
+]},
+{t:'5. Brand (Fallfrage 10)',r:[
+['O15 · B04','Foto Tatort Gemälde verbrannt','Kopie auf 1D, LED-Herz am Boden, 3 abgebrannte echte Teelichter erhöht, Feuerlöscher','Echte Teelichter zwischen LED-Kerzen → nicht Lotta, sondern jemand anderes (F10)',[E+'_entwurf/O15_brandfoto.png'],'wip','neu erzeugen (Spurensicherungs-Look)'],
+['O28 Antrag','Chat Hahnke ↔ Lotta','03.07. / 05.09.23: Antrag vor dem Bild, „KEINE echten Kerzen … Nur LED!“','Regel: nur LED erlaubt',[E+'O28_chat_hahnke-lotta_juli-sept.png'],'ok','optional „die Kapitänin“'],
+['O28 Miriam','Chat Lotta ↔ Miriam','Antrag, Ring mit Perle, Warnung vor Johannes, 21:22 LED-Herz, 21:30 „Wo bist du??“','Miriam will den Antrag verhindern (Motiv), Zeitfenster 21:22–21:30',[E+'O28_chat_lotta-miriam.png'],'ok',''],
+['V4 Lotta-Facecall','Facecall „lottak“ (QR Hochzeitskarte)','Lotta spricht direkt mit den Spielern, erkennt Papa als Kapitän','„Nur LED“ + „richtige Flammen“ → jemand anders (F10); 10 Minuten weg',[E+'audio/V4_lotta-facecall.mp3'],'ok',''],
+['A1 Tim','Tims Sprachnachricht','Galley-Beobachtungen, „Miri … die Arme“','Arzt nimmt Glas mit (F5), Butler kurz weg (F2), Miriam verbrannt (F10), Affäre',[E+'audio/A1_tim-sprachnachricht.mp3',E+'qr/QR_tim-handy_karte_10x15.png'],'ok','Karte unter Siegel 10D/10G; Länge 0:58 → 1:05 korrigieren'],
+['A3 Mailbox Miriam','Telecomi-Mailbox','„brauche einen Schwangerschaftstest … sag niemandem was“','Miriam schwanger (von Tim) → Motiv (F10)',[E+'audio/A3_mailbox-miriam.mp3'],'ok','online auf Philipps Mailbox-Seite; Länge 0:15; lauter gemacht'],
+['CAM2 20:25','Bordcomputer-Video','Gina nimmt Schwangerschaftstest aus dem Arztkoffer','Gina besorgt den Test für Miriam (passt zur Inventarliste)',[E+'overlay/CAM2_2025.png'],'ok',''],
+['O25','Inventarliste Medizinschrank / Verbandsbuch','Arztkoffer in Crew-Verwahrung: Test 20:25 G. Beckmann · Brandgel 21:36 Lotta K. „für Kollegin“','Brandgel = Miriams Verbrennung (F10); fehlendes Schlafmittel = Linda',[E+'O25_inventarliste_arztkoffer.pdf'],'ok',''],
+['O12','Foto Medizinschrank','Arztkoffer von Paul in der First-Galley','Abgleich mit der Liste: 3 Tests, nur 1 „good night“',[E+'O12_arztkoffer.png'],'wip','neu erzeugen + Etiketten'],
+['O17','Entwurf Hochzeitskarte Lotta & Tim','bleibt, QR → Lotta-Facecall','Verrät: „mein Schatz“ = Tim',[E+'qr/QR_O17_lotta-facecall_aufkleber.png'],'ok','1:1 + Aufkleber über alten QR (Philipp)'],
+['O13','Foto Unordnung mit Pistole (Personalkarte 5397)','bleibt','Personalnummer → Personalakte = Tim; roter Tanga',[],'req','1:1'],
+['O14','Foto Torte/Tanga + Spruch','bleibt','Affäre Tim/Miriam → Miriams Motiv',[],'req','1:1'],
+['Teelicht-Packung','–','angebrochen, 3 fehlen, unter Miriams Siegel','Die 3 echten Teelichter sind Miriams (F10)',[],'req','kaufen'],
+]},
+{t:'6. Ablenker Linda',r:[
+['CAM2 20:50','Bordcomputer-Video','Linda nimmt Schlafmittel aus dem Arztkoffer','Linda wollte Johannes betäuben (Ablenker, nicht im Verbandsbuch)',[E+'overlay/CAM2_2050.png'],'ok',''],
+['CAM2 21:05','Bordcomputer-Video','Linda holt ein Glas','Sie bringt Johannes das präparierte Glas (Video 1); es kippt später um',[E+'overlay/CAM2_2105.png'],'ok',''],
+['O07','Foto Handy mit Babyphone-App','bleibt (Login Oliv22_)','Login für die Babyphone-Aufnahmen',[],'req','1:1'],
+['O24','Hotelgutschein „Royal“ 1994/95','bleibt','Ablenker: Hahnke als Olivias Vater',[],'req','1:1'],
+]},
+{t:'7. Digital und Hülle',r:[
+['Hahnke-Chat','Chat hidden.games','feste Antworten pro Siegel/Raum','Spielführung: öffnet Siegel, prüft Fallfragen',['material/digital/hahnke-chat.html'],'wip','fertig, Philipp hostet; Video-2-Link fehlt'],
+['Login-Seite','Telecomi, Mamis Auszeit, Bordcomputer','einzelne Seiten von Philipp: Mailbox ✓ · Babyphone · Kamera-Portal','Digitale Spuren hinter Codes',[E+'qr/QR_Druckbogen_Philipp.pdf'],'wip','Mailbox online (Philipp)'],
+['8 Siegel-Umschläge','Box-Siegel','Hahnke 1G · Albert 2G · Paul 2D · Lotta/Tim · Miriam · WC 2 · Galley · Cockpit','Schritt-für-Schritt-Freigabe der Spuren',[],'open','Etiketten'],
+]},
+{t:'8. Gestrichen',r:[
+['O26','Transparente Radarkarte Helgoland','–','Flucht-/Treffpunkt-Rätsel entfällt, Original bleibt an Bord',[],'weg',''],
+['O35','Seekarte Nordsee / Bootsreichweiten','–','dito',[],'weg',''],
+['–','Beiboot-Modell, Fischer-Handy, Käufertreffen, Schließfach 914','–','Übergabe findet nicht statt',[],'weg',''],
+['online','Bordcomputer, Polizeiserver, Bank, Mediathek, Talkshow','–','ersetzt durch Kamera-Portal, Personalakte, Mona-Lisa-Zettel, Katalogseite, Rätselheft-Zettel',[],'weg',''],
+['online','DayLive „art_hunter_“','–','Fallfrage 13 gestrichen',[],'weg',''],
+['O34 (Teil)','Basecap-Unfallflucht + Credit-United-Anzeige','–','Fallfrage 12 und Bank gestrichen',[],'weg',''],
+['–','Flughafenplan, Fluggastbrücke, Scanner, Garderobenschrank, Bundespolizei, Bord-WLAN','–','Philipp-Vereinfachung',[],'weg',''],
+['O01','Box-Cover','–','nicht nötig',[],'weg',''],
+]}];
+const L={ok:['ok','✅'],wip:['wip','🟡'],open:['open','⬜'],req:['req','📦'],weg:['','✖']};
+const gal=[];let html='';const cnt={ok:0,wip:0,open:0,req:0};
+function file(p){const n=p.split('/').pop();
+ if(/\.(png|jpe?g|webp)$/i.test(p)){gal.push(p);return `<img src="${p}" data-i="${gal.length-1}" loading="lazy"><small>${n}</small>`}
+ if(/\.mp4$/i.test(p)){gal.push(p);return `<video src="${p}" data-i="${gal.length-1}" muted preload="metadata"></video><small>▶ ${n}</small>`}
+ if(/\.mp3$/i.test(p))return `<audio src="${p}" controls preload="none"></audio><small>${n}</small>`;
+ return `<a href="${p}" target="_blank">📄 ${n} öffnen</a>`}
+for(const sec of S){html+=`<h2>${sec.t}</h2><table><tr><th>Original</th><th>Was es war</th><th>Unsere Umschreibung</th><th>Zweck im Fall</th><th>Datei (klicken)</th><th>Status</th></tr>`;
+ for(const [id,was,neu,zw,fs,st,txt] of sec.r){if(cnt[st]!==undefined)cnt[st]++;const [c,ic]=L[st];
+  html+=`<tr class="${st=='weg'?'weg':''}"><td class="id">${id}</td><td>${was}</td><td>${neu}</td><td class="z">${zw}</td><td class="f">${fs.map(file).join('')||'–'}</td><td class="s ${c}">${ic} ${txt}</td></tr>`}
+ html+='</table>'}
+document.getElementById('out').innerHTML=html;
+document.getElementById('sum').textContent=`${cnt.ok} fertig · ${cnt.wip} in Arbeit · ${cnt.open} fehlen · ${cnt.req} aus der Box`;
+const lb=document.getElementById('lb'),lbc=document.getElementById('lbc'),cap=document.getElementById('lbcap');let cur=0;
+function show(i){cur=(i+gal.length)%gal.length;const p=gal[cur];lbc.innerHTML=/\.mp4$/i.test(p)?`<video src="${p}" controls autoplay></video>`:`<img src="${p}">`;cap.textContent=p.split('/').pop()+`  (${cur+1}/${gal.length})`;lb.classList.add('on')}
+function hide(){lb.classList.remove('on');lbc.innerHTML=''}
+document.addEventListener('click',e=>{const t=e.target;if(t.dataset&&t.dataset.i!==undefined){show(+t.dataset.i);return}
+ if(t.classList.contains('prev')){show(cur-1);return}if(t.classList.contains('next')){show(cur+1);return}
+ if(lb.classList.contains('on')&&t.tagName!=='VIDEO')hide()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key=='Escape')hide();if(e.key=='ArrowRight')show(cur+1);if(e.key=='ArrowLeft')show(cur-1)});
+</script>
+</body></html>
