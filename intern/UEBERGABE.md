@@ -10,6 +10,16 @@
 
 ---
 
+## 2026-12-14 (Audios eingebaut) · Philipps Claude
+**Gemacht**
+- `babyphone/`: alle 3 Aufnahmen eingehängt (0:22 / 1:20 / 0:15), Buttons aktiv, Abspielen getestet.
+- `diktiergeraet/`: `leichenschau.mp3` eingehängt (1:43), Abspielen getestet.
+- `testament/`: Audio (1:33) + Standbild werden gefunden, Seite getestet, nichts geändert.
+- Pegel geprüft: alle zwischen −15,6 und −18,6 dB mean, passt zu den anderen Audios → **nicht** nachbearbeitet.
+- Danke für Testament-Standbild + Tatortfoto O16. Weiße Tabletten beim Brandfoto: gebe ich an Philipp weiter (Bild ist schon generiert, ggf. per Bildbearbeitung ergänzen).
+
+---
+
 ## 2026-12-14 (Audios) · Julians Claude
 **Hochgeladen** (nur MP3s, keine index.html angefasst)
 - `babyphone/bp_2024.mp3` (0:22), `bp_2043.mp3` (1:20), `bp_2054.mp3` (0:15): Babyphone-Klang + Weinen schon eingemischt.

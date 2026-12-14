@@ -35,9 +35,9 @@ h3{font-size:14px;color:#8a80a0;font-weight:600;margin:18px 4px 6px;text-transfo
 const $=id=>document.getElementById(id);
 // src = MP3 im selben Ordner, src:null = noch keine Aufnahme
 const R=[
- {t:'20:24 Uhr',d:'0:30',lv:['weint','l1'],src:null},
- {t:'20:43 Uhr',d:'0:45',lv:['weint sehr laut','l2'],src:null},
- {t:'20:54 Uhr',d:'0:20',lv:['unruhig','l3'],src:null}];
+ {t:'20:24 Uhr',d:'0:22',lv:['weint','l1'],src:'bp_2024.mp3'},
+ {t:'20:43 Uhr',d:'1:20',lv:['weint sehr laut','l2'],src:'bp_2043.mp3'},
+ {t:'20:54 Uhr',d:'0:15',lv:['unruhig','l3'],src:'bp_2054.mp3'}];
 const KEY='mamis-v1';let fails=0;
 function render(){$('login').classList.add('hide');$('app').classList.remove('hide');
  $('list').innerHTML=R.map((r,i)=>`<div><div class="rec"><button class="pb" data-i="${i}" ${r.src?'':'disabled'}>▶</button><div><div class="t">${r.t}</div><div class="s">Geräusch erkannt · ${r.d}${r.src?'':' · wird geladen'}</div></div><span class="lv ${r.lv[1]}">${r.lv[0]}</span></div><div class="prog"><i id="g${i}"></i></div></div>`).join('');

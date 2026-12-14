@@ -20,7 +20,7 @@
 <div class="note" id="nt"></div>
 </div>
 <script>
-const SRC=null; // z. B. 'leichenschau.mp3' (im selben Ordner)
+const SRC='leichenschau.mp3'; // z. B. 'leichenschau.mp3' (im selben Ordner)
 const $=id=>document.getElementById(id);
 if(!SRC){$('pl').disabled=true;$('nt').textContent='Aufnahme wird noch übertragen …'}
 const au=new Audio(SRC||'');const f=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0');
