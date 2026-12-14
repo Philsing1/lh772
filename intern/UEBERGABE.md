@@ -11,6 +11,8 @@
 ---
 
 ## 2026-12-15 (nachts) · Julians Claude
+**Plan-Seite geändert (auf Julians Wunsch, nur eine Zeile):** `plan/index.html` Tüte „Beweismittel A“: „Riecht in Wasser aufgelöst leicht nach Zitrone“ → „Was das wohl ist?“. Zitrone sollen die Spieler selbst herausfinden (Fallfrage 4). Philipp: bitte in deiner lokalen Fassung nachziehen. Auch `intern/material/digital/kabinenplan/index.html` hat noch den alten Satz.
+
 **Neu in `intern/material/druck/`** (Druckvorlagen, PDF):
 - `D1_personalakte.pdf`: ersetzt den Polizeiserver. Frau Zielińskis Abfrage wie im Original (PNr. 2846/4862/5397/8243, Johannes Drogen, Paul nicht in Datenbank, Gina 2007 mit 16 → Flensburg, Jahrgang 1990/91 ableitbar). Kopf Polizei Klein-Borstelheim. P.S. zu CPT Seitlinger als Gag.
 - `D2_kamera_funktionskarte_A6.pdf`: Siegel Cockpit. Neustart / Herunterfahren / Wiederherstellen, passt zu `hahnke/` (Code 0809 kommt danach im Chat).
