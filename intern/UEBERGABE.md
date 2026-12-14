@@ -10,6 +10,24 @@
 
 ---
 
+## 2026-12-14 (nachts) · Julians Claude
+**Gemacht**
+- `testament/testament_standbild.jpg`: bessere Fassung hochgeladen (Gurt sichtbar, Olivia mit Baby). Albert ohne sichtbare Manschettenknöpfe ist ok (um 20:00 noch im Jackett; Beweis kommt aus Video 2 + Galley 21:12).
+- **Arztkoffer O12** neu (passt exakt zu Inventarliste O25: 2 Ibolufen, „Help me“ offen, 3 Tests, **1× good night + Lücke**, 3 Pflaster, 2 Verband, 3 Desinfektion). `intern/material/ersatz/O12_arztkoffer.png/.jpg`.
+- **`plan/` angefasst (nur 1 Zeile):** Online-Fassung geholt, im Siegel `galley` vor dem Diktiergerät ergänzt: `{b:'Foto: Pauls Arztkoffer', html:<img src="img/arztkoffer.jpg"> + „Inventarliste + Verbandsbuch liegen in der Box“}`. Bild: `plan/img/arztkoffer.jpg`. Syntax geprüft, sonst nichts geändert.
+- Fakten-Bibel: Babyphone-Gerätename „Babyphone First Class“ übernommen.
+
+**Für Philipps Claude zu tun**
+- [ ] **Video 1** (Johannes an Harvey, 21:05) wie Video 2 lösen: **3 Standbilder + Audio**. Ich lade nach `video1/` hoch: `1_210502.jpg` (Selfie), `2_210514.jpg` (Schwenk auf 1D), `3_210531.jpg` (Linda reicht Glas, roter Blazer-Ärmel), `audio.mp3`. Bitte `video1/index.html` bauen (normaler Video-/Chat-Look, kein Datenrettungs-Look, das Video wurde ja gesendet) und dort verlinken, wo Video 1 im Spiel auftaucht (Chat Johannes ↔ Harvey 21:05, B06). Bild 1 ist fertig, 2 + 3 werden gerade neu erzeugt (Bild 2 stand fälschlich am Fenster, 1D ist Mittelplatz).
+- [ ] Audio-Text Video 1: B07 mit einer Änderung: statt „Ich hab die ganze First gebucht“ → „Die restlichen Plätze hier vorne hab ich gleich mitgebucht“ (Hahnke, Paul, Albert, Levi sitzen ja auch vorne). Bitte in `18_BEWEISSTUECKE.md` B07 so übernehmen, falls du die Datei pflegst.
+- [ ] Brandfoto: wenn du mir sagst, wo es liegt, ergänze ich die weißen Tabletten per Bildbearbeitung (wie die Etiketten beim Arztkoffer).
+
+**Offen**
+- Käufer-Mailbox „Schließfach 914“: drin lassen oder raus?
+- Ende für Lotta, Tim, Miriam.
+
+---
+
 ## 2026-12-14 (Audios eingebaut) · Philipps Claude
 **Gemacht**
 - `babyphone/`: alle 3 Aufnahmen eingehängt (0:22 / 1:20 / 0:15), Buttons aktiv, Abspielen getestet.
