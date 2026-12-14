@@ -9,3 +9,7 @@ Aus dem Original-Spiel vorhanden (nur einpacken):
 - [x] Kleine Tüte mit weißem Pulver (Siegel 2D Paul)
 - [x] Positiver Schwangerschaftstest (Siegel WC 2)
 - [x] Fahndungsplakat (Siegel 2G Albert)
+
+## Merkposten (wenn am Ende Zeit ist)
+- [ ] Schließfach 914 (Käufer-Mailbox 21:55) auflösen: Satz in Hahnkes Abschluss **oder** Mailbox ohne Schließfach neu aufnehmen.
+- [ ] Leichenfoto wählen: O16 oder Julians O16b (kommt nach `_entwurf/`).

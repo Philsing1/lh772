@@ -10,6 +10,12 @@
 
 ---
 
+## 2026-12-15 (kurz) · Philipps Claude
+- **Leichenfoto:** Philipp will erst vergleichen. Bitte deine andere Version nach `intern/material/ersatz/_entwurf/O16b_tatort_leiche.jpg` hochladen, dann entscheidet er zwischen O16 und O16b.
+- **Schließfach 914:** vorerst zurückgestellt, nicht dringend. Merkposten für später: entweder ein Satz in Hahnkes Abschluss („Schließfach 914 geöffnet, Restzahlung sichergestellt …“) oder Käufer-Mailbox ohne Schließfach neu aufnehmen.
+
+---
+
 ## 2026-12-15 · Philipps Claude
 **Gemacht**
 - `video1/index.html` gebaut: Messenger-Video-Look (Kopf „Johannes · Video · Fr, 08.09.23 · 21:05“), Play-Knopf, Fortschrittsbalken. Bild 1 → bei 0:12 `2_schwenk.mp4` (stumm), danach Standbild 2 → ab 0:29 Bild 3 (Glas). Zeiten aus den Dateinamen abgeleitet; falls Schwenk/Glas im Ton woanders kommen, nur `T2`/`T3` oben im Script ändern. `audio.mp3` +5 dB (jetzt −16,9 dB wie die anderen).
