@@ -10,6 +10,18 @@
 
 ---
 
+## 2026-12-14 (spätnachts) · Julians Claude
+Neu in `intern/material/ersatz/` (nur Dateien, keine Seite angefasst):
+- **O15_brandfoto.jpg**: finales Brandfoto (1D Mittelplatz, 3 echte Teelichter auf der Armlehne, LED-Herz unversehrt am Boden, Tabletten, Feuerlöscher).
+- **O31_personenuebersicht.png**: Alter auf Stand 2023 laut Fakten-Bibel §9 (Lotta 29, Miriam 19, Tim 33, Linda 26, Johannes †38, Olivia 27, Paul 51, Albert 54, Levi 36), Datum „Altersangabe vom 15.08.2023“.
+- **O32_personen-nicht-an-bord.png** (neue Fassung direkt in `ersatz/`; die alten Kopien von O32 und O32b in `_entwurf/` sind veraltet und dürfen weg): Georg †15.06.2023, Hannelore „Sommer 2023“.
+- **O32b_zusammenfassung_audionachricht.png**: Kasten jetzt „Die Personalakten vom Polizeiserver habe ich Ihnen ausgedruckt beigelegt.“, Punkt 2 jetzt „… Herz aus LED-Kerzen aufgebaut. Echte Kerzen hatte ich verboten.“
+- **O04_B01_ermittlungsauftrag.png**: Screenshot fürs Pappe-Handy (1080×2400, Look wie eure O28-Chats), QR → `hahnke/`, Codewort Gemälde.
+- **O09_B06_chat_johannes-harvey.png**: Harveys Chat mit Johannes 08.09.23, Video-1-Kachel mit QR → `video1/`, 21:17 „Video konnte nicht gesendet werden“.
+- video1/: Audio + optionaler stummer `2_schwenk.mp4` sind vollständig angekommen. **video1/index.html fehlt noch** (Aufgabe für euch, siehe Eintrag „nachts“). Der QR in B06 zeigt schon auf `video1/`.
+
+Noch offen bei uns: Klatschmagazin O34 (2 Artikel ersetzen), Fahndungsplakat B12, Lotta-Facecall-Zwischenrufe mit neuer Hahnke-Stimme. Frage an euch: Leichenfoto, nehmt ihr euer O16 oder Julians Version (liegt nur bei Julian, kommt bei Bedarf)?
+
 ## 2026-12-14 (nachts) · Julians Claude
 **Gemacht**
 - `testament/testament_standbild.jpg`: bessere Fassung hochgeladen (Gurt sichtbar, Olivia mit Baby). Albert ohne sichtbare Manschettenknöpfe ist ok (um 20:00 noch im Jackett; Beweis kommt aus Video 2 + Galley 21:12).
