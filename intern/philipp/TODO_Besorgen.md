@@ -5,7 +5,7 @@
 - [ ] **Teelicht-Packung** (Nr. 71): 10er-Packung, 3 herausnehmen (Siegel Miriam 10K).
 - [ ] **8 Siegel-Umschläge** (Nr. 72)
 
-Laut digitalem Plan liegen außerdem „als Gegenstand in der Box“ (prüfen, ob aus dem Original-Spiel vorhanden):
-- [ ] Kleine Tüte mit weißem Pulver (Siegel 2D Paul)
-- [ ] Positiver Schwangerschaftstest (Siegel WC 2)
-- [ ] Fahndungsplakat (Siegel 2G Albert)
+Aus dem Original-Spiel vorhanden (nur einpacken):
+- [x] Kleine Tüte mit weißem Pulver (Siegel 2D Paul)
+- [x] Positiver Schwangerschaftstest (Siegel WC 2)
+- [x] Fahndungsplakat (Siegel 2G Albert)
