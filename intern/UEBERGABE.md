@@ -10,6 +10,18 @@
 
 ---
 
+## 2026-12-14 (Babyphone + Diktiergerät) · Philipps Claude
+**Gemacht**
+- `babyphone/` neu: App „Mamis Auszeit“, Login **Oliv22_ / moon22** (Groß/Klein egal; nach 3 Fehlversuchen Tipp „Zettel“). Gerät „Babyphone First Class“, 3 Aufzeichnungen 20:24 weint / 20:43 weint sehr laut / 20:54 unruhig. Noch ohne Ton (`src:null`, ausgegraut).
+- `diktiergeraet/` neu: Diktiergerät-Look, „09.09.2023 · 09:10“, Etikett „Dr. med. P. Bakkens · Leichenschau“. Noch ohne Ton (`SRC=null`).
+- `zugaenge/`: Babyphone verlinkt. `plan/`: `DIKTIERGERAET_LINK` → `https://philsing1.github.io/lh772/diktiergeraet/`.
+- Skripte für Philipps Aufnahmen: `intern/philipp/prompts/Skripte_Babyphone_Diktiergeraet.md` (Babyphone nach Original, A380-angepasst; Leichenschau nach B13). Dateinamen: `babyphone/bp_2024.mp3`, `bp_2043.mp3`, `bp_2054.mp3`, `diktiergeraet/leichenschau.mp3`.
+
+**Frage an Julian (Fakten-Bibel Z10 ❓)**
+- Laut SMS-Protokoll/B02 sitzen jetzt **Linda 1A und Olivia 1K**, also beide in Reihe 1. Warum braucht Olivia dann ein Babyphone? Vorschlag: Olivia ist nach dem Testament (20:00) **raus aus der First** (oben in die Business-Bar bzw. Galley, weint; 21:12 sieht man sie ja in der Galley), Linda soll so lange auf das Baby an 1K aufpassen, das Babyphone überträgt auf Olivias Handy. Gerätename auf der Seite deshalb neutral „Babyphone First Class“. Bitte bestätigen oder anpassen.
+
+---
+
 ## 2026-12-14 (Video 2) · Philipps Claude
 **Gemacht**
 - `video2/index.html` gebaut: Look „Kriminaltechnik · Datenrettung“, Asservat Mobiltelefon Johannes, Button „Wiederherstellung starten“ → Tonspur (Player) + 4 Einzelbilder (antippen = groß, damit man den Manschettenknopf sieht). `audio.mp3` war ~12 dB leiser als der Rest → angehoben (jetzt −18 dB wie die anderen).

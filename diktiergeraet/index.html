@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Diktiergerät</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#2b2e33;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#e8eaed;display:flex;justify-content:center}
+.dev{width:300px;margin:26px 0;background:linear-gradient(#5b6068,#3c4047);border-radius:34px 34px 40px 40px;padding:22px 20px 30px;box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.15)}
+.brand{text-align:center;font-size:11px;letter-spacing:.3em;color:#aeb4bc}.mic{width:60px;height:14px;margin:10px auto 16px;border-radius:7px;background:repeating-linear-gradient(90deg,#222 0 3px,#4a4f57 3px 6px)}
+.lcd{background:#b9c7a6;color:#1f2a14;border-radius:8px;padding:12px;font-family:Menlo,Consolas,monospace;box-shadow:inset 0 2px 6px rgba(0,0,0,.35)}
+.lcd .r1{display:flex;justify-content:space-between;font-size:12px}.lcd .big{font-size:30px;text-align:center;margin:8px 0 4px;letter-spacing:.05em}.lcd .r3{font-size:11.5px;text-align:center}
+.bar{height:6px;background:rgba(31,42,20,.2);border-radius:3px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#1f2a14}
+.btns{display:flex;justify-content:center;gap:16px;margin-top:22px}
+.btns button{width:62px;height:62px;border-radius:50%;border:0;background:linear-gradient(#2a2d32,#17191c);color:#e8eaed;font-size:20px;box-shadow:0 3px 0 #0d0e10}
+.btns button:active{transform:translateY(2px);box-shadow:0 1px 0 #0d0e10}.btns .rec{color:#e5484d}
+.label{margin-top:22px;background:#f4f1e6;color:#333;font-size:12.5px;padding:8px 10px;border-radius:4px;transform:rotate(-1deg);font-family:'Comic Sans MS','Segoe Print',cursive}
+.note{text-align:center;font-size:12px;color:#aeb4bc;margin-top:10px}
+</style></head><body><div class="dev">
+<div class="brand">VOICE·TRACER</div><div class="mic"></div>
+<div class="lcd"><div class="r1"><span>FOLDER A</span><span>REC 003</span></div><div class="big" id="tm">00:00</div><div class="r3">09.09.2023 · 09:10</div><div class="bar"><i id="pg"></i></div></div>
+<div class="btns"><button id="bk">⏮</button><button id="pl">▶</button><button class="rec" disabled>●</button></div>
+<div class="label">Dr. med. P. Bakkens · Leichenschau</div>
+<div class="note" id="nt"></div>
+</div>
+<script>
+const SRC=null; // z. B. 'leichenschau.mp3' (im selben Ordner)
+const $=id=>document.getElementById(id);
+if(!SRC){$('pl').disabled=true;$('nt').textContent='Aufnahme wird noch übertragen …'}
+const au=new Audio(SRC||'');const f=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0');
+au.ontimeupdate=()=>{$('tm').textContent=f(au.currentTime);$('pg').style.width=(100*au.currentTime/(au.duration||1))+'%'};
+au.onended=()=>{$('pl').textContent='▶'};
+$('pl').onclick=()=>{if(au.paused){au.play();$('pl').textContent='❚❚'}else{au.pause();$('pl').textContent='▶'}};
+$('bk').onclick=()=>{au.currentTime=0};
+</script></body></html>

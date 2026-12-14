@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mamis Auszeit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f1fb;color:#3d3450;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.w{max-width:440px;margin:0 auto;padding:22px 16px 40px}
+.logo{text-align:center;margin:14px 0 18px}.logo .m{font-size:46px;color:#8a6fb0;line-height:1}.logo b{display:block;font-size:24px;color:#6b4f96;margin-top:4px}.logo small{color:#9a8fb0;font-size:13px}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 18px rgba(107,79,150,.10);margin-top:14px}
+label{display:block;font-size:12.5px;color:#8a80a0;margin:10px 0 4px}input{width:100%;padding:12px;border:1.5px solid #e2d8f0;border-radius:12px;font-size:16px;color:#3d3450}
+button.main{width:100%;margin-top:16px;padding:13px;border:0;border-radius:14px;background:#8a6fb0;color:#fff;font-size:16px;font-weight:600}
+.err{color:#c0392b;font-size:13px;min-height:18px;margin-top:8px}.hide{display:none}
+.dev{display:flex;align-items:center;gap:12px}.dev .ic{width:46px;height:46px;border-radius:50%;background:#efe7f8;display:flex;align-items:center;justify-content:center;font-size:22px}
+.dev b{font-size:16px}.dev small{color:#9a8fb0;font-size:12.5px}.st{margin-left:auto;font-size:12px;background:#e6f6ee;color:#2f855a;padding:4px 10px;border-radius:20px}
+h3{font-size:14px;color:#8a80a0;font-weight:600;margin:18px 4px 6px;text-transform:uppercase;letter-spacing:.05em}
+.rec{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #f0eaf7}.rec:last-child{border:0}
+.pb{width:42px;height:42px;border-radius:50%;border:0;background:#8a6fb0;color:#fff;font-size:15px;flex:none}.pb:disabled{background:#d6cde4}
+.rec .t{font-weight:600}.rec .s{font-size:12.5px;color:#9a8fb0}.lv{margin-left:auto;font-size:12px;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.l1{background:#fff3d6;color:#a26a00}.l2{background:#fde2e2;color:#b42318}.l3{background:#e9e3f7;color:#6b4f96}
+.prog{height:4px;background:#f0eaf7;border-radius:2px;margin-top:6px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:#8a6fb0}
+.out{display:block;text-align:center;margin-top:18px;color:#8a80a0;font-size:13px;text-decoration:underline;background:none;border:0;width:100%}
+</style></head><body><div class="w">
+<div class="logo"><div class="m">☾</div><b>Mamis Auszeit</b><small>Babyphone · Schlaf-Tagebuch</small></div>
+<div id="login" class="card">
+ <label>Benutzername</label><input id="u" autocomplete="off" autocapitalize="none" spellcheck="false">
+ <label>Passwort</label><input id="p" type="password" autocomplete="off" autocapitalize="none">
+ <button class="main" id="go">Anmelden</button><div class="err" id="e"></div>
+</div>
+<div id="app" class="hide">
+ <div class="card"><div class="dev"><div class="ic">👶</div><div><b>Babyphone „First Class“</b><br><small>verbunden mit: Oliv22_</small></div><span class="st">schläft</span></div></div>
+ <h3>Aufzeichnungen · Fr, 08.09.2023</h3>
+ <div class="card" id="list"></div>
+ <button class="out" id="out">Abmelden</button>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+// src = MP3 im selben Ordner, src:null = noch keine Aufnahme
+const R=[
+ {t:'20:24 Uhr',d:'0:30',lv:['weint','l1'],src:null},
+ {t:'20:43 Uhr',d:'0:45',lv:['weint sehr laut','l2'],src:null},
+ {t:'20:54 Uhr',d:'0:20',lv:['unruhig','l3'],src:null}];
+const KEY='mamis-v1';let fails=0;
+function render(){$('login').classList.add('hide');$('app').classList.remove('hide');
+ $('list').innerHTML=R.map((r,i)=>`<div><div class="rec"><button class="pb" data-i="${i}" ${r.src?'':'disabled'}>▶</button><div><div class="t">${r.t}</div><div class="s">Geräusch erkannt · ${r.d}${r.src?'':' · wird geladen'}</div></div><span class="lv ${r.lv[1]}">${r.lv[0]}</span></div><div class="prog"><i id="g${i}"></i></div></div>`).join('');
+ document.querySelectorAll('.pb').forEach(b=>b.onclick=()=>{const r=R[b.dataset.i];
+  R.forEach((o,j)=>{if(o.au&&o!==r){o.au.pause();document.querySelector(`.pb[data-i="${j}"]`).textContent='▶'}});
+  if(!r.au){r.au=new Audio(r.src);r.au.ontimeupdate=()=>{$('g'+b.dataset.i).style.width=(100*r.au.currentTime/(r.au.duration||1))+'%'};r.au.onended=()=>{b.textContent='▶'}}
+  if(r.au.paused){r.au.play();b.textContent='❚❚'}else{r.au.pause();b.textContent='▶'}})}
+function login(){const ok=btoa($('u').value.trim().toLowerCase()+'|'+$('p').value.trim().toLowerCase())==='b2xpdjIyX3xtb29uMjI=';
+ if(ok){localStorage.setItem(KEY,'1');render()}else{fails++;$('e').textContent='Benutzername oder Passwort falsch.'+(fails>=3?' Tipp: Das Passwort hat jemand fest auf einen Zettel geschrieben.':'')}}
+$('go').onclick=login;$('p').addEventListener('keydown',e=>{if(e.key=='Enter')login()});
+$('out').onclick=()=>{localStorage.removeItem(KEY);location.reload()};
+if(localStorage.getItem(KEY))render();
+</script></body></html>
