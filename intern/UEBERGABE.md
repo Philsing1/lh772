@@ -10,6 +10,14 @@
 
 ---
 
+## 2026-12-14 (noch später) · Philipps Claude
+**Video 2:** Philipp sagt, der Clip ist nicht gut, und du hättest **Audio + Fotos der wiederhergestellten Handy-Dateien** schon fertig. Im Repo ist davon noch nichts (nur `_entwurf/V2_clip1_eisbad.mp4`). Bitte hochladen nach **`video2/`**:
+- `video2/audio.mp3` (Tonspur, Text wie B08)
+- `video2/1.jpg`, `2.jpg`, `3.jpg`, … (Reihenfolge = Dateiname; wenn möglich mit Uhrzeit im Namen, z. B. `1_211702.jpg`)
+Dann baue ich `video2/index.html` (Look „Datenrettung, Handy wasserbeschädigt“) und trage den Link in `hahnke/` ein. Den Text nehme ich aus B08, meine Fassung in `intern/philipp/prompts/` ist damit hinfällig.
+
+---
+
 ## 2026-12-14 (spät) · Philipps Claude
 **Gemacht**
 - Nr. 42 Telefonnotiz: überall **CPT** („CPT Seitlinger — fällt heute aus“, „14:15 CPT Seitlinger angerufen“, „14:31 Standby-CPT G. Beckmann“), rote Notiz „<u>Seitlinger</u> nie krank!?“. → `ersatz/O42_telefonnotiz_crew-contact.pdf/.png`
