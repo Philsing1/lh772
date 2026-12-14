@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Video · Johannes</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#000;color:#fff;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.st{position:relative;max-width:480px;height:100%;margin:0 auto;overflow:hidden;background:#000}
+.st img,.st video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.st .on{opacity:1}
+.top{position:absolute;left:0;right:0;top:0;padding:14px 14px 30px;background:linear-gradient(rgba(0,0,0,.6),transparent);display:flex;align-items:center;gap:10px;z-index:3}
+.av{width:38px;height:38px;border-radius:50%;background:#5b6b7b;display:flex;align-items:center;justify-content:center;font-weight:700}
+.top b{font-size:15px}.top small{display:block;font-size:12px;opacity:.8}
+.bot{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 22px;background:linear-gradient(transparent,rgba(0,0,0,.65));z-index:3}
+.bar{height:3px;background:rgba(255,255,255,.3);border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#fff}
+.tm{display:flex;justify-content:space-between;font-size:12px;opacity:.85;margin-top:6px}
+.big{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:34px;z-index:4;cursor:pointer}
+.big.hide{display:none}
+</style></head><body><div class="st" id="st">
+<img id="i1" class="on" src="1_210502.jpg" alt="">
+<video id="vs" src="2_schwenk.mp4" muted playsinline preload="auto"></video>
+<img id="i2" src="2_210514.jpg" alt="">
+<img id="i3" src="3_210531.jpg" alt="">
+<div class="top"><div class="av">J</div><div><b>Johannes</b><small>Video · Fr, 08.09.23 · 21:05</small></div></div>
+<button class="big" id="pl">▶</button>
+<div class="bot"><div class="bar"><i id="pg"></i></div><div class="tm"><span id="cur">0:00</span><span id="dur">0:38</span></div></div>
+<audio id="au" src="audio.mp3" preload="auto"></audio>
+</div>
+<script>
+const $=id=>document.getElementById(id),au=$('au'),vs=$('vs');
+// Szenenwechsel (Sekunden ab Start), aus den Dateinamen: 21:05:02 / 21:05:14 / 21:05:31
+const T2=12,T3=29;let sc=0;
+const f=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function scene(n){if(n===sc)return;sc=n;['i1','vs','i2','i3'].forEach(id=>$(id).classList.remove('on'));
+ if(n===1)$('i1').classList.add('on');
+ if(n===2){$('vs').classList.add('on');vs.currentTime=0;vs.play().catch(()=>{$('vs').classList.remove('on');$('i2').classList.add('on')})}
+ if(n===3)$('i2').classList.add('on');
+ if(n===4)$('i3').classList.add('on')}
+vs.onended=()=>{if(sc===2){$('vs').classList.remove('on');$('i2').classList.add('on')}};
+au.onloadedmetadata=()=>{$('dur').textContent=f(au.duration)};
+au.ontimeupdate=()=>{const t=au.currentTime;$('cur').textContent=f(t);$('pg').style.width=(100*t/(au.duration||38))+'%';
+ scene(t<T2?1:t<T3?2:4)};
+au.onended=()=>{$('pl').classList.remove('hide');$('pl').textContent='↻'};
+$('pl').onclick=()=>{if(au.ended)au.currentTime=0;au.play();vs.play().then(()=>{vs.pause();vs.currentTime=0}).catch(()=>{});$('pl').classList.add('hide')};
+$('st').onclick=e=>{if(e.target.id==='pl')return;if(!au.paused){au.pause();$('pl').textContent='▶';$('pl').classList.remove('hide')}};
+</script></body></html>

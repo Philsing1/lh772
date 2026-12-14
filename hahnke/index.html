@@ -181,7 +181,7 @@ async function handle(raw){const t=norm(raw); if(!t)return;
   await say(first?a.msgs:['Da war ich schon. '+a.msgs[a.msgs.length-1]]);
   if(first) return checkFinale(); return}
  const f=FLAVOR.find(f=>f.match(t)); if(f) return say(f.msgs);
- return say([Math.random()<.3?'Tom, ich bin Polizist, kein Pilot. Bitte in einfachen Worten: Nennt mir einen Sitzplatz oder Bereich, z. B. „2D“ oder „Cockpit“.':'Hm, damit kann ich nichts anfangen. Nennt mir einen Sitzplatz oder Bereich aus dem Kabinenplan, z. B. „2D“ oder „Cockpit“.']);
+ return say([Math.random()<.3?'Tom, ich bin Polizist, kein Pilot. Bitte in einfachen Worten: Nennt mir einen Sitzplatz oder Bereich, z. B. „2D“ oder „Galley“.':'Hm, damit kann ich nichts anfangen. Nennt mir einen Sitzplatz oder Bereich aus dem Kabinenplan, z. B. „2D“ oder „Galley“.']);
 }
 
 async function checkFinale(){
@@ -192,6 +192,7 @@ async function checkFinale(){
  return say(['So, alle versiegelten Bereiche sind durchsucht. Gute Arbeit!',
   'Und gerade ruft die Spurensicherung an: Im Mülleimer von WC 1 lag ein Handy. Das von Johannes!',
   'Die haben es entsperrt. Da ist ein Video an Harvey drauf, das nicht mehr rausging. Das Handy hat aber Wasser abgekriegt, die Kriminaltechnik konnte nur den Ton und vier Bilder retten. Schaut es euch an, ich krieg Gänsehaut: '+CFG.video2,
+  'Ach, und beim Rausgehen hab ich noch ein Foto vom Platz der Kapitänin gemacht. Fällt euch was auf? https://philsing1.github.io/lh772/plan/img/cockpit.jpg',
   'Wenn ihr alles zusammenhabt, frag ich euch ab. Antwortet einfach hier im Chat.',
   QUESTIONS[0].q]);
 }

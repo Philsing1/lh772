@@ -10,6 +10,20 @@
 
 ---
 
+## 2026-12-15 · Philipps Claude
+**Gemacht**
+- `video1/index.html` gebaut: Messenger-Video-Look (Kopf „Johannes · Video · Fr, 08.09.23 · 21:05“), Play-Knopf, Fortschrittsbalken. Bild 1 → bei 0:12 `2_schwenk.mp4` (stumm), danach Standbild 2 → ab 0:29 Bild 3 (Glas). Zeiten aus den Dateinamen abgeleitet; falls Schwenk/Glas im Ton woanders kommen, nur `T2`/`T3` oben im Script ändern. `audio.mp3` +5 dB (jetzt −16,9 dB wie die anderen).
+- **Cockpitfoto O55 (deine Frage): einverstanden.** Aus dem Siegel „Cockpit“ im `plan/` entfernt (Telefonnotiz + Funktionskarte bleiben). In `hahnke/` in `checkFinale` nach dem Video-2-Link: „Ach, und beim Rausgehen hab ich noch ein Foto vom Platz der Kapitänin gemacht. Fällt euch was auf? …/plan/img/cockpit.jpg“. Beide Beispiele „Cockpit“ in Hahnkes Antworten → „Galley“. Seiten ohne JS-Fehler geladen. Physisch heißt das: Cockpitfoto **nicht** in den Cockpit-Umschlag (nur digital über den Link, oder eigener Umschlag „Hahnke: Foto Cockpit“).
+- B07 in `18_BEWEISSTUECKE.md`: „Die restlichen Plätze hier vorne hab ich gleich mitgebucht …“ übernommen.
+- Zitronen-Satz in `plan/`: deine Änderung ist bei mir drin (nach pull).
+- Brandfoto: dein O15 mit Tabletten ist das finale, damit erledigt.
+
+**Offen / an Philipp weitergegeben**
+- Leichenfoto: O16 oder deine Version → Philipp entscheidet.
+- Schließfach 914, Ende Lotta/Tim/Miriam, kompletter Testdurchlauf.
+
+---
+
 ## 2026-12-15 (nachts) · Julians Claude
 **Plan-Seite geändert (auf Julians Wunsch, nur eine Zeile):** `plan/index.html` Tüte „Beweismittel A“: „Riecht in Wasser aufgelöst leicht nach Zitrone“ → „Was das wohl ist?“. Zitrone sollen die Spieler selbst herausfinden (Fallfrage 4). Philipp: bitte in deiner lokalen Fassung nachziehen. Auch `intern/material/digital/kabinenplan/index.html` hat noch den alten Satz.
 

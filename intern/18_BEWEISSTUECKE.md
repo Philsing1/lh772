@@ -56,7 +56,7 @@ Wörtlich wie Original, plus ein Satz von Levi: „Da wir hier ohnehin festsitze
 14:20 J: „Sind auf dem Weg zum Flughafen, heute Abend geht's nach Bangkok. Heute wird's richtig knallen in der Familie. Melde mich danach.“ · 14:28 H: „Zeig es ihr!“ · 14:30 J: „Und danach schnapp ich mir eine der Polizeimiezen. Glaub, die steht auf mich 😏“ · 21:05 J: Video 1 (QR) · 21:17 J: „⚠️ Video konnte nicht gesendet werden“
 
 ## B07 Video 1 (21:05)
-> „Hey, mein Lieber! Ich sitz hier in der First, wir hängen am Gate fest, irgendein Dreamliner hat die Bahn zerlegt. Egal. Schau mal [schwenkt auf Sitz 1D]: Da sitzt sie, 1,5 Millionen, hat sogar einen eigenen Sitz. Gehört jetzt alles mir. Meiner sogenannten Schwester hab ich's richtig gezeigt, die kriegt gar nichts mehr. Ich hab die ganze First gebucht, damit ich meine Ruhe hab. Der Pyjama liegt schon bereit. Und ein kleines Special hab ich auch noch [Tütchen].“
+> „Hey, mein Lieber! Ich sitz hier in der First, wir hängen am Gate fest, irgendein Dreamliner hat die Bahn zerlegt. Egal. Schau mal [schwenkt auf Sitz 1D]: Da sitzt sie, 1,5 Millionen, hat sogar einen eigenen Sitz. Gehört jetzt alles mir. Meiner sogenannten Schwester hab ich's richtig gezeigt, die kriegt gar nichts mehr. Die restlichen Plätze hier vorne hab ich gleich mitgebucht, damit ich meine Ruhe hab. Der Pyjama liegt schon bereit. Und ein kleines Special hab ich auch noch [Tütchen].“
 > [Linda reicht wortlos ein Glas ins Bild, man sieht nur Hand und Ärmel]
 > „Was denn? Ja, komm, gib her [nimmt Glas], aber dann hau auch wieder ab, ey. So. Ich mach mich jetzt vorne im WC frisch, ein paar Lines, und dann meld ich mich wieder, ja?“
 
