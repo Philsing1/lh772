@@ -22,6 +22,7 @@ header small{color:#6b7378;font-size:12.5px}
 .u time::after{content:" ✓✓";color:#53bdeb}
 .m.seal{background:#fff7d6;border:1px dashed #c9a400}
 .m a{color:#0b6bcb;word-break:break-all}
+.voice{min-width:260px}.voice audio{width:100%;height:36px;margin-top:4px}.vl{font-size:12.5px;color:#6b7378}
 .typing{background:#fff;display:inline-flex;gap:4px;padding:11px 13px;border-radius:10px;margin:4px 0}
 .typing i{width:7px;height:7px;border-radius:50%;background:#9aa3a7;animation:b 1s infinite}
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
@@ -40,6 +41,7 @@ footer{display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bott
 <script>
 /* ============ EINSTELLUNGEN (vor dem Spiel ausfüllen) ============ */
 const CFG = {
+  einstieg: 'einstieg.mp3',           // Hahnkes Einstiegs-Sprachnachricht (Datei im selben Ordner)
   video2: 'VIDEO2_LINK_HIER',        // Link zu Johannes' Video 2 (Waschraum)
   portal: 'https://philsing1.github.io/lh772/zugaenge/',        // Link zur Login-Seite (Mailbox, Babyphone, Kamera-Portal)
   finaleAudio: ''                    // optional: Link zum Finale-Audio
@@ -119,11 +121,11 @@ let busy=false;
 const now=()=>new Date().toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const linkify=s=>esc(s).replace(/(https?:\/\/[^\s]+)/g,'<a href="$1" target="_blank">$1</a>');
-function draw(m){const d=document.createElement('div');d.className='m '+(m.from=='u'?'u':'h')+(m.seal?' seal':'');d.innerHTML=linkify(m.text)+'<time>'+m.t+'</time>';log.appendChild(d);log.scrollTop=log.scrollHeight}
-function push(from,text,seal){const m={from,text,t:now(),seal:!!seal};S.log.push(m);save();draw(m)}
+function draw(m){const d=document.createElement('div');d.className='m '+(m.from=='u'?'u':'h')+(m.seal?' seal':'')+(m.audio?' voice':'');d.innerHTML=(m.audio?'<div class="vl">🎤 Sprachnachricht</div><audio controls preload="metadata" src="'+m.audio+'"></audio>':linkify(m.text))+'<time>'+m.t+'</time>';log.appendChild(d);log.scrollTop=log.scrollHeight}
+function push(from,text,seal,audio){const m={from,text,t:now(),seal:!!seal};if(audio)m.audio=audio;S.log.push(m);save();draw(m)}
 async function say(list){busy=true;btn.disabled=true;st.textContent='schreibt …';
- for(const x of list){const text=typeof x=='string'?x:x.text;const ty=document.createElement('div');ty.className='typing';ty.innerHTML='<i></i><i></i><i></i>';log.appendChild(ty);log.scrollTop=log.scrollHeight;
-  await new Promise(r=>setTimeout(r,Math.min(700+text.length*22,3200)));ty.remove();push('h',text,/Siegel/.test(text)&&/ffne/.test(text));}
+ for(const x of list){const text=typeof x=='string'?x:(x.text||'Sprachnachricht');const ty=document.createElement('div');ty.className='typing';ty.innerHTML='<i></i><i></i><i></i>';log.appendChild(ty);log.scrollTop=log.scrollHeight;
+  await new Promise(r=>setTimeout(r,Math.min(700+text.length*22,3200)));ty.remove();if(x.audio)push('h','',false,x.audio);else push('h',text,/Siegel/.test(text)&&/ffne/.test(text));}
  st.textContent='online';busy=false;btn.disabled=false;inp.focus()}
 
 const SEALS=AREAS.map(a=>a.id);
@@ -133,8 +135,10 @@ async function handle(raw){const t=norm(raw); if(!t)return;
  if(t=='reset spiel'){LS.removeItem(KEY);location.reload();return}
  if(!S.started){
   if(has(t,'gemaelde','gemalde','gemaelte')){S.started=true;save();return say([
-   'Hey Tom! 👋 Und hallo Sigrid, Julian, Philipp und Stefania! Gottlieb Hahnke hier, Polizei Klein-Borstelheim.','Danke, dass ihr mir helft. Ich steh ganz schön unter Druck. Tom, wie geht\'s dem Magen?',
-   'Kurz zur Lage: Der Flieger ist versiegelt, alles ist noch an Bord. Nur ich darf rein. Ich bin eure Augen und Hände.',
+   'Hey Tom! 👋 Und hallo Sigrid, Julian, Philipp und Stefanìa! Gottlieb Hahnke hier, Polizei Klein-Borstelheim.','Danke, dass ihr mir helft. Ich steh ganz schön unter Druck. Tom, wie geht\'s dem Magen?',
+   'Ich hab euch alles in eine Sprachnachricht gepackt. Bitte hört sie euch zuerst ganz an, zusammen, laut!',
+   {audio:CFG.einstieg},
+   'Alles klar? Der Flieger ist versiegelt, nur ich darf rein. Ich bin eure Augen und Hände.',
    'Schaut auf den Kabinenplan und nennt mir einen Sitzplatz oder Bereich, z. B. „1A“ oder „Galley“. Dann geh ich hin und erzähle euch, was ich finde.',
    'Wichtig: Versiegelte Bereiche öffnet ihr erst, wenn ich es sage. Die Personalakten aller Beteiligten liegen euch ausgedruckt vor.',
    'Und wenn ihr beim Entschlüsseln nicht weiterkommt, schreibt einfach „Code“. Los geht\'s! 🕵️'])}
