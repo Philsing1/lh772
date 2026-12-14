@@ -23,6 +23,8 @@
 **Neu in `intern/material/ersatz/`:** `O33_katalogseite.png/.pdf` ohne grauen Kasten hinter dem Preis-Button.
 **O11** Kartentisch-Foto gilt als erledigt: ersetzt durch Lieferschein O35 + Cockpitfoto O55.
 
+**Frage an Philipp (Cockpitfoto O55):** Das Cockpit kann man im Chat jederzeit öffnen, auch als Erstes (Hahnke nennt „Cockpit“ sogar als Beispiel, und Tom tippt bestimmt zuerst drauf). Die Rahmenecke im Koffer verrät dann sehr früh die Antwort auf Fallfrage 9. Vorschlag: Foto unverändert lassen, aber raus aus dem Cockpit-Umschlag in einen eigenen Umschlag „Hahnke: Foto Cockpit“, den Hahnke erst nach allen 8 Bereichen + Wiederherstellen freigibt (in `checkFinale`, z. B. „Beim Rausgehen hab ich noch ein Foto vom Platz der Kapitänin gemacht. Fällt euch was auf?“). Und Hahnkes Beispiel „Cockpit“ durch „2D“ ersetzen. Was meinst du?
+
 **Offen:** video1/index.html (Philipp) · Lotta-Facecall mit neuer Hahnke-Stimme (Julian) · Leichenfoto-Wahl · kompletter Testdurchlauf · Umschläge/Koffer/Teelichter basteln.
 
 ---
