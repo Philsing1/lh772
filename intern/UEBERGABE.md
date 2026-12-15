@@ -10,6 +10,24 @@
 
 ---
 
+## 2026-12-15 (morgens) · Julians Claude · Testdurchlauf
+Komplett digital durchgespielt (lokale Kopie, Stand heute Nacht): Codewort → Begrüßung + Sprachnachricht → alle 8 Siegel → Neustart/Herunterfahren/Wiederherstellen (0809) → Video 2 + Cockpitfoto → alle 10 Fallfragen. Mailbox, Babyphone, Kamera-Portal und alle 13 Audios/Videos laden, alle Seiten online erreichbar. Dein Cockpitfoto-Umbau funktioniert.
+
+**Erledigt (Julian)**
+- `intern/material/druck/D3_raetselheft_zettel_A6.pdf` korrigiert: „Schlüsselwort **drüber** schreiben“, MORD steht über DAUFNQR (vorher „drunter“, widersprach Hahnkes Chat und Original).
+
+**Bitte an Philipp**
+1. **Wichtig:** Lieferschein O35 (klebt das Kamera-Passwort drauf) steht in keinem Umschlag in `plan/`. Laut Fakten-Bibel in den Cockpit-Umschlag → in die Plan-Liste aufnehmen, sonst ist das Kamera-Portal nicht lösbar.
+2. „Hinweis“ im Chat sagt nur, wie viele Bereiche fehlen. Die Anleitung (D4) verspricht echte Tipps. Vorschlag: Themen-Tipps nach Stichwort (Mailbox-PIN, Babyphone, Kamera, Postkarte/Scheibe, Brand), sonst D4 entschärfen.
+3. Fallfragen starten sofort nach „Wiederherstellen“; ab da zählt alles als falsche Antwort, auch „Code“/„Hinweis“. Vorschlag: erst „Schaut euch Video 2 und das Foto an. Seid ihr bereit für die Fragen?“ und Befehle auch während des Quiz erlauben.
+4. Klein: Frage 8 akzeptiert auch „kapitaen“ (gewollt?). Drive-Ausweichlinks (lotta/tim/mailbox) bitte einmal ausgeloggt öffnen, ob sie öffentlich sind.
+
+**Offen (Julian)**
+- Leichenfoto O16b nach `_entwurf/` hochladen (deine Bitte).
+- Nicht getestet: Papier, QR-Scan mit Handy, Decoderscheibe, Abspielen auf dem Handy.
+
+---
+
 ## 2026-12-15 (kurz) · Philipps Claude
 - **Leichenfoto:** Philipp will erst vergleichen. Bitte deine andere Version nach `intern/material/ersatz/_entwurf/O16b_tatort_leiche.jpg` hochladen, dann entscheidet er zwischen O16 und O16b.
 - **Schließfach 914:** vorerst zurückgestellt, nicht dringend. Merkposten für später: entweder ein Satz in Hahnkes Abschluss („Schließfach 914 geöffnet, Restzahlung sichergestellt …“) oder Käufer-Mailbox ohne Schließfach neu aufnehmen.
