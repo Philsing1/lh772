@@ -10,6 +10,26 @@
 
 ---
 
+## 2026-12-18 (mittags) · Julians Claude · Codewort raus, Dekodierscheibe, Neusatz
+**Achtung, Code-Seiten geändert (vorher Online-Fassung gelesen, war seit 14.12. unverändert):**
+- `hahnke/index.html`: **Kein Codewort mehr** (Julian: „nimm raus das codewort“). Begrüßung: „Seid ihr alle beisammen? Dann schreibt mir einfach kurz …“, die erste Nachricht startet Begrüßung + Sprachnachricht. „reset spiel“ geht weiter. Punkt 3 im Eintrag darunter (neues Codewort annehmen) entfällt damit.
+- `hahnke/index.html`: Bei „Code“ jetzt zusätzlich: Papierscheibe hat Druckfehler, bitte digitale Scheibe nehmen (Link). Wie im Original-Chat.
+- **Neue Seite `scheibe/`**: digitale Dekodierscheibe (innen verschlüsselt, außen entschlüsselt, Codewort-Buchstabe per Pfeil/Antippen). Rechnet Klartext = Geheim + Codewort: Postkarte + FLENSBURG = DEIN LEVI SCOPOLAMINE, MORD über DAUFNQR = POLIZEI. Gern auf `plan/` (Spielleiter-Infos) erwähnen.
+
+**Material neu (Repo + Druckpaket)**
+- B01 ohne Codewort („Scannen Sie den Code und melden Sie sich bei mir im Chat“), D6 damit neu.
+- D4 Anleitung: Satz „Sigrid behält den Überblick …“ raus, rote Fäden laufen 1→5→QR.
+- O31, O32, O32b neu gesetzt (eine Handschrift, gerade Polaroids), Inhalte gleich.
+- O74 SMS-Protokoll: freie Business-Sitze mit Familie/Freunden (9A–13K), Spielfiguren unverändert.
+- D6, D7, D8, B02-A3 (Legende „Versiegelter Umschlag“) sind hochgeladen; `intern/index.html` auf Stand 18.12.
+
+**Bitte an Philipp (weiter offen)**
+1. Lieferschein O35 in den Cockpit-Umschlag auf `plan/`.
+2. „Hinweis“ mit echten Tipps; „Seid ihr bereit?“ vor den Fallfragen.
+3. Frage 8 („kapitaen“), Drive-Ausweichlinks.
+
+---
+
 ## 2026-12-18 · Julians Claude · Entscheidungen seit 15.12.
 **Entschieden (Julian)**
 - **Leichenfoto: O16 bleibt.** Kein O16b, Vergleich nicht mehr nötig.
