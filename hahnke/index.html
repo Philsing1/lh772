@@ -161,6 +161,7 @@ async function handle(raw){const t=norm(raw); if(!t)return;
  if(has(t,'code','entschluessel','dekodier','scheibe','verschluessel')) return say([
   'Also, das mit der Scheibe geht so: Ihr braucht ein Codewort. Das schreibt ihr immer wieder über den Geheimtext, Buchstabe für Buchstabe.',
   'Dann stellt ihr auf der Scheibe für jeden Buchstaben den Codewort-Buchstaben ein und lest den echten Buchstaben ab.',
+  'Aber Achtung: Die Papierscheibe aus der Asservatenkammer hat einen Druckfehler, die rechnet falsch! Nehmt bitte die digitale Scheibe: https://philsing1.github.io/lh772/scheibe/',
   'Ich hab das gestern in meinem Rätselheft geübt: MORD über DAUFNQR ergibt POLIZEI. Passt doch! Julian und Philipp, ihr seid doch die Jungen, ihr kriegt das hin.',
   'Jeder Verbrecher wählt sein eigenes Codewort. Oft etwas Persönliches, eine Stadt oder so.']);
  if(has(t,'hilfe','tipp','hinweis','was nun','weiter')){const r=remaining();
