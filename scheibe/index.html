@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dekodierscheibe · Polizei Klein-Borstelheim</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b2333;background:#eef1f5;display:flex;flex-direction:column;align-items:center;min-height:100vh}
+header{width:100%;background:#1c2a4a;color:#fff;padding:12px 16px;text-align:center}
+header b{display:block;font-size:17px;letter-spacing:.3px}header small{opacity:.75}
+.note{max-width:460px;margin:14px 14px 0;background:#fff7d6;border:1px solid #e3d79c;border-radius:8px;padding:9px 12px;font-size:13.5px;color:#5a4b12}
+.wrap{position:relative;width:min(92vw,440px);margin:14px 0 6px}
+svg{width:100%;height:auto;display:block;touch-action:none}
+#outer{transition:transform .35s ease;transform-origin:200px 200px}
+.ctrl{display:flex;align-items:center;gap:14px;margin:6px 0 4px}
+.ctrl button{width:52px;height:52px;border-radius:50%;border:0;background:#1c2a4a;color:#fff;font-size:22px;cursor:pointer}
+.key{min-width:150px;text-align:center}.key small{display:block;color:#667;font-size:12px}.key b{font-size:34px;color:#c42230;line-height:1.1}
+.abc{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:460px;margin:8px 12px 16px}
+.abc button{width:34px;height:34px;border-radius:6px;border:1px solid #c5ccd8;background:#fff;font-weight:600;cursor:pointer}
+.abc button.on{background:#c42230;color:#fff;border-color:#c42230}
+.how{max-width:460px;margin:0 14px 28px;font-size:13.5px;color:#444}
+.how ol{padding-left:20px;margin:6px 0}
+</style></head><body>
+<header><b>Polizei Klein-Borstelheim · Dekodierscheibe</b><small>Digitale Fassung · Stand 09/2023</small></header>
+<div class="note">⚠️ Die Papierscheibe aus der Asservatenkammer hat einen Druckfehler. Bitte nur diese Scheibe benutzen. – G. Hahnke</div>
+<div class="wrap">
+<svg viewBox="0 0 400 400" id="svg">
+ <circle cx="200" cy="200" r="196" fill="#1c2a4a"/>
+ <g id="outer"></g>
+ <circle cx="200" cy="200" r="132" fill="#f7f5f0" stroke="#1c2a4a" stroke-width="2"/>
+ <g id="inner"></g>
+ <circle cx="200" cy="200" r="78" fill="#1c2a4a"/>
+ <text x="200" y="186" text-anchor="middle" fill="#fff" font-size="11">außen: entschlüsselt</text>
+ <text x="200" y="204" text-anchor="middle" fill="#fff" font-size="11">innen: verschlüsselt</text>
+ <text x="200" y="226" text-anchor="middle" fill="#e8c22c" font-size="10">POLIZEI KL.-BORSTELHEIM</text>
+ <path d="M186 2 L214 2 L214 132 L186 132 Z" fill="none" stroke="#c42230" stroke-width="3" rx="4"/>
+ <path d="M193 0 L207 0 L200 9 Z" fill="#c42230"/>
+</svg></div>
+<div class="ctrl"><button id="m" aria-label="zurück">◀</button><div class="key"><small>Buchstabe vom Codewort</small><b id="k">A</b></div><button id="p" aria-label="weiter">▶</button></div>
+<div class="abc" id="abc"></div>
+<div class="how"><b>So geht's</b><ol>
+<li>Codewort immer wieder über den Geheimtext schreiben, Buchstabe für Buchstabe.</li>
+<li>Für jeden Buchstaben den Codewort-Buchstaben einstellen (Pfeile oder Buchstabe antippen).</li>
+<li>Den verschlüsselten Buchstaben auf dem <b>inneren Ring</b> suchen und direkt darüber auf dem <b>äußeren Ring</b> den echten Buchstaben ablesen.</li>
+</ol></div>
+<script>
+const A='ABCDEFGHIJKLMNOPQRSTUVWXYZ',N=26,step=360/N,NS='http://www.w3.org/2000/svg';
+function ring(g,r1,r2,fill,txt,fs){for(let i=0;i<N;i++){const a=i*step,t=document.createElementNS(NS,'text');
+ const x=200,y=200-(r1+r2)/2;t.setAttribute('x',x);t.setAttribute('y',y+fs*.35);t.setAttribute('text-anchor','middle');t.setAttribute('font-size',fs);t.setAttribute('font-weight','700');t.setAttribute('fill',txt);
+ t.setAttribute('transform',`rotate(${a} 200 200)`);t.textContent=A[i];g.appendChild(t);
+ const l=document.createElementNS(NS,'line');l.setAttribute('x1',200);l.setAttribute('y1',200-r2);l.setAttribute('x2',200);l.setAttribute('y2',200-r1);l.setAttribute('stroke',fill);l.setAttribute('stroke-width',1);l.setAttribute('opacity',.35);l.setAttribute('transform',`rotate(${a+step/2} 200 200)`);g.appendChild(l)}}
+ring(document.getElementById('outer'),134,194,'#fff','#fff',21);
+ring(document.getElementById('inner'),80,130,'#1c2a4a','#1c2a4a',19);
+let k=0,turns=0;const o=document.getElementById('outer'),kb=document.getElementById('k'),abc=document.getElementById('abc');
+A.split('').forEach((c,i)=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>set(i);abc.appendChild(b)});
+function set(n){let d=((n-k)%N+N)%N;if(d>N/2)d-=N;turns+=d;k=((n%N)+N)%N;o.style.transform=`rotate(${-turns*step}deg)`;kb.textContent=A[k];[...abc.children].forEach((b,i)=>b.classList.toggle('on',i==k))}
+document.getElementById('m').onclick=()=>set(k-1);document.getElementById('p').onclick=()=>set(k+1);set(0);
+</script></body></html>
