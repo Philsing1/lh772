@@ -134,15 +134,14 @@ const remaining=()=>SEALS.filter(id=>!S.visited.includes(id));
 async function handle(raw){const t=norm(raw); if(!t)return;
  if(t=='reset spiel'){LS.removeItem(KEY);location.reload();return}
  if(!S.started){
-  if(has(t,'gemaelde','gemalde','gemaelte')){S.started=true;save();return say([
+  {S.started=true;save();return say([
    'Hey Tom! 👋 Und hallo Sigrid, Julian, Philipp und Stefanìa! Gottlieb Hahnke hier, Polizei Klein-Borstelheim.','Danke, dass ihr mir helft. Ich steh ganz schön unter Druck. Tom, wie geht\'s dem Magen?',
    'Ich hab euch alles in eine Sprachnachricht gepackt. Bitte hört sie euch zuerst ganz an, zusammen, laut!',
    {audio:CFG.einstieg},
    'Alles klar? Der Flieger ist versiegelt, nur ich darf rein. Ich bin eure Augen und Hände.',
    'Schaut auf den Kabinenplan und nennt mir einen Sitzplatz oder Bereich, z. B. „1A“ oder „Galley“. Dann geh ich hin und erzähle euch, was ich finde.',
    'Wichtig: Versiegelte Bereiche öffnet ihr erst, wenn ich es sage. Die Personalakten aller Beteiligten liegen euch ausgedruckt vor.',
-   'Und wenn ihr beim Entschlüsseln nicht weiterkommt, schreibt einfach „Code“. Los geht\'s! 🕵️'])}
-  return say(['Hallo? Familie Seitlinger, seid ihr das? Nennt mir bitte zuerst das Codewort aus dem Ermittlungsauftrag.'])}
+   'Und wenn ihr beim Entschlüsseln nicht weiterkommt, schreibt einfach „Code“. Los geht\'s! 🕵️'])}}
 
  // Fallfragen-Modus
  if(S.q>=0 && !S.done){const Q=QUESTIONS[S.q];
@@ -202,7 +201,7 @@ btn.onclick=send; inp.addEventListener('keydown',e=>{if(e.key=='Enter')send()});
 // Start
 const day=document.createElement('div');day.className='day';day.innerHTML='<span>Heute</span>';log.appendChild(day);
 S.log.forEach(draw);
-if(!S.log.length) say(['Hallo! Hier ist Kommissar Hahnke. Bitte schickt mir zuerst das Codewort aus dem Ermittlungsauftrag.']);
+if(!S.log.length) say(['Hallo! Hier ist Kommissar Hahnke. Seid ihr alle beisammen? Dann schreibt mir einfach kurz, und es geht los.']);
 else st.textContent='online';
 </script>
 </body></html>
