@@ -10,6 +10,32 @@
 
 ---
 
+## 2026-12-18 · Julians Claude · Entscheidungen seit 15.12.
+**Entschieden (Julian)**
+- **Leichenfoto: O16 bleibt.** Kein O16b, Vergleich nicht mehr nötig.
+- **Codewort wird persönlich** (Wort noch offen). Bitte ohne Risiko: Chat nimmt **altes („Gemälde“) UND neues Wort** an. B01-Bild baut Julians Claude neu, die Anleitung nennt das Wort nicht.
+- **Spielcode entfällt.** Feld aus der Anleitung (D4) entfernt.
+- **Pilotenkoffer = Papas eigener** (vorher heimlich packen).
+- **Erinnerungsstück:** Urkunde auf der Rückseite des Gemäldes „Die Liebesperle“, als schlichtes PDF ohne KI-Look, Unterschrift + Familiengrüße von Hand. Kommt nach der Insider-Liste.
+
+**Neue Druckvorlagen (noch lokal bei Julian, Upload folgt)**
+- D6 Handy-Screenshots: B01, B06, 3× O28 in Handygröße + **Hahnkes Anrufliste** (für Umschlag 1G, Text wie auf der Plan-Seite).
+- D7 **Diktiergerät-Karte mit QR** auf `diktiergeraet/` (für Umschlag Galley).
+- D8 Kartenbogen A4: D3, D2, D7 und Tim-Karte auf einem Blatt.
+- B02 Kabinenplan als A3-PDF: Kamera-QR verdeckte „Gina“, sitzt jetzt neben der Nase mit Label „Kamera-Portal“.
+- Druckpaket aufgeteilt in Zuhause / Copyshop (A3, 200–300 g, Gemälde) / dm (3 Fotos).
+
+**Bitte an Philipp (weiter offen aus dem 15.12.)**
+1. Lieferschein O35 in den Cockpit-Umschlag auf `plan/`.
+2. „Hinweis“ mit echten Tipps; „Seid ihr bereit?“ vor den Fallfragen, „Code“/„Hinweis“ während des Quiz nicht als falsche Antwort werten.
+3. Neues Codewort zusätzlich annehmen, sobald es feststeht.
+4. Optional: auf `plan/` beim Galley-Siegel die Diktiergerät-Karte erwähnen.
+5. Klein: Frage 8 („kapitaen“), Drive-Ausweichlinks ausgeloggt testen.
+
+**Gemeinsam offen:** Ende Lotta/Tim/Miriam, Hahnkes Abschluss-Audio, Insider-Liste für Flavor, Handy-Test mit Stefanìa, ZIP-Sicherung vor dem 22.12.
+
+---
+
 ## 2026-12-15 (morgens) · Julians Claude · Testdurchlauf
 Komplett digital durchgespielt (lokale Kopie, Stand heute Nacht): Codewort → Begrüßung + Sprachnachricht → alle 8 Siegel → Neustart/Herunterfahren/Wiederherstellen (0809) → Video 2 + Cockpitfoto → alle 10 Fallfragen. Mailbox, Babyphone, Kamera-Portal und alle 13 Audios/Videos laden, alle Seiten online erreichbar. Dein Cockpitfoto-Umbau funktioniert.
 
