@@ -40,9 +40,6 @@
   input::-moz-range-thumb { width: 22px; height: 22px; border: 0; border-radius: 50%; background: #fff; }
   .zeit { display: flex; justify-content: space-between; font-size: 16px; font-variant-numeric: tabular-nums; }
   #fehler { margin-top: 14px; font-size: 16px; line-height: 1.4; }
-  .kommt { display: none; margin-top: 18px; font-size: 20px; line-height: 1.4; }
-  .bald .kommt { display: block; }
-  .bald button, .bald input, .bald .zeit { display: none; }
   @media (min-width: 800px) and (min-aspect-ratio: 1/1) {
     main { flex-direction: row; align-items: center; }
     .bild { align-self: stretch; }
@@ -54,12 +51,10 @@
 </style>
 </head>
 <body>
-<!-- Sobald audio.mp3 hier liegt: class="bald" entfernen und unten src="audio.mp3" setzen. -->
-<main class="bald">
+<main>
   <div class="bild"><img src="foto.webp" alt="Zwei Detektive mit Laterne und Lupe vor der Münchner Frauenkirche"></div>
   <div class="player">
   <h1><span>Für Oma Gaby</span> <span>&amp; Opa Dieter</span></h1>
-  <p class="kommt">Eure Aufnahme kommt bald.</p>
   <button id="play" type="button">
     <span class="kreis"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="icon" d="M6 3l15 9-15 9z"/></svg></span>
     <span id="text">Abspielen</span>
@@ -68,7 +63,7 @@
   <div class="zeit"><span id="jetzt">0:00</span><span id="ende">–:––</span></div>
   <p id="fehler" role="alert" hidden>Die Aufnahme konnte nicht geladen werden. Bitte die Seite neu laden.</p>
   </div>
-  <audio id="audio" preload="metadata"></audio>
+  <audio id="audio" src="audio.m4a" preload="metadata"></audio>
 </main>
 <script>
   const $ = id => document.getElementById(id);
